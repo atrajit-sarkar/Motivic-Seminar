@@ -1,0 +1,861 @@
+
+% ----------------------------------------------------------------------
+% Document settings
+% ----------------------------------------------------------------------
+% From the torus to the hairy ball theorem
+% Standalone LaTeX source. Compile twice: pdflatex motivic-seminar-notes.tex
+% All diagrams, cross-references and bibliography are contained in this file.
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[sc]{mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage[a4paper,left=25mm,right=25mm,top=26mm,bottom=25mm,headheight=26pt,headsep=9mm,footskip=13mm]{geometry}
+\usepackage{microtype,xcolor,tikz,booktabs,array,tabularx,fancyhdr,titlesec}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{Ink}{HTML}{172F3D}
+\definecolor{Teal}{HTML}{116963}
+\definecolor{Copper}{HTML}{925033}
+\definecolor{Soft}{HTML}{EAF3F0}
+\definecolor{Muted}{HTML}{455F69}
+\definecolor{Rule}{HTML}{B9CDCA}
+\usepackage[colorlinks=true,allcolors=Teal,pdfencoding=auto,psdextra]{hyperref}
+\hypersetup{pdftitle={From the torus to the hairy ball theorem},pdfauthor={Atrajit Sarkar},pdfsubject={Motivic Seminar notes, 24 November 2026},bookmarksnumbered=true}
+\usepackage{bookmark}
+\linespread{1.055}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .6pt minus .6pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{Muted}Motivic Seminar\enspace{\color{Rule}/}\enspace 24 November 2026}
+\fancyhead[R]{\sffamily\footnotesize\color{Muted}\nouppercase{\leftmark}}
+\fancyfoot[L]{\sffamily\footnotesize\color{Muted}Atrajit Sarkar}
+\fancyfoot[R]{\sffamily\small\color{Teal}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\titleformat{\section}{\normalfont\fontsize{25}{29}\selectfont\color{Ink}}{\sffamily\large\bfseries\color{Copper}\thesection}{.65em}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\newcommand{\topic}[1]{\par\addvspace{7pt}\noindent{\sffamily\bfseries\large\color{Teal}#1}\par\nobreak\vspace{-2pt}}
+\newcommand{\cont}[1]{{\fontsize{21}{25}\selectfont\color{Ink}#1\par}\vspace{2pt}}
+\newcommand{\smalllabel}[1]{{\sffamily\bfseries\footnotesize\color{Copper}#1}}
+\newcommand{\reading}[1]{\par\vfill\noindent{\color{Rule}\rule{\linewidth}{.45pt}}\par\nobreak\vspace{-2pt}{\sffamily\footnotesize\color{Muted}\textbf{Further reading}\enspace #1\par}}
+\newcommand{\captionline}[2]{\par\noindent{\sffamily\small\color{Muted}\textbf{\color{Teal}Figure #1.}\enspace #2\par}}
+\newcommand{\panel}[2]{\par\addvspace{4pt}\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{Soft}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\color{Ink}\smalllabel{#1}\par\vspace{1pt}#2\end{minipage}}\endgroup\par\addvspace{4pt}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\RP}{\mathbb{R}\mathrm P}
+\newcommand{\ha}[2]{\href{https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf\#page=#1}{#2}}
+\newcommand{\hb}[2]{\href{https://pi.math.cornell.edu/~hatcher/AT/ATch3.pdf\#page=#1}{#2}}
+\newcommand{\hc}[2]{\href{https://pi.math.cornell.edu/~hatcher/AT/ATch3.4.pdf\#page=#1}{#2}}
+\newcommand{\entry}[2]{\hyperref[#1]{#2}\hfill{\sffamily\small\color{Muted}\pageref*{#1}}}
+\raggedbottom
+
+
+% ----------------------------------------------------------------------
+% Cover illustration
+% ----------------------------------------------------------------------
+% Requires only TikZ. The title illustration uses the coordinates (u,v) on a
+% torus of major radius 2.8 and minor radius .675, viewed from 30 degrees.
+\newcommand{\titleTorus}{%
+  \begingroup
+  \definecolor{torusShadow}{HTML}{91B7B4}%
+  \definecolor{torusLight}{HTML}{F1F7ED}%
+  \definecolor{torusGrid}{HTML}{49827E}%
+  \definecolor{torusRim}{HTML}{275C62}%
+  \definecolor{torusCycle}{HTML}{1D656A}%
+  \begin{tikzpicture}[x=1.275cm,y=1.18575cm,
+    line cap=round,line join=round,
+    declare function={
+      tx(\u,\v)=(2.8+.675*cos(\v))*cos(\u);
+      ty(\u,\v)=.5*(2.8+.675*cos(\v))*sin(\u)+.584567*sin(\v);
+      tang(\u)=atan(1.732051*sin(\u));
+    }]
+  % Precompute each meridional cross section. The visible interval in v is
+  % [t,t+180], and diffuse brightness has the form h*cos(v-p).
+  \foreach \j in {0,...,72}{%
+    \pgfmathsetmacro{\ang}{5*\j}%
+    \pgfmathsetmacro{\tu}{tang(\ang)}%
+    \pgfmathsetmacro{\cU}{cos(\ang)}%
+    \pgfmathsetmacro{\sU}{sin(\ang)}%
+    \pgfmathsetmacro{\lum}{-.39*\cU-.278897*\sU}%
+    \pgfmathsetmacro{\peak}{atan2(.876936,\lum)}%
+    \pgfmathsetmacro{\amp}{sqrt(\lum*\lum+.769018)}%
+    \expandafter\xdef\csname titleTorusSample\j\endcsname{%
+      \noexpand\def\noexpand\tu{\tu}\noexpand\def\noexpand\cU{\cU}%
+      \noexpand\def\noexpand\sU{\sU}\noexpand\def\noexpand\peak{\peak}%
+      \noexpand\def\noexpand\amp{\amp}}%
+  }
+  % A filled patch follows the near boundary forward and the far boundary
+  % backward, so regions around the clear centre are correctly punched out.
+  \def\paintband##1##2{%
+    \gdef\titleTorusLoPath{}\gdef\titleTorusHiPath{}%
+    \foreach \j in {0,...,72}{%
+      \csname titleTorusSample\j\endcsname
+      \pgfmathsetmacro{\spread}{acos(max(-1,min(1,##1/\amp)))}%
+      \foreach \side/\vEdge in {l/{max(\tu,\peak-\spread)},
+                               h/{min(\tu+180,\peak+\spread)}}{%
+        \pgfmathsetmacro{\vEdge}{\vEdge}%
+        \pgfmathsetmacro{\rad}{2.8+.675*cos(\vEdge)}%
+        \pgfmathsetmacro{\X}{\rad*\cU}%
+        \pgfmathsetmacro{\Y}{.5*\rad*\sU+.584567*sin(\vEdge)}%
+        \if l\side
+          \ifnum\j=0 \xdef\titleTorusLoPath{(\X,\Y)}%
+          \else      \xdef\titleTorusLoPath{\titleTorusLoPath--(\X,\Y)}\fi
+        \else        \xdef\titleTorusHiPath{(\X,\Y)--\titleTorusHiPath}\fi
+      }
+    }
+    \path[fill=##2] \titleTorusLoPath--\titleTorusHiPath cycle;
+  }
+  \paintband{-1}{torusShadow}
+  \foreach \level/\shade in {-.694/11,-.588/19,-.482/26,-.376/33,
+    -.271/39,-.165/46,-.059/52,.047/57,.153/63,.259/69,.365/74,
+    .471/79,.576/85,.682/90,.788/95,.894/100}{%
+    \paintband{\level}{torusLight!\shade!torusShadow}}
+  % Coordinate circles are clipped analytically by the sign of n dot view.
+  \def\meridian##1##2{%
+    \pgfmathsetmacro{\va}{tang(##1)}%
+    \pgfmathsetmacro{\vb}{\va+180}%
+    \draw[##2] plot[domain=\va:\vb,samples=41,variable=\v]
+      ({tx(##1,\v)},{ty(##1,\v)});}
+  \def\parallelcurve##1##2##3##4{%
+    \draw[##4] plot[domain=##2:##3,samples=85,variable=\u]
+      ({tx(\u,##1)},{ty(\u,##1)});}
+  \tikzset{meridional/.style={torusGrid!82!torusLight,line width=.31pt},
+    parallel/.style={torusGrid!72!torusLight,line width=.27pt},
+    cycle accent/.style={torusCycle,line width=.66pt}}
+  \foreach \lat in {0,36,...,324}{%
+    \pgfmathsetmacro{\bound}{.5773503*tan(\lat)}%
+    \pgfmathsetmacro{\face}{cos(\lat)}%
+    \pgfmathsetmacro{\endang}{asin(max(-1,min(1,\bound)))}%
+    \ifdim\face pt>0pt
+      \pgfmathsetmacro{\startang}{-180-\endang}%
+      \parallelcurve{\lat}{\startang}{\endang}{parallel}
+    \else
+      \pgfmathsetmacro{\otherang}{180-\endang}%
+      \parallelcurve{\lat}{\endang}{\otherang}{parallel}
+    \fi}
+  \foreach \u in {0,18,...,342}{\meridian{\u}{meridional}}
+  \parallelcurve{90}{0}{360}{cycle accent}
+  \meridian{-54}{cycle accent}
+  \foreach \off in {0,180}{%
+    \draw[torusRim,line width=.64pt] plot[smooth cycle,domain=0:355,
+      samples=72,variable=\u]
+      ({tx(\u,tang(\u)+\off)},{ty(\u,tang(\u)+\off)});}
+  \end{tikzpicture}%
+  \endgroup
+}
+
+% ----------------------------------------------------------------------
+% Title and contents
+% ----------------------------------------------------------------------
+
+% Bent surface of a cylinder. The centerline has a semicircular bend and two
+% straight ends. The world-space radius is r=.29 and the bend radius is .72.
+% The oblique projection (x,y,z) -> (.866x-.5z,y) makes each open mouth
+% elliptical. Only the camera-facing half of every cross-section is drawn.
+\newsavebox{\bentTubeBox}
+\newcommand{\makeBentTube}{%
+  \sbox{\bentTubeBox}{%
+    \begin{tikzpicture}[line cap=round,line join=round,x=1cm,y=1cm]
+    \definecolor{tubeShade}{HTML}{3E7D80}
+    \definecolor{tubeLight}{HTML}{E6F2E8}
+    \definecolor{collarShade}{HTML}{A66A41}
+    \definecolor{collarLight}{HTML}{F7E0B8}
+    \def\tubeRadius{.29}
+    % 0--2 and 32--34 are the straight ends; 2--32 is the bend.
+    \foreach \j in {0,...,34}{%
+      \pgfmathsetmacro{\ang}{90+6*max(0,min(30,\j-2))}
+      \pgfmathsetmacro{\co}{cos(\ang)}
+      \pgfmathsetmacro{\si}{sin(\ang)}
+      \pgfmathsetmacro{\extra}{max(0,2-\j,\j-32)*.68}
+      \pgfmathsetmacro{\cx}{.8660254*(.72*\co+\extra)}
+      \pgfmathsetmacro{\cy}{.72*\si}
+      \pgfmathsetmacro{\vis}{atan(-.5773503*\co)}
+      \foreach \i in {0,...,36}{%
+        \pgfmathsetmacro{\vangle}{\vis+5*\i}
+        \pgfmathsetmacro{\px}{\cx+\tubeRadius*(.8660254*\co*cos(\vangle)-.5*sin(\vangle))}
+        \pgfmathsetmacro{\py}{\cy+\tubeRadius*\si*cos(\vangle)}
+        \coordinate (tube-\j-\i) at (\px,\py);
+      }%
+    }
+    \foreach \j in {1,...,34}{%
+      \pgfmathtruncatemacro{\prev}{\j-1}
+      \pgfmathsetmacro{\ang}{90+6*max(0,min(30,\j-2.5))}
+      \pgfmathsetmacro{\co}{cos(\ang)}
+      \pgfmathsetmacro{\si}{sin(\ang)}
+      \pgfmathsetmacro{\vis}{atan(-.5773503*\co)}
+      \ifnum\j=1 \def\dark{collarShade}\def\light{collarLight}%
+      \else\ifnum\j=34 \def\dark{collarShade}\def\light{collarLight}%
+      \else \def\dark{tubeShade}\def\light{tubeLight}\fi\fi
+      \foreach \i in {1,...,36}{%
+        \pgfmathtruncatemacro{\last}{\i-1}
+        \pgfmathsetmacro{\vangle}{\vis+5*\i-2.5}
+        \pgfmathsetmacro{\lit}{max(0,.18*\co*cos(\vangle)+.56*\si*cos(\vangle)+.81*sin(\vangle))}
+        \pgfmathtruncatemacro{\pct}{round(10+88*\lit)}
+        \path[fill=\light!\pct!\dark,draw=\light!\pct!\dark,line width=.16pt]
+          (tube-\prev-\last)--(tube-\prev-\i)--(tube-\j-\i)--(tube-\j-\last)--cycle;
+      }%
+    }
+    \foreach \i in {0,36}{
+      \draw[tubeShade!90!black,line width=.47pt]
+        (tube-0-\i) \foreach \j in {1,...,34}{--(tube-\j-\i)};
+    }
+    % Curved seam lines locate the two portions shared with the other tube.
+    \foreach \j in {1,33}{
+      \draw[collarShade!90!black,line width=.5pt] (tube-\j-0) \foreach \i in {1,...,36}{--(tube-\j-\i)};
+    }
+    \foreach \j in {10,24}{
+      \draw[tubeShade!62!tubeLight,line width=.32pt] (tube-\j-0) \foreach \i in {1,...,36}{--(tube-\j-\i)};
+    }
+    % Interior shading and a fine rim make both cut ends visibly hollow.
+    \foreach \y in {-.72,.72}{
+      \shade[top color=collarShade!53!black,bottom color=collarLight!90!white,
+             draw=collarShade!60!black,line width=.65pt]
+        (1.17779,\y) ellipse[x radius=.145,y radius=.29];
+      \draw[collarLight,line width=.44pt]
+        (1.17779,\y) ellipse[x radius=.126,y radius=.267];
+    }
+    \end{tikzpicture}%
+  }%
+}
+% Two copies of a short product cylinder, representing the disconnected overlap.
+\newcommand{\shortCollar}{%
+ \begin{tikzpicture}[line cap=round,line join=round]
+   \definecolor{goldDark}{HTML}{A66A41}
+   \definecolor{goldPale}{HTML}{F7E0B8}
+   % The same projection and light as the upper collars of A and B.
+   \foreach \i in {0,...,36}{
+     \pgfmathsetmacro{\vx}{-.145*sin(5*\i)}
+     \pgfmathsetmacro{\vy}{.29*cos(5*\i)}
+     \coordinate (far-\i) at (\vx,\vy);
+     \coordinate (near-\i) at ({1.1+\vx},\vy);
+   }
+   \foreach \i in {1,...,36}{
+     \pgfmathtruncatemacro{\prev}{\i-1}
+     \pgfmathsetmacro{\angle}{5*\i-2.5}
+     \pgfmathtruncatemacro{\pct}{round(10+88*max(0,.56*cos(\angle)+.81*sin(\angle)))}
+     \path[fill=goldPale!\pct!goldDark,draw=goldPale!\pct!goldDark,line width=.16pt]
+       (far-\prev)--(near-\prev)--(near-\i)--(far-\i)--cycle;
+   }
+   \draw[goldDark!65!black,line width=.55pt]
+     (near-0)--(far-0) \foreach \i in {1,...,36}{--(far-\i)} --(near-36);
+   \shade[top color=goldDark!53!black,bottom color=goldPale!90!white,
+          draw=goldDark!60!black,line width=.65pt]
+     (1.10,0) ellipse[x radius=.145,y radius=.29];
+   \draw[goldPale,line width=.44pt] (1.10,0) ellipse[x radius=.126,y radius=.267];
+ \end{tikzpicture}%
+}
+
+
+\begin{document}
+\color{Ink}
+\begin{titlepage}
+\thispagestyle{empty}
+\pdfbookmark[1]{Title and contents}{start}
+{\sffamily\bfseries\small\color{Teal} MOTIVIC SEMINAR}\hfill{\sffamily\small\color{Muted}24 November 2026}\par
+\vspace{1pt}{\color{Teal}\rule{\linewidth}{.85pt}}\par
+\vspace{11mm}
+{\fontsize{38}{42}\selectfont From the torus to the\\hairy ball theorem\par}
+\vspace{2mm}
+{\sffamily\large\color{Muted}Homology with coefficients, products, and degree\par}
+\vspace{6mm}
+{\normalsize Seminar notes by \textbf{Atrajit Sarkar}\par}
+\vfill
+\begin{center}\titleTorus\end{center}
+\vfill
+\begin{minipage}{.96\linewidth}
+Two overlapping cylinders recover the homology of a torus. Adding another circle turns the
+same calculation into Pascal's rule. On an even-dimensional sphere, the degrees of two maps
+explain why every continuous tangent vector field must vanish somewhere.
+\end{minipage}
+\vfill
+{\sffamily\bfseries\small\color{Teal} CONTENTS}\par
+{\color{Rule}\rule{\linewidth}{.5pt}}\par
+\begin{minipage}[t]{.48\linewidth}\small\setlength{\parskip}{3pt}
+\entry{sec:torus}{1\quad A torus from two cylinders}\par
+\entry{sec:homology}{2\quad Changing coefficients}\par
+\entry{sec:cochains}{3\quad Cochains and Ext}\par
+\entry{sec:products}{4\quad Products and higher tori}
+\end{minipage}\hfill
+\begin{minipage}[t]{.46\linewidth}\small\setlength{\parskip}{3pt}
+\entry{sec:degree}{5\quad Degree and tangent fields}\par
+\entry{sec:powers}{6\quad Two power maps}\par
+\entry{sec:reading}{\phantom{7\quad}Reading guide}
+\end{minipage}
+\end{titlepage}
+\setcounter{page}{2}
+
+
+% ----------------------------------------------------------------------
+% A torus from two cylinders
+% ----------------------------------------------------------------------
+
+\section{A torus from two cylinders}\label{sec:torus}
+Write \(T^2=S^1_{\mathrm b}\times S^1_{\mathrm f}\). The subscripts distinguish the
+\emph{base} circle from the \emph{fiber} circle. On the base choose an open arc \(U\) running around the left half and an open arc \(V\)
+running around the right half. Extend each arc a little past the top and bottom points, so
+that \(U\cap V\) consists of two short open arcs. Set
+\[
+ A=U\times S^1_{\mathrm f},\qquad B=V\times S^1_{\mathrm f}.
+\]
+Every point of either arc carries a whole fiber circle. The resulting surfaces \(A\)
+and \(B\) are bent open cylinders. Their intersection has two cylindrical components,
+one above the hole of the torus and one below it.
+\begin{center}
+\makeBentTube
+\begin{tikzpicture}[inner sep=0pt,outer sep=0pt]
+  \node at (0,0) {\resizebox{3.2cm}{!}{\titleTorus}};
+  \node at (3.82,0) {\resizebox{3.1cm}{!}{\usebox{\bentTubeBox}}};
+  \node at (7.60,0) {\reflectbox{\resizebox{3.1cm}{!}{\usebox{\bentTubeBox}}}};
+  \node at (11.28,.67) {\resizebox{1.75cm}{!}{\shortCollar}};
+  \node at (11.28,-.67) {\resizebox{1.75cm}{!}{\shortCollar}};
+  \node at (0,-1.82) {$T^2=A\cup B$};
+  \node at (3.82,-1.82) {$A\simeq S^1$};
+  \node at (7.60,-1.82) {$B\simeq S^1$};
+  \node at (11.28,-1.82) {$A\cap B\simeq S^1\sqcup S^1$};
+\end{tikzpicture}
+\end{center}
+\captionline{1}{The upper gold sleeves of the two bent tubes cover the same part of the torus. The lower sleeves do the same. These two shared cylinders form \(A\cap B\). The rims indicate the limiting cross-sections of the open tubes.}
+
+\topic{The two inclusion maps}
+We use integral singular homology, abbreviated \(H_n(X)=H_n(X;\Z)\).
+A cylinder retracts onto any fiber circle. Thus \(A\simeq B\simeq S^1\) and \(A\cap B\simeq
+S^1\sqcup S^1\). For \(n=0,1\) the Mayer--Vietoris map has source and target \(\Z^2\). With
+the indicated sign convention it is
+\[
+ H_n(A\cap B)\xrightarrow{\;\alpha_n=(i_*,-j_*)\;}H_n(A)\oplus H_n(B),
+ \qquad
+ \alpha_n(r,s)=(r+s,-r-s).
+\]
+Here \(i,j\) include the overlap into \(A,B\). In degree one, orient every fiber the same way.
+Each overlap circle then represents the same generator in \(A\), and likewise in \(B\). In
+degree zero, each overlap component maps into the single component of each cylinder. The next
+map is \(\beta_n(a,b)=k_*a+\ell_*b\), where \(k:A\hookrightarrow T^2\) and
+\(\ell:B\hookrightarrow T^2\). The two contributions from the overlap cancel, so
+\(\beta_n\alpha_n=0\).
+\panel{THE OVERLAP CALCULATION}{\(\displaystyle
+ \ker\alpha_n=\Z(1,-1),\qquad
+ \im\alpha_n=\Z(1,-1),\qquad
+ \coker\alpha_n\cong\Z .
+\)\par The kernel lies in the source and the image lies in the target. The quotient of the target is detected by \((u,v)\mapsto u+v\).}
+\reading{\ha{53}{Hatcher, \S2.2, pp.~149--152}, for the Mayer--Vietoris sequence and its sign convention.}
+
+\newpage
+\cont{Reading the exact sequence}
+An exact sequence has \(\im(\text{incoming map})=\ker(\text{outgoing map})\) at every term. In
+the present cover, the relevant part of the sequence is
+\[
+\begin{aligned}
+0&\longrightarrow H_2(T^2)\xrightarrow{\partial_{\!MV}} \Z^2
+ \xrightarrow{\alpha_1}\Z^2 \xrightarrow{\beta_1} H_1(T^2)\\[-1pt]
+ &\hspace{1em}\xrightarrow{\partial_{\!MV}}\Z^2
+ \xrightarrow{\alpha_0}\Z^2\xrightarrow{\beta_0} H_0(T^2)\longrightarrow 0 .
+\end{aligned}
+\]
+Here \(\partial_{\!MV}\) is the connecting homomorphism. It takes a cycle on the torus, writes
+it (after subdivision) as a sum of chains in the two cylinders, and records the boundary of
+the first piece in the overlap. The second piece has the opposite boundary.
+\topic{One surface class and two loop classes}
+Exactness first gives \(H_2(T^2)\cong\ker\alpha_1\cong\Z\). Geometrically, the oriented
+surface restricts to a band whose two boundary circles have opposite signs. In degree one, the
+middle three maps give a short exact sequence
+\[
+0\longrightarrow\coker\alpha_1\longrightarrow H_1(T^2)
+  \xrightarrow{\partial_{\!MV}}\ker\alpha_0\longrightarrow 0.
+\]
+Both ends are infinite cyclic. Choose \(u\in H_1(T^2)\) mapping to a generator of
+\(\ker\alpha_0\). Sending \(k\mapsto ku\) defines a section. One can take \(u\) to run once
+around the base at a fixed fiber coordinate. The class from the cokernel runs around the
+fiber. These are the two coordinate loops.
+\topic{Why a section gives a direct sum}
+For any short exact sequence of abelian groups \(0\to L\xrightarrow{i}E\xrightarrow{q}R\to0\),
+one has \(E/i(L)\cong R\). If \(s:R\to E\) satisfies \(qs=\id_R\), then
+\[
+ L\oplus R\longrightarrow E,\qquad (\ell,r)\longmapsto i(\ell)+s(r)
+\]
+is an isomorphism. Indeed, given \(e\in E\), the difference \(e-s(q(e))\) belongs to \(i(L)\),
+and injectivity of \(i\) makes its preimage unique. Equivalently, \(i\) admits a retraction.
+Indeed, a retraction \(h:E\to L\) makes \(q|_{\ker h}:\ker h\to R\) an isomorphism, giving a
+section in the other direction.
+\panel{INTEGRAL HOMOLOGY OF THE TORUS}{\[
+H_n(T^2)\cong
+\begin{cases}
+\Z & n=0,2,\\
+\Z^2 & n=1,\\
+0 & n>2 .
+\end{cases}
+\]
+The torus is path connected. All terms adjacent to \(H_n(T^2)\) in the sequence vanish for \(n>2\).}
+\reading{\ha{51}{Hatcher, Splitting Lemma, p.~147}. For an independent computation from two triangles, see \ha{10}{Example 2.3, p.~106}.}
+
+
+% ----------------------------------------------------------------------
+% Homology and cohomology with coefficients
+% ----------------------------------------------------------------------
+
+\newpage
+\section{Changing coefficients}\label{sec:homology}
+Let \(G\) be an abelian group. A singular \(n\)-simplex is a continuous map
+\(\sigma:\Delta^n\to X\) from the standard \(n\)-simplex. An \(n\)-chain with coefficients in
+\(G\) is a finite sum \(\sum_\sigma g_\sigma\sigma\). Since integral chains are free abelian
+on the singular simplices,
+\[
+ C_n(X;G)=C_n(X;\Z)\otimes G\cong\bigoplus_{\sigma:\Delta^n\to X}G,
+ \qquad \partial^G_n=\partial_n\otimes\id_G .
+\]
+All tensor products and the functors \(\Hom,\Tor,\Ext\) below are over \(\Z\), unless
+indicated otherwise. Homology is cycles modulo boundaries, so
+\(H_n(X;G)=\ker\partial^G_n/\im\partial^G_{n+1}\). We set groups in negative degrees to zero.
+\topic{What tensoring does to an inclusion}
+Choose a free resolution \(0\to F_1\xrightarrow{d} F_0\to A\to0\). One always exists over
+\(\Z\), since a subgroup of a free abelian group is free. Tensoring gives a map \(d\otimes
+1_G\) whose cokernel is \(A\otimes G\). Its kernel is
+\[
+ \Tor_1(A,G)=\ker\big(F_1\otimes G\xrightarrow{d\otimes1_G}F_0\otimes G\big).
+\]
+This computes the first \emph{left derived functor} of \(-\otimes G\). The result is
+independent, up to canonical isomorphism, of the resolution. All \(\Tor_i\) over \(\Z\) vanish
+for \(i\ge2\).
+\panel{UNIVERSAL COEFFICIENT THEOREM FOR HOMOLOGY}{For every \(n\ge0\) there is a natural short exact sequence
+\[
+0\longrightarrow H_n(X)\otimes G \longrightarrow H_n(X;G)
+ \longrightarrow \Tor_1(H_{n-1}(X),G)\longrightarrow0 .
+\]
+The left map sends \([z]\otimes g\) to \([z\otimes g]\). As abelian groups, the middle term is
+a direct sum of the outer terms. Choosing this decomposition generally requires a noncanonical
+splitting.}
+\topic{Where the shift by one comes from}
+Put \(Z_n=\ker\partial_n\), \(B_n=\im\partial_{n+1}\), and \(j_n:B_n\hookrightarrow Z_n\).
+The quotient \(C_n/Z_n\cong B_{n-1}\) is free. Choose a splitting \(C_n\cong Z_n\oplus
+B_{n-1}\). In these coordinates the differential sends \((z,b)\) to \((j_{n-1}b,0)\). After
+tensoring, its second coordinate contributes new cycles precisely in \(\ker(j_{n-1}\otimes
+1_G)\). The first coordinate is taken modulo \(\im(j_n\otimes 1_G)\). Hence
+\[
+ H_n(X;G)\cong
+ \underbrace{\coker(j_n\otimes 1_G)}_{H_n(X)\otimes G}
+ \ \oplus\
+ \underbrace{\ker(j_{n-1}\otimes 1_G)}_{\Tor_1(H_{n-1}(X),G)}.
+\]
+The decomposition uses the chosen splitting. The maps in the theorem itself are natural.
+\reading{\ha{57}{Hatcher, \S2.2, pp.~153--155}, for chains with coefficients, and \hc{4}{\S3.A, Theorem 3A.3 and Corollary 3A.4, p.~264}, for the theorem.}
+
+\newpage
+\cont{Computing the Tor term}
+For a positive integer \(m\), start with the resolution
+\(0\to\Z\xrightarrow{\times m}\Z\to\Z/m\to0\).
+After tensoring with \(G\), the middle map is multiplication by \(m\) on \(G\). Its kernel and
+cokernel give two different tests on the same group. Explicitly,
+\[
+ \Tor_1(\Z/m,G)\cong G[m]=\{g:mg=0\},
+ \qquad
+ (\Z/m)\otimes G\cong G/mG .
+\]
+For \(G=\Z/n\) both groups are cyclic of order \(\gcd(m,n)\). For example, when \(m=4\) and
+\(G=\Z/6\), the kernel is \(\{0,3\}\), while the cokernel is the quotient by \(\{0,2,4\}\).
+Both have order two. For \(G=\Z\) the kernel is zero and the cokernel is \(\Z/m\).
+\topic{The exact sequence for Tor}
+Given \(0\to A\to B\to D\to0\), the associated sequence over \(\Z\) runs in the following order.
+\[
+\begin{aligned}
+0&\longrightarrow\Tor_1(A,G)\longrightarrow\Tor_1(B,G)
+ \longrightarrow\Tor_1(D,G)\\[-1pt]
+ &\hspace{1em}\xrightarrow{\delta} A\otimes G\longrightarrow B\otimes G
+ \longrightarrow D\otimes G\longrightarrow0 .
+\end{aligned}
+\]
+For example, set \(A=B=\Z\), let \(A\to B\) be multiplication by \(2\), and take \(G=\Z/2\).
+The tensor map becomes zero. Exactness forces \(\delta:\Tor_1(\Z/2,\Z/2)\to\Z/2\) to be an
+isomorphism.
+\topic{The finite-generation exercise}
+Write \(A_{\rm tor}=\{a\in A:ma=0\text{ for some }m\ge1\}\). Tor is symmetric, commutes with
+direct sums in either variable, and vanishes if either variable is zero. The inclusions of
+torsion subgroups induce
+\(\Tor_1(A_{\rm tor},B_{\rm tor})\cong\Tor_1(A,B)\).
+For finitely generated \(A,B\), choose cyclic decompositions
+\[
+ A_{\rm tor}\cong\bigoplus_i\Z/a_i,\qquad B_{\rm tor}\cong\bigoplus_j\Z/b_j .
+\]
+The cyclic calculation gives the requested isomorphism of abstract groups
+\[
+ \Tor_1(A,B)\cong
+ \bigoplus_{i,j}\Z/\gcd(a_i,b_j)
+ \cong A_{\rm tor}\otimes B_{\rm tor}.
+\]
+\panel{TORSION-FREE COEFFICIENTS}{If \(G\) is torsion-free, then \(G_{\rm tor}=0\) and \(\Tor_1(A,G)=0\) for every \(A\). The coefficient map therefore gives a natural isomorphism
+\(H_n(X)\otimes G\cong H_n(X;G)\). In particular \(H_n(X;\C)\cong H_n(X)\otimes\C\).}
+\reading{\hc{5}{Hatcher, \S3.A, Proposition 3A.5, pp.~265--266}, for symmetry, direct sums, the torsion-subgroup reduction, and the exact sequence.}
+
+\newpage
+\section{Cochains and Ext}\label{sec:cochains}
+A cochain assigns an element of \(G\) to each singular simplex and extends additively to
+chains. A chain has finite support, so the values of the cochain can be prescribed
+independently on every simplex. In degree \(n\) this gives
+\[
+ C^n(X;G)=\Hom(C_n(X;\Z),G),\qquad
+ d^n\varphi=\varphi\circ\partial_{n+1}.
+\]
+The coboundary \(d^n:C^n\to C^{n+1}\) raises degree. Since two consecutive boundaries compose
+to zero, so do two coboundaries. We define \(H^n(X;G)=\ker d^n/\im d^{n-1}\). A cocycle
+vanishes on boundaries and hence evaluates on homology classes. A coboundary evaluates to zero
+on every cycle.
+\panel{UNIVERSAL COEFFICIENT THEOREM FOR COHOMOLOGY}{Evaluation defines \(\varepsilon([\varphi])([z])=\varphi(z)\) in the natural short exact sequence
+\[
+0\longrightarrow \Ext^1(H_{n-1}(X),G)\longrightarrow H^n(X;G)
+ \xrightarrow{\varepsilon}\Hom(H_n(X),G)\longrightarrow0 .
+\]
+It splits as a sequence of abelian groups. A splitting generally depends on choices.}
+\topic{Computing Ext with the same resolution}
+For \(0\to F_1\xrightarrow{d}F_0\to A\to0\), applying \(\Hom(-,G)\) reverses arrows. The group
+\(\Ext^1(A,G)\) is the cokernel of
+\[
+ \Hom(F_0,G)\longrightarrow \Hom(F_1,G),\qquad \lambda\longmapsto\lambda\circ d .
+\]
+In particular \(\Ext^1(\Z/m,G)\cong G/mG\) and \(\Ext^1(F,G)=0\) for a free abelian \(F\). In
+extension language, \(\Ext^1(A,G)\) classifies abelian extensions \(0\to G\to E\to A\to0\),
+with the zero class representing split extensions.
+This also explains the kernel of evaluation. A cocycle evaluating to zero on \(H_n\) vanishes
+on \(Z_n\), so it factors through \(C_n/Z_n\cong B_{n-1}\). It is a coboundary exactly when
+this functional on \(B_{n-1}\) extends to \(Z_{n-1}\), since \(Z_{n-1}\) is a direct summand
+of \(C_{n-1}\). The obstruction is the cokernel in the resolution \(0\to B_{n-1}\to Z_{n-1}\to
+H_{n-1}\to0\).
+\topic{The Hom--Ext exact sequence}
+For \(0\to A\to B\to D\to0\), the first variable is contravariant. The order of the terms is
+\[
+\begin{aligned}
+0&\longrightarrow\Hom(D,G)\longrightarrow\Hom(B,G)
+ \longrightarrow\Hom(A,G)\\[-1pt]
+ &\hspace{1em}\longrightarrow\Ext^1(D,G)\longrightarrow\Ext^1(B,G)
+ \longrightarrow\Ext^1(A,G)\longrightarrow0 .
+\end{aligned}
+\]
+The connecting map measures whether a homomorphism \(A\to G\) extends across \(B\). Higher Ext
+groups vanish here because length-one free resolutions suffice over \(\Z\).
+\reading{\hb{11}{Hatcher, \S3.1, Theorem 3.2, p.~195}, and \hb{13}{pp.~197--198} on singular cochains. For the extension viewpoint, see \hyperref[ref:em]{Eilenberg and Mac Lane}.}
+
+\newpage
+\cont{Divisibility and a space with torsion}
+For an arbitrary family of abelian groups \((A_i)_{i\in I}\), one has
+\[
+ \Ext^1\!\left(\bigoplus_{i\in I} A_i,G\right)
+ \cong \prod_{i\in I}\Ext^1(A_i,G).
+\]
+Indeed, take a free resolution for each \(A_i\) and sum them. Applying \(\Hom(-,G)\) turns the
+sums into products, and the cokernels of the resulting coordinatewise maps form the product on
+the right. For finitely many groups, products and direct sums agree.
+\topic{When evaluation captures all cohomology}
+An abelian group \(G\) is \emph{divisible} if for every \(g\in G\) and every \(m\ge1\) there
+exists \(h\in G\) with \(mh=g\). Thus multiplication by \(m\) is surjective. For instance, in
+\(\Q/\Z\) both \(0\) and \(\tfrac12+\Z\) double to zero.
+Divisible abelian groups are precisely the injective \(\Z\)-modules, meaning that any
+homomorphism from a subgroup into \(G\) extends to the whole group. In a free resolution,
+every \(F_1\to G\) then extends to \(F_0\), so \(\Ext^1(A,G)=0\). For \(G=\Q,\C\), or
+\(\Q/\Z\), evaluation yields
+\[
+ H^n(X;G)\cong\Hom(H_n(X),G).
+\]
+\topic{The real projective plane}
+The disk model of \(\RP^2\) identifies antipodal boundary points. Its \(1\)-skeleton is a
+circle and the boundary of the \(2\)-cell traverses that circle twice. With one cell in each
+degree \(0,1,2\), the integral cellular chain complex is
+\[
+ 0\longrightarrow \Z\xrightarrow{\times2}\Z\xrightarrow{0}\Z\longrightarrow0 .
+\]
+Thus \(H_1(\RP^2)=\Z/2\) and \(H_2(\RP^2)=0\). The two coefficient theorems now recover
+degree-two information from the torsion in degree one.
+\[
+ \begin{aligned}
+ H_2(\RP^2;\Z/2)&\cong\Tor_1(\Z/2,\Z/2)\cong\Z/2,\\
+ H^2(\RP^2;\Z)&\cong\Ext^1(\Z/2,\Z)\cong\Z/2 .
+ \end{aligned}
+\]
+For the first line, reducing the cellular boundary modulo \(2\) turns the top cell into a
+cycle. For the second, the integral degree-two cochains are \(\Z\) and the coboundaries are
+\(2\Z\). Both computations show exactly how the torsion in \(H_1\) reaches degree two.
+\reading{\hb{11}{Hatcher, \S3.1, pp.~195--196}, for Ext calculations. For divisibility and injectivity, see \href{https://stacks.math.columbia.edu/tag/01D7}{The Stacks Project, Lemma 01D7}.}
+
+
+% ----------------------------------------------------------------------
+% Products and higher tori
+% ----------------------------------------------------------------------
+\newpage
+\section{Products and higher tori}\label{sec:products}
+
+An oriented loop in each of two circles gives a surface in their product.
+The \emph{homology cross product} generalizes this construction. It takes a
+$p$-cycle $a$ in $X$ and a $q$-cycle $b$ in $Y$ to a $(p+q)$-cycle in
+$X\times Y$, with class $[a]\times[b]$.
+
+\topic{The integral K\"unneth formula}
+For singular homology with integral coefficients, the cross product sends
+$[a]\otimes[b]$ to $[a]\times[b]$ in the natural short exact sequence
+\[
+\begin{aligned}
+0 \longrightarrow {}&
+  \bigoplus_{p+q=n} H_p(X)\otimes_{\Z}H_q(Y)
+  \xrightarrow{\;\times\;} H_n(X\times Y) \\
+  &\hspace{20mm}\longrightarrow
+  \bigoplus_{p+q=n-1}\Tor^{\Z}_1\!\bigl(H_p(X),H_q(Y)\bigr)
+  \longrightarrow 0 .
+\end{aligned}
+\]
+The sequence splits, though a splitting generally requires choices.
+If one factor has free integral homology in every degree, all the
+$\Tor$ terms vanish, and the cross product is an isomorphism. The same
+conclusion holds over a field when all homology and tensor products are
+taken over that field.
+
+\topic{The homology of \texorpdfstring{$T^k$}{the k-torus}}
+Write $T^k=(S^1)^k$ and $T^0=\{\mathrm{pt}\}$. In
+$T^{k+1}=T^k\times S^1$, the circle contributes a copy of $\Z$ in
+degrees $0$ and $1$, and zero elsewhere. Thus
+\[
+H_n(T^{k+1})\cong H_n(T^k)\oplus H_{n-1}(T^k).
+\]
+The first summand crosses a class with a point, and the second crosses it
+with the oriented circle. Starting from $H_0(T^0)=\Z$, this gives Pascal's
+recursion for the ranks, and all the groups remain free. Hence
+\[
+H_n(T^k;\Z)\cong \Z^{\binom{k}{n}} \quad(0\le n\le k),
+\qquad H_n(T^k;\Z)=0 \quad(n>k).
+\]
+To see the generators, choose $n$ of the $k$ circles, orient them in
+coordinate order, and fix every remaining coordinate at $1\in S^1$.
+The fundamental classes of these coordinate subtori give a basis.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{10pt}\renewcommand{\arraystretch}{1.12}\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & $\operatorname{rank} H_0$ & $\operatorname{rank} H_1$ &
+   $\operatorname{rank} H_2$ & $\operatorname{rank} H_3$ \\
+\midrule
+$S^1$ & 1 & 1 & 0 & 0 \\
+$T^2$ & 1 & 2 & 1 & 0 \\
+$T^3$ & 1 & 3 & 3 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\reading{\hc{15}{Hatcher, \S3.B, Thm.~3B.6, p.~275} (CW complexes). For the singular-chain construction, see \hyperref[ref:ez]{Eilenberg--Zilber}.}
+
+% ----------------------------------------------------------------------
+% Degree and tangent fields
+% ----------------------------------------------------------------------
+
+\newpage
+\section{Degree and tangent fields}\label{sec:degree}
+Give \(S^n\subset\R^{n+1}\) its boundary orientation and assume \(n\ge1\).
+Its top homology is infinite cyclic. If \([S^n]\) denotes the oriented generator, the
+\emph{degree} of a continuous \(f:S^n\to S^n\) is the unique integer with
+\[
+ f_*[S^n]=(\deg f)[S^n].
+\]
+Homotopic maps have the same degree, the identity has degree \(1\), and functoriality gives
+\(\deg(g\circ f)=(\deg g)(\deg f)\). In particular, a homotopy equivalence has degree \(+1\)
+or \(-1\).
+\topic{Two ways to determine the degree}
+If \(f\) misses a point \(p\), then it factors through \(S^n\setminus\{p\}\cong\R^n\). The
+intermediate space is contractible, so the induced map in positive-degree homology is zero.
+Thus \(\deg f=0\).
+
+Reflection in a coordinate hyperplane reverses the orientation of the ambient space and
+carries the outward normal at \(x\) to that at its image. It therefore reverses the boundary
+orientation of the sphere and has degree \(-1\). The antipodal map \(a(x)=-x\) is the
+composite of all \(n+1\) coordinate reflections, giving \(\deg a=(-1)^{n+1}\).
+\topic{A map without fixed points}
+Suppose \(f(x)\ne x\) for every \(x\). Join \(f(x)\) to \(-x\) by a chord and project it
+radially to the sphere. The resulting homotopy is
+\[
+ H(x,t)=\frac{(1-t)f(x)-tx}{\|(1-t)f(x)-tx\|},\qquad 0\le t\le1 .
+\]
+A zero numerator would force \(1-t=t\) by taking norms, and then \(f(x)=x\). Thus \(H\) is
+defined everywhere, with \(H_0=f\) and \(H_1=a\). It follows that \(\deg f=(-1)^{n+1}\).
+\begin{center}
+\begin{tikzpicture}[scale=.85,>=Stealth]
+\coordinate (O) at (0,0);\coordinate (X) at (2,0);\coordinate (A) at (-2,0);
+\coordinate (F) at (57:2);\coordinate (M) at ($(A)!.5!(F)$);
+\coordinate (P) at (118.5:2);
+\draw[Rule] (0,0) circle (2);
+\draw[Rule,dashed] (A)--(X);
+\draw[Copper,thick] (A)--(F);
+\draw[Teal,thick,->] (O)--(P);
+\foreach \q in {A,F,X}{\fill[Ink] (\q) circle(1.9pt);}
+\fill[Copper] (M) circle(2.3pt);
+\fill[Ink] (O) circle(1.5pt);
+\node[left] at (A){$-x$};\node[right] at (X){$x$};\node[above right] at (F){$f(x)$};
+\node[above left] at (P){$H(x,\tfrac12)$};\node[below] at (O){$0$};
+\end{tikzpicture}
+\end{center}
+\captionline{2}{The marked midpoint of the chord projects to \(H(x,\tfrac12)\). A chord through the origin would have opposite endpoints, forcing \(f(x)=x\).}
+\reading{\ha{38}{Hatcher, \S2.2, pp.~134--135}, for degree, reflections, and the fixed-point-free homotopy.}
+
+\newpage
+\cont{The hairy ball theorem}
+At \(p\in S^n\), the tangent space is \(T_pS^n=p^\perp\). A continuous tangent vector field
+assigns a vector \(V(p)\in\R^{n+1}\) to each \(p\), continuously, with \(p\cdot V(p)=0\).
+\panel{HAIRY BALL THEOREM}{The sphere \(S^n\) admits a continuous tangent vector field that is nonzero at every point if and only if \(n\) is odd.}
+\topic{A field gives a homotopy}
+Suppose \(V\) never vanishes, and put \(u(p)=V(p)/\|V(p)\|\). The pair \(p,u(p)\) is
+orthonormal. Rotate \(p\) through a half-turn in the oriented plane spanned by this pair,
+giving
+\[
+ K(p,t)=\cos(\pi t)\,p+\sin(\pi t)\,u(p),\qquad 0\le t\le1 .
+\]
+The cross term in \(\|K(p,t)\|^2\) vanishes by orthogonality. The sum of the other terms is
+\(\cos^2(\pi t)+\sin^2(\pi t)=1\), so \(K\) stays on the sphere. Its endpoints give a homotopy
+\(\id_{S^n}\simeq a\).
+\begin{center}
+\begin{tikzpicture}[>=Stealth,x=1cm,y=1cm,line cap=round]
+ \draw[Rule,dashed] (-2.4,0)--(2.4,0);
+ \draw[Rule] (0,0)--(0,1.95);
+ \draw[Rule] (-.14,0)--(-.14,.14)--(0,.14);
+ \draw[Teal,line width=1.4pt] (2,0) arc(0:180:2);
+ \draw[Teal,->,line width=1.4pt] (43:2) arc(43:56:2);
+ \draw[Copper,thick,->] (0,0)--(45:1.99);
+ \node[below] at (2,0){$p$};\node[below] at (-2,0){$-p$};
+ \node[above] at (0,2){$u(p)$};
+ \node[right] at (45:2.05){$K(p,\tfrac14)$};
+ \fill[Ink] (0,0) circle (1.5pt);
+ \foreach \ang in {0,90,180}{\fill[Ink] (\ang:2) circle(1.8pt);}
+\end{tikzpicture}
+\end{center}
+\captionline{3}{For each \(p\), its unit tangent vector chooses a semicircle from \(p\) to \(-p\). Continuity of the field makes these paths vary continuously with \(p\).}
+Homotopy invariance now gives \(1=\deg(\id)=\deg(a)=(-1)^{n+1}\). Hence \(n\) is odd. In
+dimension zero the tangent spaces are zero, so the conclusion also holds there.
+\topic{An explicit field on every odd sphere}
+Conversely, for \(n=2m+1\), rotate each coordinate pair by a quarter-turn. Set
+\[
+ V(x_1,x_2,\ldots,x_{2m+1},x_{2m+2})
+  =(x_2,-x_1,\ldots,x_{2m+2},-x_{2m+1}).
+\]
+Each pair contributes zero to \(x\cdot V(x)\), and \(\|V(x)\|=\|x\|=1\). This gives a
+continuous unit tangent field on all of \(S^{2m+1}\).
+\reading{\ha{39}{Hatcher, \S2.2, Theorem 2.28, p.~135}. See also \hyperref[ref:milnor]{Milnor} for an analytic proof and \hyperref[ref:adams]{Adams} for independent fields.}
+
+
+% ----------------------------------------------------------------------
+% Two power maps
+% ----------------------------------------------------------------------
+\newpage
+\section{Two power maps}\label{sec:powers}
+
+For an integer $k$, the same formula $z\mapsto z^k$ defines a self-map
+of the unit circle and a self-map of the Riemann sphere. What degree
+does it have on each space?
+
+\topic{On the unit circle}
+Give $S^1$ its counterclockwise orientation. Its fundamental class is
+represented by one turn of the loop $\gamma(t)=e^{2\pi i t}$,
+$0\leq t\leq 1$. Under $p_k(z)=z^k$, the loop becomes
+\[
+   (p_k\circ\gamma)(t)=e^{2\pi i k t}.
+\]
+It makes $k$ counterclockwise turns when $k>0$ and $|k|$ clockwise
+turns when $k<0$. When $k=0$, the loop stays at $1$. Thus its signed
+winding number is $k$, giving
+$(p_k)_*[\gamma]=k[\gamma]$ and $\boxed{\deg p_k=k}$.
+
+\topic{On the Riemann sphere}
+Identify $S^2$ with $\widehat{\C}=\C\cup\{\infty\}$, with its complex
+orientation. The extension $P_k$ agrees with $z^k$ for finite
+$z\ne 0$. Continuity determines its values at the two remaining points.
+\[
+\begin{array}{c|ccc}
+        & k>0 & k=0 & k<0\\ \hline
+  P_k(0)      & 0       & 1 & \infty\\
+  P_k(\infty) & \infty  & 1 & 0
+\end{array}
+\]
+
+For $k\ne0$, choose $1$ as a target value. The equation $P_k(z)=1$ is
+equivalent to $z^{|k|}=1$ and has $|k|$ distinct roots. At each such root $\zeta$ the
+derivative is multiplication by $a=k\zeta^{k-1}\ne0$. In oriented
+real coordinates this linear map has determinant
+\[
+  \det\!\begin{pmatrix}
+    \operatorname{Re}a & -\operatorname{Im}a\\
+    \operatorname{Im}a &  \operatorname{Re}a
+  \end{pmatrix}=|a|^2>0.
+\]
+Thus $1$ is a regular value and every preimage contributes local degree
+$+1$. Summing these contributions gives $\boxed{\deg P_k=|k|}$.
+The formula also holds for $k=0$, since $P_0$ is constant.
+
+\topic{The sign at $k=-1$}
+On $S^1$, the reciprocal $1/z=\overline{z}$ reverses the direction of
+travel. On $S^2$, its derivative at the sole preimage of $1$ is
+multiplication by $-1$, a half-turn of the real tangent plane. The
+circle degree is $-1$ and the sphere degree is $+1$.
+
+\reading{Hatcher, \S2.2, \ha{40}{Proposition~2.30, pp.~136--137} (summing local degrees) and \ha{41}{Example~2.32, p.~137} (powers on the circle).}
+
+% ----------------------------------------------------------------------
+% Reading guide
+% ----------------------------------------------------------------------
+
+\newpage
+\section*{Reading guide}\phantomsection\label{sec:reading}
+\addcontentsline{toc}{section}{Reading guide}\markboth{Reading guide}{}
+\topic{Allen Hatcher's \emph{Algebraic Topology}}
+Cambridge University Press, 2002. The links open the freely available chapters at the
+indicated printed pages. \href{https://pi.math.cornell.edu/~hatcher/AT/ATpage.html}{Author's
+book page}.\par
+\begingroup\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\bfseries}p{31mm}X@{}}
+\toprule
+Topic & Where to read\\
+\midrule
+Torus and gluing & \ha{10}{\S2.1, Ex.~2.3, p.~106} (two triangles),
+ \ha{51}{\S2.2, p.~147} (splitting), and
+ \ha{53}{pp.~149--152} (Mayer--Vietoris and Ex.~2.48 on gluing).\\
+Coefficients & \ha{57}{\S2.2, pp.~153--155} on chains,
+ \hc{4}{\S3.A, Thm.~3A.3 and Cor.~3A.4, p.~264} on universal coefficients, and \hc{5}{Prop.~3A.5, pp.~265--266} for the Tor identities.\\
+Cohomology & \hb{11}{\S3.1, Thm.~3.2, p.~195} and \hb{13}{pp.~197--198} for singular cochains.
+\hc{60}{\S3.F, Ex.~4, p.~320} treats divisible coefficients.\\
+Products & \hc{14}{\S3.B, Thms.~3B.5--3B.6, pp.~274--275}. \hb{43}{\S3.2, Ex.~3.23, p.~227}
+describes the coordinate cells of the torus.\\
+Degree and fields & \ha{38}{\S2.2, pp.~134--137}, especially Thm.~2.28 (tangent fields),
+Prop.~2.30 (sum of local degrees) and Ex.~2.32 (circle powers).\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\topic{Papers for further study}
+\begingroup\normalsize\setlength{\parskip}{9pt}
+\phantomsection\label{ref:em}\textbf{S. Eilenberg and S. Mac Lane.}
+“Group extensions and homology.” \emph{Annals of Mathematics} (2) \textbf{43} (1942), 757--831.
+An early treatment of the universal coefficient problem through abelian group extensions.
+\href{https://doi.org/10.2307/1968966}{doi:10.2307/1968966}.\par
+\phantomsection\label{ref:ez}\textbf{S. Eilenberg and J. A. Zilber.}
+“On products of complexes.” \emph{American Journal of Mathematics} \textbf{75} (1953), 200--204.
+The chain-level comparison between products and tensor products supplies the topological step
+in the singular K\"unneth theorem.
+\href{https://doi.org/10.2307/2372629}{doi:10.2307/2372629}\enspace$\cdot$\enspace\href{https://www.maths.ed.ac.uk/~v1ranick/papers/eilenzilb2.pdf}{Read the paper}.\par
+\phantomsection\label{ref:milnor}\textbf{J. Milnor.}
+“Analytic proofs of the ‘hairy ball theorem’ and the Brouwer fixed point theorem.” \emph{American Mathematical Monthly} \textbf{85} (1978), 521--524.
+A short volume argument for the obstruction to a nonzero field on an even sphere.
+\href{https://doi.org/10.2307/2320860}{doi:10.2307/2320860}\enspace$\cdot$\enspace\href{https://web.math.utk.edu/~freire/teaching/m462s20/hairy-ball.pdf}{Read the paper}.\par
+\phantomsection\label{ref:adams}\textbf{J. F. Adams.}
+“Vector fields on spheres.” \emph{Annals of Mathematics} (2) \textbf{75} (1962), 603--632.
+Section~1 states the sharp answer to the stronger question of how many pointwise linearly
+independent tangent fields a sphere admits.
+\href{https://doi.org/10.2307/1970213}{doi:10.2307/1970213}\enspace$\cdot$\enspace\href{https://www.math.ens.psl.eu/~benoist/refs/Adams.pdf}{Read the paper}.\par
+\endgroup
+\end{document}
+

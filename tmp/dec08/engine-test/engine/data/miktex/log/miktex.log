@@ -1,0 +1,1480 @@
+2026-12-08 16:55:18,519+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,522+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,522+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,522+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,522+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,523+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,523+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,525+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,525+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,525+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,562+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,577+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,577+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,577+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,577+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,577+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,578+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,578+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,578+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,578+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,578+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,594+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,609+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,610+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,626+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,626+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,626+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,626+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,626+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,627+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,627+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,627+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,627+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,627+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,644+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,659+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,659+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,659+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,659+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,660+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,676+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,692+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,708+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,724+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,724+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,724+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,724+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,725+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,753+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,753+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,753+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,753+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,753+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,754+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,754+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,754+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,754+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,754+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,768+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,768+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,768+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,769+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,785+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,800+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,800+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,800+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,800+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,800+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,801+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,801+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,801+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,801+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,801+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,816+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,816+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,816+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,816+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,816+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,817+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,817+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,817+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,817+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,817+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,832+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,832+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,832+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,832+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,832+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,833+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,833+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,833+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,833+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,833+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,862+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,862+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,862+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,862+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,862+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,863+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,863+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,863+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,863+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,863+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,878+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,878+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,878+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,878+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,878+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,879+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,879+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,879+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,879+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,879+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,894+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,894+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,894+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,894+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,894+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,895+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,895+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,895+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,895+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,895+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,910+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,911+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,927+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,927+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,927+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,927+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,927+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,928+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,928+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,928+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,928+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,928+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,942+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,971+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,971+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,971+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,971+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,971+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,972+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,972+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,972+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,972+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,972+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:18,988+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,988+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:18,988+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:18,988+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:18,988+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:18,989+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,989+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:18,989+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:18,989+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:18,989+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,003+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,004+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,004+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,004+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,004+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,005+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,005+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,005+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,005+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,005+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,019+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,019+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,019+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,019+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,019+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,020+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,020+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,020+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,020+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,020+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,047+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,047+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,047+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,047+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,047+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,048+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,048+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,048+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,048+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,048+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,069+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,070+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,070+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,070+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,084+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,084+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,084+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,084+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,084+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,085+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,085+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,085+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,085+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,085+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,112+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,112+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,112+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,112+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,112+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,113+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,113+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,113+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,113+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,113+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,128+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,128+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,128+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,128+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,128+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,129+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,129+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,129+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,129+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,129+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,145+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,160+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,160+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,160+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,160+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,160+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,161+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,161+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,161+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,161+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,161+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,190+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,190+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,190+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,190+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,190+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,191+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,191+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,191+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,191+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,191+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,207+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,222+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,223+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,223+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,223+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,238+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,238+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,238+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,238+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,238+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,239+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,239+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,239+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,239+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,239+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,254+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,254+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,254+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,254+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,254+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,255+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,255+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,255+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,255+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,255+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,271+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,299+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,299+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,299+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,299+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,299+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,300+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,300+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,300+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,300+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,300+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,315+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,316+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,316+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,316+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,331+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,346+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,347+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,363+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,363+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,363+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,363+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,363+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,364+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,364+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,364+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,364+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,364+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,379+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,409+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,425+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,426+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,426+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,426+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,426+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,441+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,456+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,457+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,472+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,472+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,472+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,472+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,472+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,473+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,473+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,473+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,473+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,473+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,488+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,488+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,488+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,488+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,488+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,489+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,489+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,489+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,489+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,489+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,503+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,503+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,503+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,503+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,503+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,504+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,504+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,504+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,504+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,504+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,518+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,518+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,518+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,518+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,518+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,519+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,519+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,519+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,519+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,519+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,535+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,551+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,567+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,567+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,567+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,567+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,567+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,568+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,568+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,568+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,568+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,569+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,583+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,583+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,583+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,583+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,583+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,584+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,584+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,584+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,584+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,584+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,598+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,598+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,598+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,598+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,598+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,599+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,599+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,599+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,599+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,599+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,628+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,643+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,643+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,644+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,659+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,659+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,659+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,659+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,660+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,660+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,660+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,661+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,661+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,661+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,675+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,676+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,692+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,706+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,706+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,706+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,707+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,722+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,737+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,737+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,737+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,738+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,753+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,753+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,753+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,753+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,753+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,754+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,754+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,754+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,754+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,754+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,769+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,770+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,785+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,786+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,802+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,803+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,803+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,818+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,818+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,818+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,818+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,818+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,819+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,819+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,819+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,819+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,819+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,834+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,834+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,834+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,834+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,834+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,835+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,835+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,835+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,835+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,835+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,851+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,852+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,852+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,852+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,866+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,866+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,866+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,866+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,866+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,867+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,867+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,867+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,867+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,867+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,883+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,884+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,884+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,884+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,884+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,899+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,915+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,915+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,915+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,915+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,916+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,931+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,931+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,931+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,931+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,931+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,932+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,932+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,932+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,932+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,932+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,955+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,955+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,955+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,955+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,955+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,956+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,956+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,956+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,956+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,956+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,971+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:19,987+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:19,988+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,003+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,004+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,019+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,020+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,035+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,035+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,035+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,035+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,035+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,036+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,036+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,036+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,036+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,036+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,050+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,065+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,065+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,065+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,065+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,065+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,066+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,066+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,066+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,066+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,066+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,081+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,081+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,081+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,081+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,081+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,082+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,082+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,082+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,082+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,082+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,098+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,098+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,098+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,098+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,098+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,099+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,099+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,099+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,099+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,099+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,112+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,112+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,112+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,112+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,112+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,113+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,113+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,113+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,113+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,113+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,129+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,129+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,130+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,144+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,145+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,160+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,176+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,192+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,193+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,193+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,193+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,208+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,224+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,225+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,241+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,241+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,241+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,241+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,241+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,242+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,242+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,242+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,242+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,242+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,255+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,256+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,284+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,284+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,284+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,284+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,284+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,285+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,285+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,285+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,285+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,285+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,299+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,299+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,299+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,299+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,299+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,300+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,300+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,300+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,300+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,300+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,316+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,316+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,316+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,317+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,332+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,348+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,348+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,348+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,348+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,348+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,349+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,349+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,349+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,349+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,349+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,364+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,394+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,395+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,395+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,395+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,395+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,421+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,422+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,422+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,422+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,422+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,442+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,442+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,442+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,442+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,442+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,443+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,443+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,443+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,443+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,443+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,456+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,456+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,457+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,473+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,488+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,488+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,488+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,488+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,489+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,504+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,504+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,504+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,504+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,504+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,505+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,505+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,505+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,505+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,505+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,520+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,520+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,520+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,520+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,520+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,521+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,521+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,521+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,521+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,521+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,536+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,536+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,536+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,536+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,536+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,537+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,537+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,537+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,537+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,537+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,551+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,551+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,551+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,551+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,551+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,552+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,552+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,552+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,552+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,552+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,568+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,583+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,583+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,583+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,583+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,583+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,584+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,584+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,584+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,584+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,584+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,598+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,598+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,598+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,598+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,598+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,599+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,599+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,599+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,599+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,599+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,629+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,629+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,629+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,629+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,629+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,630+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,630+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,630+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,630+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,630+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,646+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,646+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,646+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,646+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,646+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,647+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,647+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,647+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,647+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,647+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,661+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,661+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,661+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,661+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,661+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,662+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,662+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,662+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,662+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,662+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,678+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,678+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,678+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,678+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,678+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,679+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,679+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,679+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,679+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,679+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,695+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,721+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,721+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,721+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,721+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,721+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,722+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,722+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,722+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,722+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,722+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,738+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,753+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,753+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,753+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,753+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,753+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,754+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,754+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,754+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,754+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,754+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,770+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,786+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,786+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,786+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,786+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,786+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,787+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,787+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,787+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,787+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,787+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,802+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,803+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,803+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,803+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,830+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,831+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,847+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,847+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,847+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,847+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,847+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,848+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,848+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,848+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,848+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,848+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,862+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,862+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,862+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,862+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,862+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,863+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,863+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,863+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,863+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,863+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,879+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,879+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,879+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,879+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,879+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,880+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,880+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,880+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,880+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,880+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,895+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,909+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,909+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,909+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,909+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,909+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,910+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,910+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,910+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,910+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,910+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,940+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,955+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,955+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,955+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,955+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,955+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,956+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,956+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,956+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,956+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,956+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,971+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,971+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,971+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,971+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,971+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,972+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,972+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,972+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,972+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,972+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:20,988+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:21,004+0900 FATAL miktex.core - Permission denied: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:21,004+0900 FATAL miktex.core - Function: ofstream::open
+2026-12-08 16:55:21,004+0900 FATAL miktex.core - Result: 13
+2026-12-08 16:55:21,004+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock"
+2026-12-08 16:55:21,004+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\File.cpp:169
+2026-12-08 16:55:21,005+0900 FATAL miktex.core - No such file or directory: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:21,005+0900 FATAL miktex.core - Function: _wopen
+2026-12-08 16:55:21,005+0900 FATAL miktex.core - Result: 2
+2026-12-08 16:55:21,005+0900 FATAL miktex.core - Data: path="C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/lock\package-manager.lock", modeString="rt"
+2026-12-08 16:55:21,005+0900 FATAL miktex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-12-08 16:55:21,018+0900 FATAL miktex.core - The package database is locked and cannot be accessed.
+2026-12-08 16:55:21,018+0900 FATAL miktex.core - Data: 
+2026-12-08 16:55:21,018+0900 FATAL miktex.core - Source: Libraries\MiKTeX\PackageManager\PackageManagerImpl.cpp:111
+2026-12-08 16:55:21,019+0900 FATAL miktex - The package database is locked and cannot be accessed.
+2026-12-08 16:55:21,019+0900 FATAL miktex - Info: 
+2026-12-08 16:55:21,019+0900 FATAL miktex - Source: Libraries\MiKTeX\PackageManager\PackageManagerImpl.cpp
+2026-12-08 16:55:21,019+0900 FATAL miktex - Line: 111
+2026-12-08 16:55:21,020+0900 INFO  miktex - this process (24900) finishes with exit code 1
+2026-12-08 16:55:21,273+0900 INFO  miktex - this is One MiKTeX Utility 1.12 (MiKTeX 26.2)
+2026-12-08 16:55:21,274+0900 INFO  miktex - this process (25748) started by pdflatex in directory D:\downloads\Motivic Seminar\tmp\dec08\engine-test with command line: miktex --disable-installer --quiet fontmaps configure
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,274+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,275+0900 INFO  miktex - Parsing configuration file C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex/config\updmap.cfg...
+2026-12-08 16:55:21,461+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvipdfmx\kanjix.map"...
+2026-12-08 16:55:21,462+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\builtin35.map"...
+2026-12-08 16:55:21,464+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\download35.map"...
+2026-12-08 16:55:21,466+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\ps2pk.map"...
+2026-12-08 16:55:21,485+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\psfonts_pk.map"...
+2026-12-08 16:55:21,490+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\psfonts_t1.map"...
+2026-12-08 16:55:21,511+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\pdftex\pdftex_dl14.map"...
+2026-12-08 16:55:21,532+0900 INFO  miktex - Writing "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\pdftex\pdftex_ndl14.map"...
+2026-12-08 16:55:21,552+0900 INFO  miktex - Copying "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\psfonts_t1.map"
+2026-12-08 16:55:21,552+0900 INFO  miktex -      to "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\dvips\psfonts.map"...
+2026-12-08 16:55:21,554+0900 INFO  miktex - Copying "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\pdftex\pdftex_dl14.map"
+2026-12-08 16:55:21,554+0900 INFO  miktex -      to "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/data\fonts\map\pdftex\pdftex.map"...
+2026-12-08 16:55:21,565+0900 INFO  miktex - running: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-12-08 16:55:21,565+0900 INFO  miktex.core - start process: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-12-08 16:55:21,569+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Access is denied.
+
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Function: RegOpenKeyExW
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Result: 5
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:55:21,570+0900 ERROR miktex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:55:22,259+0900 WARN  miktex.core - still open: C:\Users\atraj\AppData\Local\Programs\MiKTeX\fontconfig/config\fonts.conf.in
+2026-12-08 16:55:22,259+0900 WARN  miktex.core - still open: "D:\downloads\Motivic Seminar\tmp\dec08\engine-test\engine/config\fontconfig\config\fonts.conf"
+2026-12-08 16:55:22,260+0900 INFO  miktex - this process (25748) finishes with exit code 0

@@ -1,0 +1,90 @@
+2026-03-24 02:34:23,636-0700 INFO  miktex-mf - this process (5160) started by miktex-maketfm in directory C:\Users\atraj\AppData\Local\Temp\mik39402 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; nonstopmode; "input rsfs10"
+2026-03-24 02:34:23,636-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 02:34:23,637-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 02:34:23,665-0700 INFO  miktex-mf - going to create file: mf.base
+2026-03-24 02:34:23,665-0700 INFO  miktex-mf.core - start process: miktex --enable-installer formats build mf
+2026-03-24 02:34:24,818-0700 INFO  miktex-mf - this process (8508) started by miktex-makebase in directory C:\Users\atraj\AppData\Local\Temp\mik79969 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --initialize --interaction=nonstopmode --halt-on-error -tcx=cp227.tcx mf.ini
+2026-03-24 02:34:24,818-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 02:34:24,819-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 02:34:24,901-0700 INFO  miktex-mf - this process (8508) finishes with exit code 0
+2026-03-24 02:34:25,214-0700 INFO  miktex-mf - this process (5160) finishes with exit code 0
+2026-03-24 02:34:26,077-0700 INFO  miktex-mf - this process (15824) started by miktex-maketfm in directory C:\Users\atraj\AppData\Local\Temp\mik36580 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; nonstopmode; "input rsfs5"
+2026-03-24 02:34:26,077-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 02:34:26,078-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 02:34:26,143-0700 INFO  miktex-mf - this process (15824) finishes with exit code 0
+2026-03-24 02:44:28,772-0700 INFO  miktex-mf - this process (15208) started by miktex-maketfm in directory C:\Users\atraj\AppData\Local\Temp\mik17002 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; nonstopmode; "input rsfs7"
+2026-03-24 02:44:28,772-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 02:44:28,773-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 02:44:28,839-0700 INFO  miktex-mf - this process (15208) finishes with exit code 0
+2026-03-24 03:07:45,612-0700 INFO  miktex-mf - this process (12152) started by miktex-maketfm in directory C:\Users\atraj\AppData\Local\Temp\mik15499 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; nonstopmode; "input shuffle10"
+2026-03-24 03:07:45,613-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:07:45,614-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:07:45,677-0700 INFO  miktex-mf - this process (12152) finishes with exit code 0
+2026-03-24 03:07:47,002-0700 INFO  miktex-mf - this process (4560) started by miktex-maketfm in directory C:\Users\atraj\AppData\Local\Temp\mik75956 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; nonstopmode; "input shuffle7"
+2026-03-24 03:07:47,003-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:07:47,003-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:07:47,097-0700 INFO  miktex-mf - this process (4560) finishes with exit code 0
+2026-03-24 03:08:11,973-0700 INFO  miktex-mf - this process (2228) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik99953 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input shuffle10"
+2026-03-24 03:08:11,973-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:08:11,974-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:08:12,039-0700 INFO  miktex-mf - this process (2228) finishes with exit code 0
+2026-03-24 03:09:55,445-0700 INFO  miktex-mf - this process (6360) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik39416 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+264/600; nonstopmode; "input shuffle10"
+2026-03-24 03:09:55,445-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:09:55,446-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:09:55,492-0700 INFO  miktex-mf - this process (6360) finishes with exit code 0
+2026-03-24 03:12:22,513-0700 INFO  miktex-mf - this process (3168) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik94733 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=0+480/600; nonstopmode; "input shuffle10"
+2026-03-24 03:12:22,513-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:12:22,514-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:12:22,566-0700 INFO  miktex-mf - this process (3168) finishes with exit code 0
+2026-03-24 03:12:23,859-0700 INFO  miktex-mf - this process (9116) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik29064 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input tcrm0800"
+2026-03-24 03:12:23,859-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 03:12:23,859-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 03:12:24,142-0700 INFO  miktex-mf - this process (9116) finishes with exit code 0
+2026-03-24 06:11:45,390-0700 INFO  miktex-mf - this process (15852) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik44830 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input shuffle7"
+2026-03-24 06:11:45,390-0700 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-24 06:11:45,390-0700 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-24 06:11:45,430-0700 INFO  miktex-mf - this process (15852) finishes with exit code 0
+2026-03-31 20:17:36,477+0530 INFO  miktex-mf - this process (9208) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik93788 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecti1000"
+2026-03-31 20:17:36,477+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:36,478+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:36,943+0530 INFO  miktex-mf - this process (9208) finishes with exit code 0
+2026-03-31 20:17:38,242+0530 INFO  miktex-mf - this process (8720) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik17249 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecbx1000"
+2026-03-31 20:17:38,242+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:38,242+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:38,589+0530 INFO  miktex-mf - this process (8720) finishes with exit code 0
+2026-03-31 20:17:39,714+0530 INFO  miktex-mf - this process (8408) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik73646 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input tcrm1000"
+2026-03-31 20:17:39,714+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:39,715+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:39,926+0530 INFO  miktex-mf - this process (8408) finishes with exit code 0
+2026-03-31 20:17:41,059+0530 INFO  miktex-mf - this process (15008) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik9046 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecbx1200"
+2026-03-31 20:17:41,059+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:41,060+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:41,313+0530 INFO  miktex-mf - this process (15008) finishes with exit code 0
+2026-03-31 20:17:42,441+0530 INFO  miktex-mf - this process (2720) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik72071 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecrm1000"
+2026-03-31 20:17:42,441+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:42,442+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:42,711+0530 INFO  miktex-mf - this process (2720) finishes with exit code 0
+2026-03-31 20:17:43,836+0530 INFO  miktex-mf - this process (13972) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik20977 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecbx1440"
+2026-03-31 20:17:43,836+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:43,837+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:44,081+0530 INFO  miktex-mf - this process (13972) finishes with exit code 0
+2026-03-31 20:17:45,217+0530 INFO  miktex-mf - this process (5672) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik99963 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecrm1200"
+2026-03-31 20:17:45,217+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:45,217+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:45,462+0530 INFO  miktex-mf - this process (5672) finishes with exit code 0
+2026-03-31 20:17:46,629+0530 INFO  miktex-mf - this process (8912) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik95769 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ecrm1728"
+2026-03-31 20:17:46,629+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:17:46,630+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:17:46,899+0530 INFO  miktex-mf - this process (8912) finishes with exit code 0
+2026-03-31 20:29:01,987+0530 INFO  miktex-mf - this process (7600) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik65397 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input eccc1000"
+2026-03-31 20:29:01,987+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:29:01,987+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:29:02,315+0530 INFO  miktex-mf - this process (7600) finishes with exit code 0
+2026-03-31 20:29:03,611+0530 INFO  miktex-mf - this process (9664) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik35660 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input ectt1000"
+2026-03-31 20:29:03,611+0530 INFO  miktex-mf - running on Windows 10.0.26200
+2026-03-31 20:29:03,611+0530 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-03-31 20:29:03,913+0530 INFO  miktex-mf - this process (9664) finishes with exit code 0
+2026-10-28 18:55:30,456+0900 INFO  miktex-mf - this process (3176) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik7639 with command line: miktex-mf.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --undump=mf \mode:=ljfour; \mag:=1+0/600; nonstopmode; "input tcrm1095"
+2026-10-28 18:55:30,457+0900 INFO  miktex-mf - running on Windows 10.0.26300
+2026-10-28 18:55:30,458+0900 INFO  miktex-mf - this is MiKTeX-METAFONT 4.2.0 (2.71828182) (MiKTeX 26.2)
+2026-10-28 18:55:30,563+0900 INFO  miktex-mf - this process (3176) finishes with exit code 0

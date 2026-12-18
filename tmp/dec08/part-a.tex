@@ -1,0 +1,65 @@
+\section{The universal property of a product}
+Let \(A\) and \(B\) be objects of a category \(\mathcal C\). A \emph{product}
+of \(A\) and \(B\) is an object \(P\) with projections
+\(\pi_A\colon P\to A\) and \(\pi_B\colon P\to B\) satisfying the following
+condition. For each pair of morphisms \(a\colon X\to A\) and \(b\colon X\to B\),
+there is a unique morphism \(\langle a,b\rangle\colon X\to P\) such that
+\[
+  \pi_A\circ\langle a,b\rangle=a,\qquad
+  \pi_B\circ\langle a,b\rangle=b .
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,thick,font=\small]
+  \node (x) at (0,1.65) {\(X\)};
+  \node (p) at (0,0) {\(P\)};
+  \node (a) at (-2.5,0) {\(A\)};
+  \node (b) at (2.5,0) {\(B\)};
+  \draw[->] (x) -- node[above left] {\(a\)} (a);
+  \draw[->] (x) -- node[above right] {\(b\)} (b);
+  \draw[->] (p) -- node[below] {\(\pi_A\)} (a);
+  \draw[->] (p) -- node[below] {\(\pi_B\)} (b);
+  \draw[->,dashed,Teal] (x) -- node[right] {\(\langle a,b\rangle\)} (p);
+\end{tikzpicture}
+\end{center}
+
+\paragraph{Why one may write \(A\times B\).}
+Suppose \((P,p_A,p_B)\) and \((Q,q_A,q_B)\) are two products of the same
+objects. The projections from \(P\) determine a unique \(u\colon P\to Q\)
+with \(q_Au=p_A\) and \(q_Bu=p_B\). Reversing the roles gives
+\(v\colon Q\to P\) with \(p_Av=q_A\) and \(p_Bv=q_B\).
+Now \(vu\) and \(\mathrm{id}_P\) have the same two projections, so uniqueness
+gives \(vu=\mathrm{id}_P\). Similarly \(uv=\mathrm{id}_Q\).
+These two identities make \(u\) an \emph{isomorphism} with inverse \(v\).
+Thus \(u\) is the unique isomorphism that preserves both projections.
+
+\paragraph{The four-element example.}
+In \(\mathbf{Set}\), take \(A=\{1,2\}\) and \(B=\{3,4\}\). Their product is
+\(\{(1,3),(1,4),(2,3),(2,4)\}\), with the two coordinate projections.
+For functions \(a\colon X\to A\) and \(b\colon X\to B\), the only possible
+value of \(\langle a,b\rangle(x)\) is \((a(x),b(x))\). This formula gives
+the required function for every \(X\).
+
+\section{Limits and equalizers}
+A \emph{diagram} of shape \(I\) is a functor \(F\colon I\to\mathcal C\).
+A \emph{cone} over \(F\) with vertex \(X\) consists of a morphism
+\(a_i\colon X\to F(i)\) for each object \(i\) of \(I\). For every arrow
+\(\alpha\colon i\to j\) the legs must satisfy \(F(\alpha)\circ a_i=a_j\).
+A \emph{limit} is a cone \((L,(\lambda_i))\) through which each cone factors
+uniquely. Explicitly, each cone \((X,(a_i))\) gives a unique \(h\colon X\to L\) with
+\(\lambda_i\circ h=a_i\) for every \(i\).
+For the discrete category on two objects, the only arrows are identities.
+A cone is then an arbitrary pair of arrows to \(A\) and \(B\), so the limit
+is their product.
+
+For two parallel arrows \(f,g\colon A\to B\), a cone amounts to a map
+\(a\colon X\to A\) satisfying \(fa=ga\), since its leg to \(B\) must be this
+common composite. The limit is the \emph{equalizer}, a map \(e\colon E\to A\)
+with \(fe=ge\) through which each such \(a\) factors uniquely.
+In \(\mathbf{Set}\), \(E=\{x\in A\mid f(x)=g(x)\}\) and \(e\) is the inclusion.
+For homomorphisms of abelian groups, this subgroup is \(\ker(f-g)\).
+
+{\small\color{Muted}\textit{Further reading.}\enspace
+Riehl, \emph{Category Theory in Context},
+\href{https://emilyriehl.github.io/files/context.pdf\#page=104}{p.~84 on universal cones},
+\href{https://emilyriehl.github.io/files/context.pdf\#page=105}{p.~85 on products} and
+\href{https://emilyriehl.github.io/files/context.pdf\#page=106}{p.~86 on equalizers}.\par}

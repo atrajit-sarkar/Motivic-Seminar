@@ -1,0 +1,436 @@
+\session[Manuscript shared by]{meeting:2026-12-15}{15 December 2026}
+  {Abelian categories and factorization}{Yunyang Luo}
+  {Why can a direct sum serve as both a product and a coproduct?
+   The answer uses addition of maps. The second half of the meeting asks
+   why two different factorizations of \(6\) can have the same length.}
+
+% Manuscript pp. 1--3. The blackboard recap continues on the next page.
+\section{Adding maps and taking direct sums}
+In the \hyperref[meeting:2026-12-08]{previous meeting}, a map into a product
+was determined by its projections. In \(\mathbf{Ab}\) we can also build a
+map \emph{out of} the product. Given \(f:A\to T\) and \(g:B\to T\), set
+\(h(a,b)=f(a)+g(b)\). The identity \((a,b)=(a,0)+(0,b)\) forces this
+formula. Which part of the argument still works without elements?
+
+\paragraph{Preadditive categories.}
+In a preadditive category each \(\operatorname{Hom}_{\mathcal C}(X,Y)\)
+is an abelian group, and composition is bilinear. Writing \(fg=f\circ g\),
+we have
+\[
+ (f+g)h=fh+gh,\qquad k(f+g)=kf+kg
+\]
+whenever these composites make sense. Composing with the zero of a Hom
+group on either side gives zero, since composition in each variable is
+a group homomorphism.
+
+\paragraph{Biproducts.}
+Suppose \(P=A\times B\) exists in a preadditive category. Use its
+projections to define \(i_A=\langle 1_A,0\rangle\) and
+\(i_B=\langle 0,1_B\rangle\), where \(1_A\) denotes the identity of \(A\).
+\[
+\begin{tikzpicture}[>=Stealth,thick,baseline=(p.base)]
+ \node (a) at (-2.05,0) {\(A\)};
+ \node (p) at (0,0) {\(P\)};
+ \node (b) at (2.05,0) {\(B\)};
+ \draw[->,Teal] ([yshift=3pt]a.east)--node[above]{\(i_A\)} ([yshift=3pt]p.west);
+ \draw[->,Teal] ([yshift=3pt]b.west)--node[above]{\(i_B\)} ([yshift=3pt]p.east);
+ \draw[->] ([yshift=-3pt]p.west)--node[below]{\(p_A\)} ([yshift=-3pt]a.east);
+ \draw[->] ([yshift=-3pt]p.east)--node[below]{\(p_B\)} ([yshift=-3pt]b.west);
+\end{tikzpicture}
+\qquad
+\begin{aligned}
+ p_A i_A&=1_A,& p_B i_B&=1_B,\\
+ p_A i_B&=0,& p_B i_A&=0.
+\end{aligned}
+\]
+Both projections of \(i_Ap_A+i_Bp_B\) agree with those of \(1_P\).
+Uniqueness in the product property therefore gives \(i_Ap_A+i_Bp_B=1_P\).
+For any \(h:P\to T\) we can now write
+\[
+ h=(hi_A)p_A+(hi_B)p_B .
+\]
+Thus \(h=fp_A+gp_B\) is the unique map with \(hi_A=f\) and \(hi_B=g\).
+This is the coproduct property. With these four maps, \(P\) is the
+\emph{biproduct} \(A\oplus B\). Both parenthesizations of a triple sum
+represent triples of maps into the summands, giving the canonical
+isomorphism \((A\oplus B)\oplus C\cong A\oplus(B\oplus C)\).
+
+\paragraph{The empty sum.}
+An initial object has a unique arrow to every object. A terminal object
+receives a unique arrow from every object. A \emph{zero object} has both
+properties. In a preadditive category the composite \(X\to 0\to Y\)
+is the zero morphism since each leg belongs to a trivial Hom group.
+\begin{center}
+\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+\textbf{Category} & \textbf{Initial object} & \textbf{Terminal object}\\
+\midrule
+\(\mathbf{Set}\) & \(\varnothing\) & A singleton\\
+\(\mathbf{Ring}\) & \(\mathbb Z\) & The zero ring\\
+\(\mathbf{Cat}\) & The empty category & One object, only its identity\\
+\(\mathbf{Ab}\) & The trivial group & The trivial group\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Rings include the zero ring, maps preserve \(1\), and \(\mathbf{Cat}\)
+uses small categories. A preadditive category with finite biproducts,
+including \(0\), is \emph{additive} (\HomAlgPage{2}{Stacks, pp.~2}--\HomAlgPage{3}{3}).
+
+% Manuscript pp. 3--5. Distinguish additive from preabelian.
+\clearpage
+\section{Kernels, cokernels, and abelian categories}
+Let \(f:A\to B\) be a morphism in an additive category. Its \emph{kernel}
+is an equalizer of \(f\) and \(0\). Its \emph{cokernel} is their coequalizer.
+The dashed arrows in the two diagrams express the respective uniqueness
+conditions.
+\[
+\begin{tikzpicture}[>=Stealth,thick,font=\small]
+ \node (K) at (0,0) {\(K\)};
+ \node (A) at (1.8,0) {\(A\)};
+ \node (B) at (3.6,0) {\(B\)};
+ \node (X) at (0,-1.32) {\(X\)};
+ \draw[->] (K)--node[above]{\(i\)}(A);
+ \draw[->] (A)--node[above]{\(f\)}(B);
+ \draw[->] (X)--node[below right]{\(u\)}(A);
+ \draw[->,dashed,Teal] (X)--node[left]{\(\exists!\,\bar u\)}(K);
+ \node (A2) at (6.7,0) {\(A\)};
+ \node (B2) at (8.5,0) {\(B\)};
+ \node (C) at (10.3,0) {\(Q\)};
+ \node (Y) at (10.3,-1.32) {\(Y\)};
+ \draw[->] (A2)--node[above]{\(f\)}(B2);
+ \draw[->] (B2)--node[above]{\(q\)}(C);
+ \draw[->] (B2)--node[below left]{\(v\)}(Y);
+ \draw[->,dashed,Teal] (C)--node[right]{\(\exists!\,\bar v\)}(Y);
+\end{tikzpicture}
+\]
+On the left, \(fi=0\) and every \(u:X\to A\) with \(fu=0\) factors
+uniquely as \(u=i\bar u\). On the right, \(qf=0\) and every \(v:B\to Y\)
+with \(vf=0\) factors uniquely as \(v=\bar vq\). Uniqueness implies that
+\(i\) is monic and \(q\) is epic. For example, if \(ia=ib\), then \(a,b\)
+are two factorizations of the same map through \(i\), so \(a=b\).
+
+An additive category in which every morphism has a kernel and a cokernel
+is \emph{preabelian}. This is the stronger condition included under
+\emph{additive} in the manuscript. A preabelian category is \emph{abelian}
+if every monomorphism is a kernel and every epimorphism is a cokernel.
+Equivalently, the canonical comparison
+\[
+  \operatorname{coim} f=\operatorname{coker}(\ker f)
+  \longrightarrow \ker(\operatorname{coker} f)=\operatorname{im} f
+\]
+is an isomorphism for every \(f\). The arrow is obtained by factoring
+\(f\) through its image and then descending the resulting map to its
+coimage. See \JoycePage{30}{Joyce, slide~30} for the terminology and
+\HomAlgPage{7}{Stacks, Definition~5.1, p.~7} for the comparison.
+
+\paragraph{In abelian groups.}
+Here \(i:\ker f\hookrightarrow A\) is subgroup inclusion and
+\(q:B\to B/f(A)\) is the quotient. The comparison is the first
+isomorphism theorem, \(A/\ker f\xrightarrow{\sim}f(A)\),
+\([a]\mapsto f(a)\). In particular, an injection identifies its source
+with the kernel of the quotient by its image. A surjection identifies
+its target with the quotient by its kernel.
+
+\paragraph{What changes with a topology?}
+In the category of all topological abelian groups and continuous
+homomorphisms, finite sums use the product topology. Kernels have the
+subspace topology and cokernels have the quotient topology. Consider
+\[
+   f:\mathbb R_{\mathrm{discrete}}\longrightarrow\mathbb R_{\mathrm{usual}},
+   \qquad x\longmapsto x .
+\]
+This continuous bijection is monic and epic. Its kernel and cokernel
+are zero, so the comparison is \(f\) itself. The inverse is discontinuous
+because the singleton \(\{0\}\) is open only in the discrete topology.
+Thus \(f\) fails to be a homeomorphism, and this preabelian category
+fails the abelian axiom.
+
+\paragraph{Back to homology.}
+For a chain complex in an abelian category, \(d_nd_{n+1}=0\) gives
+\(\operatorname{im}d_{n+1}\hookrightarrow\ker d_n\). Its cokernel is
+\(H_n\). In \(\mathbf{Ab}\) this recovers the quotient of cycles by
+boundaries used in the \hyperref[sec:nov24-torus]{Mayer--Vietoris calculation}.
+Write \(H_i=H_i(X;\mathbb Z)\) and take \(G\) abelian. The two universal
+coefficient sequences recalled at the board are
+\[
+\begin{aligned}
+ 0 &\longrightarrow H_n\otimes G \longrightarrow H_n(X;G)
+   \longrightarrow \operatorname{Tor}^{\mathbb Z}_1(H_{n-1},G)\longrightarrow 0,\\
+ 0 &\longrightarrow \operatorname{Ext}^1_{\mathbb Z}(H_{n-1},G)
+   \longrightarrow H^n(X;G)\longrightarrow \operatorname{Hom}(H_n,G)
+   \longrightarrow 0 .
+\end{aligned}
+\]
+In both sequences the degree shift occurs in \(H_{n-1}\). See the
+November proofs for \hyperref[sec:nov24-homology]{homology} and
+\hyperref[sec:nov24-cochains]{cohomology}, or Hatcher,
+\HatcherPage{264}{p.~264} and \HatcherPage{195}{p.~195}, respectively.
+
+% Manuscript pp. 5--6. The arrows in the figure are implications.
+\clearpage
+\section{Cancellation and the hierarchy of domains}
+For the rest of the meeting, \(R\) is a commutative ring with \(1\ne0\).
+It is an \emph{integral domain} if \(ab=0\) implies \(a=0\) or \(b=0\).
+Equivalently, multiplication by each \(c\ne0\) is injective. Indeed,
+\(ca=cb\) gives \(c(a-b)=0\), and conversely one can cancel \(c\)
+in \(ca=c0\). In \(\mathbb Z/4\mathbb Z\), the nonzero class of \(2\)
+squares to zero, so cancellation fails.
+
+\paragraph{Every finite domain is a field.}
+For \(c\ne0\), two powers must agree, say \(c^m=c^n\) with \(m>n\ge1\).
+The domain condition gives \(c^n\ne0\). Cancelling \(c^n\) yields
+\(c^{m-n}=1\), so \(c^{-1}=c^{m-n-1}\). Equivalently, the injective
+map \(x\mapsto cx\) on a finite set is surjective and must hit \(1\).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,thick,font=\normalsize,yscale=1.34,
+ dom/.style={inner xsep=6pt,inner ysep=3.3pt},
+ edge/.style={->,Teal,shorten >=1pt,shorten <=1pt}]
+ \node[dom] (F) at (-3.35,0) {Field};
+ \node[dom] (D) at (3.35,0) {Discrete valuation ring};
+ \node[dom] (E) at (0,-.90) {Euclidean domain};
+ \node[dom] (P) at (0,-1.83) {Principal ideal domain};
+ \node[dom,fill=Soft] (U) at (-3.35,-2.84) {Unique factorization domain};
+ \node[dom,fill=Soft] (T) at (3.35,-2.84) {Dedekind domain};
+ \node[dom] (N) at (0,-3.85) {Integrally closed domain};
+ \node[dom] (I) at (0,-4.78) {Integral domain};
+ \node[dom] (R) at (0,-5.71) {Commutative ring};
+ \foreach \a/\b in {F/E,D/E,E/P,P/U,P/T,U/N,T/N,N/I,I/R}
+    \draw[edge] (\a) -- (\b);
+\end{tikzpicture}
+\caption{Each arrow is an implication. The two shaded classes distinguish
+factorization of elements from factorization of ideals. Neither implies the other.}
+\label{fig:dec15-domains}
+\end{figure}
+
+\paragraph{The two routes to division.}
+A Euclidean function \(\delta:R\setminus\{0\}\to\mathbb Z_{\ge0}\)
+allows division \(a=bq+r\) for \(b\ne0\) with \(r=0\) or
+\(\delta(r)<\delta(b)\). A field always gives remainder zero.
+In a discrete valuation ring (DVR), each nonzero element is a unit
+times \(\pi^n\) for a fixed uniformizer \(\pi\) and a unique \(n\ge0\).
+Use \(n\) as the Euclidean function. For \(a,b\ne0\), either
+\(b\mid a\) or \(q=0,\ r=a\) works. A DVR here has a nonzero maximal
+ideal \((\pi)\), which excludes fields.
+
+\paragraph{From division to generators.}
+In a nonzero ideal choose \(b\ne0\) minimizing \(\delta(b)\).
+Dividing any \(a\) in that ideal by \(b\) puts \(r=a-bq\) in the same
+ideal. Minimality forces \(r=0\). Thus the ideal is \((b)\), and the
+zero ideal is \((0)\). This proves that every Euclidean domain is a
+\emph{principal ideal domain} (PID). In a PID a generator of
+\((a,b)\) is a greatest common divisor, since it divides both entries
+and each common divisor divides every linear combination of them.
+
+We follow \CommAlgPage{291}{Stacks, Definition~120.14, p.~291} in allowing
+fields among Dedekind domains. The next two sections explain the two
+branches of Figure~\ref{fig:dec15-domains}.
+
+% Manuscript pp. 6--9 and the closing proposition on p. 10.
+\clearpage
+\section{When do irreducibles behave like primes?}
+Write \(R^\times\) for the units of a domain and \(a\mid b\) when
+\(b=ac\) for some \(c\in R\). Two elements are \emph{associates},
+written \(a\sim b\), if \(a=ub\) for a unit \(u\). For a nonzero
+nonunit \(p\), the two tests are
+\[
+\begin{aligned}
+ p\text{ is irreducible}\quad &\Longleftrightarrow\quad
+   p=xy \ \Longrightarrow\ x\in R^\times\ \text{or}\ y\in R^\times,\\
+ p\text{ is prime}\quad &\Longleftrightarrow\quad
+   p\mid xy\ \Longrightarrow\ p\mid x\ \text{or}\ p\mid y .
+\end{aligned}
+\]
+Each test quantifies over all \(x,y\in R\).
+If \(p\) is prime and \(p=xy\), say \(p\mid x\), write \(x=pc\).
+Then \(p=pcy\) gives \(cy=1\) by cancellation. The other case exchanges
+\(x\) and \(y\). Thus every prime is irreducible.
+
+\subsection{What uniqueness requires}
+In a \emph{unique factorization domain} (UFD) every nonzero nonunit
+admits a factorization into irreducibles. If
+\[
+  a=u p_1\cdots p_r=v q_1\cdots q_s,\qquad u,v\in R^\times,
+\]
+are two such factorizations, then \(r=s\) and a permutation \(\sigma\)
+of \(\{1,\ldots,r\}\) matches \(p_i\sim q_{\sigma(i)}\) for each \(i\).
+A permutation counts repeated factors with their multiplicities.
+
+\paragraph{The converse in a UFD.}
+Let \(p\) be irreducible and write \(xy=pc\).
+If \(xy=0\), one factor is zero and hence divisible by \(p\).
+Otherwise factor \(x,y,c\), allowing the empty product for units.
+Uniqueness matches \(p\) on the right with a factor of \(x\) or of \(y\)
+on the left. Thus \(p\) is prime.
+
+Conversely, once factorizations exist,
+primality of every irreducible implies uniqueness. A factor \(p_1\)
+on one side divides some \(q_j\) on the other, hence is associate to it.
+Cancel this pair, absorb the unit and repeat. One side cannot run out
+first because a product containing a nonunit cannot be a unit.
+
+\paragraph{Why a PID is a UFD.}
+An ascending chain of ideals stabilizes because its union is an ideal
+whose generator already lies in one member. If a nonzero nonunit had
+no irreducible factorization, splitting it into nonunits would leave
+a factor with the same defect. Repeating this would give a strictly
+ascending chain of principal ideals. Finally, for irreducible \(p\),
+each ideal between \((p)\) and \(R\) has a generator dividing \(p\).
+It must equal \((p)\) or \(R\), so \((p)\) is maximal and \(p\) is prime.
+
+Examples include \(\mathbb Z\), fields (vacuously), and polynomial rings
+\(k[x_1,\ldots,x_n]\) over a field, by iterating Gauss's lemma.
+The ring \(k[x,y]\) is a UFD of dimension at least two, as witnessed by
+the chain of prime ideals \((0)\subsetneq(x)\subsetneq(x,y)\).
+Thus it cannot be Dedekind.
+
+\subsection{Why a UFD is integrally closed}
+A domain is \emph{integrally closed} if every element of its fraction field
+satisfying a monic polynomial over the domain belongs to the domain.
+In a UFD write such an element as \(a/b\) in lowest terms. Clearing
+denominators in the monic equation of degree \(n\) gives \(b\mid a^n\).
+Any prime dividing \(b\) would divide \(a\), so \(b\) is a unit.
+
+{\small\color{Muted}\textit{Further reading.}\enspace
+Stacks, \CommAlgPage{288}{irreducibles and uniqueness, p.~288},
+\CommAlgPage{290}{polynomial rings and normality, p.~290}, and
+\CommAlgPage{291}{the dimension criterion, p.~291}.\par}
+
+% Manuscript p. 9. The two occurrences of the prime over 2 coincide.
+\clearpage
+\section{Two factorizations of six}
+A \emph{number field} \(K\) is a finite extension of \(\mathbb Q\).
+Its ring of integers \(\mathcal O_K\) consists of the elements of \(K\)
+satisfying a monic polynomial in \(\mathbb Z[t]\). By
+\MilnePage{59}{Milne, Theorem~3.29, p.~57}, this ring is a \emph{Dedekind
+domain}. In such a domain every nonzero proper ideal factors uniquely
+into nonzero prime ideals up to order
+(\IdealPage{6}{K.~Conrad, Theorem~3.6, p.~6}). A PID has this property
+by factoring generators. Equivalently, a Dedekind domain is a Noetherian
+integrally closed domain in which every nonzero prime ideal is maximal.
+
+\subsection{Factorization of elements}
+Take \(s=\sqrt{-5}\), \(K=\mathbb Q(s)\) and \(R=\mathcal O_K=\mathbb Z[s]\).
+The quadratic integer formula gives this basis since
+\(-5\equiv 3\pmod 4\). The two products
+\[
+                6=2\cdot 3=(1+s)(1-s)
+\]
+have different factors. To prove that neither product can be refined,
+use the multiplicative norm \(N(a+bs)=(a+bs)(a-bs)=a^2+5b^2\).
+Only \(\pm1\) have norm \(1\), so these are precisely the units.
+No element has norm \(2\) or \(3\), since \(b\ne0\) gives norm at least
+\(5\) and neither integer is a square. The norms of \(2,3,1+s,1-s\)
+are \(4,9,6,6\), respectively. Every splitting of one of these norms
+into integers greater than \(1\) requires a \(2\) or a \(3\).
+All four elements are therefore irreducible. Their norms rule out
+associates across the two products. In particular, \(2\) is irreducible
+but fails the prime test. It divides \((1+s)(1-s)\), while neither
+\((1+s)/2\) nor \((1-s)/2\) belongs to \(R\).
+
+\subsection{Factorization of ideals}
+Put \(P=(2,1+s)\) and \(Q_\pm=(3,1\pm s)\). Reduction with
+\(s\mapsto1\) modulo \(2\), or \(s\mapsto\mp1\) modulo \(3\), gives
+\(R/P\cong\mathbb F_2\) and \(R/Q_\pm\cong\mathbb F_3\).
+The two signs give distinct primes over \(3\), but
+\((2,1-s)=(2,1+s)\).
+
+The norm of an ideal \(I\ne0\) is \([R:I]\). It is multiplicative.
+For \(\alpha=a+bs\ne0\), multiplication by \(\alpha\) in the basis \(1,s\)
+has matrix \(\left(\begin{smallmatrix}a&-5b\\ b&a\end{smallmatrix}\right)\).
+Its determinant gives the index of \(\alpha R\) in \(R\), so
+\(N((\alpha))=a^2+5b^2\). We claim that
+\[
+\begin{array}{c@{\qquad}c}
+ (2)=P^2 & (3)=Q_+Q_-\\[3pt]
+ (1+s)=P Q_+ & (1-s)=P Q_-
+\end{array}
+\]
+Indeed \(P^2\subseteq(2)\) since \((1+s)^2=-4+2s\), and both
+ideals have norm \(4\). For the other three identities the generator on
+the left belongs to both displayed primes. Distinct maximal ideals are
+comaximal, so their intersection equals their product. Equality follows
+by comparing norms, respectively \(9,6,6\). Thus both routes give
+\[
+   (6)=\underbrace{P^2}_{(2)}\,\underbrace{Q_+Q_-}_{(3)}
+      =\underbrace{(P Q_+)}_{(1+s)}\,\underbrace{(P Q_-)}_{(1-s)} .
+\]
+The same prime \(P\) occurs twice. The two factorizations of the element
+\(6\) group the four prime ideals differently.
+
+{\small\color{Muted}\textit{Further reading.}\enspace
+B.~Conrad, \QuadraticPage{1}{the quadratic ring, p.~1}, and
+\QuadraticPage{2}{prime ideals above \(2\) and \(3\), p.~2}.\par}
+
+% Manuscript p. 10. Correct the class-number criterion and supply a proof.
+\clearpage
+\section{Class numbers and factorization lengths}
+The \emph{ideal class group} \(\operatorname{Cl}(K)\) is the group of
+nonzero fractional ideals of \(\mathcal O_K\) modulo principal fractional
+ideals. We write it additively, so \([IJ]=[I]+[J]\). Its order
+\(h_K\) is the \emph{class number}. Class number one means every ideal is
+principal. This is equivalent here to unique factorization of elements.
+Indeed in a UFD each nonzero prime ideal contains a prime element, and
+the ideal it generates is already maximal in a Dedekind domain.
+
+\paragraph{Computing the class number in the example.}
+For \(K=\mathbb Q(\sqrt{-5})\), the basis \(1,s\) has discriminant
+\((s-\bar s)^2=-20\). By the
+\MilnePage{72}{Minkowski bound (Milne, Theorem~4.3, p.~70)}, each ideal
+class has an integral representative \(I\) with
+\[
+  N(I)\le \frac{2!}{2^2}\,\frac{4}{\pi}\sqrt{20}
+         =\frac{2\sqrt{20}}{\pi}<3 .
+\]
+Norm \(1\) gives \(R\). An ideal of norm \(2\) has quotient
+\(\mathbb F_2\), where \(s\) must map to \(1\), so it is \(P\).
+This ideal cannot be principal since no element has norm \(2\).
+Hence \(h_K=2\).
+
+\subsection{Carlitz's theorem}
+The \emph{length} of a factorization counts its irreducible factors
+with multiplicity, ignoring units. A domain is \emph{half-factorial}
+if every nonzero nonunit has an irreducible factorization and all such
+factorizations of each fixed element have the same length.
+\[
+ \boxed{\quad \mathcal O_K\ \text{is half-factorial}
+                   \quad\Longleftrightarrow\quad h_K\le 2 .\quad}
+\]
+To characterize \(h_K=2\) exactly, require in addition that unique
+factorization fails. Class number one also gives equal lengths.
+
+\paragraph{How to read a factorization in the class group.}
+For a nonzero nonunit \(x\), factor \((x)\) into prime ideals. Their classes sum to zero.
+A nonempty subcollection has sum zero exactly when its product is
+principal. Thus \(x\) is irreducible exactly when no proper nonempty
+subcollection sums to zero. Otherwise that subcollection and its
+complement give two principal proper ideals whose generators multiply
+to \(x\) up to a unit. Conversely a factorization into two nonunits
+gives such a partition. Partitioning the list of classes into minimal
+zero-sum subsequences therefore gives an irreducible factorization.
+
+\paragraph{If \(h_K\le 2\).}
+Each minimal subsequence is a single principal prime or a pair of nonprincipal
+primes. If \((x)\) contains \(r\) principal and \(t\) nonprincipal prime
+factors with multiplicity, every length is \(r+t/2\). In the example
+\((6)=P^2Q_+Q_-\), all four primes are nonprincipal, so the length is \(2\).
+
+\paragraph{If \(h_K>2\).}
+Use the theorem that \ChapmanPage{2}{each ideal class contains a prime
+ideal}. If \(g\) has order \(n>2\), choose primes \(P_1,P_2\) in the
+classes \(g,-g\). In \(P_1^nP_2^n\), each power gives a minimal zero sum,
+as does each pair \(P_1P_2\). The resulting lengths are \(2\) and \(n\).
+
+If every nonzero class has order two, choose distinct nonzero \(g,h\).
+Take two copies of the triple \(g,h,g+h\). Each triple is a minimal
+zero sum, while pairing equal classes gives three minimal zero sums.
+The product of the corresponding six prime ideals is principal, and a
+generator has factorizations of lengths \(2\) and \(3\).
+
+{\small\color{Muted}\textit{Further reading.}\enspace
+Chapman, \ChapmanPage{1}{statement, p.~1},
+\ChapmanPage{3}{Lemma~1, p.~3},
+\ChapmanPage{4}{Lemma~4, p.~4}, and
+\ChapmanPage{5}{length formula, p.~5}.\par}

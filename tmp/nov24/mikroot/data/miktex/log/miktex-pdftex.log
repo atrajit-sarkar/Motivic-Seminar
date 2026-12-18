@@ -1,0 +1,10 @@
+2026-03-22 07:56:25,047-0700 INFO  miktex-pdftex - this process (8400) started by miktex-makefmt in directory C:\Users\atraj\AppData\Local\Temp\mik80692 with command line: miktex-pdftex.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-03-22 07:56:25,047-0700 INFO  miktex-pdftex - running on Windows 10.0.26200
+2026-03-22 07:56:25,048-0700 INFO  miktex-pdftex - this is MiKTeX-PDFTEX 4.23.0 (1.40.28) (MiKTeX 25.12)
+2026-03-22 07:56:25,063-0700 INFO  miktex-pdftex - allowing known shell commands
+2026-03-22 07:56:37,336-0700 INFO  miktex-pdftex - this process (8400) finishes with exit code 0
+2026-03-22 08:02:57,995-0700 INFO  miktex-pdftex - this process (9372) started by miktex-makefmt in directory C:\Users\atraj\AppData\Local\Temp\mik40297 with command line: miktex-pdftex.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-03-22 08:02:57,996-0700 INFO  miktex-pdftex - running on Windows 10.0.26200
+2026-03-22 08:02:57,996-0700 INFO  miktex-pdftex - this is MiKTeX-PDFTEX 4.26.0 (1.40.29) (MiKTeX 26.2)
+2026-03-22 08:02:58,000-0700 INFO  miktex-pdftex - allowing known shell commands
+2026-03-22 08:03:08,829-0700 INFO  miktex-pdftex - this process (9372) finishes with exit code 0

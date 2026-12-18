@@ -1,0 +1,91 @@
+% Parametric torus taken from the 24 November typeset notes.
+\newcommand{\titleTorus}{%
+  \begingroup
+  \definecolor{torusShadow}{HTML}{91B7B4}%
+  \definecolor{torusLight}{HTML}{F1F7ED}%
+  \definecolor{torusGrid}{HTML}{49827E}%
+  \definecolor{torusRim}{HTML}{275C62}%
+  \definecolor{torusCycle}{HTML}{1D656A}%
+  \begin{tikzpicture}[x=1.275cm,y=1.18575cm,
+    line cap=round,line join=round,
+    declare function={
+      tx(\u,\v)=(2.8+.675*cos(\v))*cos(\u);
+      ty(\u,\v)=.5*(2.8+.675*cos(\v))*sin(\u)+.584567*sin(\v);
+      tang(\u)=atan(1.732051*sin(\u));
+    }]
+  % Precompute each meridional cross section. The visible interval in v is
+  % [t,t+180], and diffuse brightness has the form h*cos(v-p).
+  \foreach \j in {0,...,72}{%
+    \pgfmathsetmacro{\ang}{5*\j}%
+    \pgfmathsetmacro{\tu}{tang(\ang)}%
+    \pgfmathsetmacro{\cU}{cos(\ang)}%
+    \pgfmathsetmacro{\sU}{sin(\ang)}%
+    \pgfmathsetmacro{\lum}{-.39*\cU-.278897*\sU}%
+    \pgfmathsetmacro{\peak}{atan2(.876936,\lum)}%
+    \pgfmathsetmacro{\amp}{sqrt(\lum*\lum+.769018)}%
+    \expandafter\xdef\csname titleTorusSample\j\endcsname{%
+      \noexpand\def\noexpand\tu{\tu}\noexpand\def\noexpand\cU{\cU}%
+      \noexpand\def\noexpand\sU{\sU}\noexpand\def\noexpand\peak{\peak}%
+      \noexpand\def\noexpand\amp{\amp}}%
+  }
+  % A filled patch follows the near boundary forward and the far boundary
+  % backward, so regions around the clear centre are correctly punched out.
+  \def\paintband##1##2{%
+    \gdef\titleTorusLoPath{}\gdef\titleTorusHiPath{}%
+    \foreach \j in {0,...,72}{%
+      \csname titleTorusSample\j\endcsname
+      \pgfmathsetmacro{\spread}{acos(max(-1,min(1,##1/\amp)))}%
+      \foreach \side/\vEdge in {l/{max(\tu,\peak-\spread)},
+                               h/{min(\tu+180,\peak+\spread)}}{%
+        \pgfmathsetmacro{\vEdge}{\vEdge}%
+        \pgfmathsetmacro{\rad}{2.8+.675*cos(\vEdge)}%
+        \pgfmathsetmacro{\X}{\rad*\cU}%
+        \pgfmathsetmacro{\Y}{.5*\rad*\sU+.584567*sin(\vEdge)}%
+        \if l\side
+          \ifnum\j=0 \xdef\titleTorusLoPath{(\X,\Y)}%
+          \else      \xdef\titleTorusLoPath{\titleTorusLoPath--(\X,\Y)}\fi
+        \else        \xdef\titleTorusHiPath{(\X,\Y)--\titleTorusHiPath}\fi
+      }
+    }
+    \path[fill=##2] \titleTorusLoPath--\titleTorusHiPath cycle;
+  }
+  \paintband{-1}{torusShadow}
+  \foreach \level/\shade in {-.694/11,-.588/19,-.482/26,-.376/33,
+    -.271/39,-.165/46,-.059/52,.047/57,.153/63,.259/69,.365/74,
+    .471/79,.576/85,.682/90,.788/95,.894/100}{%
+    \paintband{\level}{torusLight!\shade!torusShadow}}
+  % Coordinate circles are clipped analytically by the sign of n dot view.
+  \def\meridian##1##2{%
+    \pgfmathsetmacro{\va}{tang(##1)}%
+    \pgfmathsetmacro{\vb}{\va+180}%
+    \draw[##2] plot[domain=\va:\vb,samples=41,variable=\v]
+      ({tx(##1,\v)},{ty(##1,\v)});}
+  \def\parallelcurve##1##2##3##4{%
+    \draw[##4] plot[domain=##2:##3,samples=85,variable=\u]
+      ({tx(\u,##1)},{ty(\u,##1)});}
+  \tikzset{meridional/.style={torusGrid!82!torusLight,line width=.31pt},
+    parallel/.style={torusGrid!72!torusLight,line width=.27pt},
+    cycle accent/.style={torusCycle,line width=1pt}}
+  \foreach \lat in {0,36,...,324}{%
+    \pgfmathsetmacro{\bound}{.5773503*tan(\lat)}%
+    \pgfmathsetmacro{\face}{cos(\lat)}%
+    \pgfmathsetmacro{\endang}{asin(max(-1,min(1,\bound)))}%
+    \ifdim\face pt>0pt
+      \pgfmathsetmacro{\startang}{-180-\endang}%
+      \parallelcurve{\lat}{\startang}{\endang}{parallel}
+    \else
+      \pgfmathsetmacro{\otherang}{180-\endang}%
+      \parallelcurve{\lat}{\endang}{\otherang}{parallel}
+    \fi}
+  \foreach \u in {0,18,...,342}{\meridian{\u}{meridional}}
+  \parallelcurve{90}{0}{360}{cycle accent}
+  \meridian{-54}{Copper,line width=1.08pt}
+  \foreach \off in {0,180}{%
+    \draw[torusRim,line width=.64pt] plot[smooth cycle,domain=0:355,
+      samples=72,variable=\u]
+      ({tx(\u,tang(\u)+\off)},{ty(\u,tang(\u)+\off)});}
+  \end{tikzpicture}%
+  \endgroup
+}
+\resizebox{.83\linewidth}{!}{\titleTorus}
+\par\smallskip{\small\sffamily\color{Muted}A longitude and a meridian on the torus.}

@@ -1,0 +1,96 @@
+2026-03-24 03:08:13,272-0700 INFO  miktex-gftopk - this process (16036) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik99953 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose shuffle10.600gf shuffle10.pk
+2026-03-24 03:08:13,272-0700 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-24 03:08:13,273-0700 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-24 03:08:13,313-0700 INFO  miktex-gftopk - this process (16036) finishes with exit code 0
+2026-03-24 03:08:13,313-0700 WARN  miktex-gftopk.core - still open: shuffle10.600gf
+2026-03-24 03:08:13,313-0700 WARN  miktex-gftopk.core - still open: shuffle10.pk
+2026-03-24 03:09:55,818-0700 INFO  miktex-gftopk - this process (12916) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik39416 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose shuffle10.864gf shuffle10.pk
+2026-03-24 03:09:55,818-0700 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-24 03:09:55,819-0700 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-24 03:09:55,856-0700 INFO  miktex-gftopk - this process (12916) finishes with exit code 0
+2026-03-24 03:09:55,857-0700 WARN  miktex-gftopk.core - still open: shuffle10.864gf
+2026-03-24 03:09:55,857-0700 WARN  miktex-gftopk.core - still open: shuffle10.pk
+2026-03-24 03:12:22,938-0700 INFO  miktex-gftopk - this process (4104) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik94733 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose shuffle10.480gf shuffle10.pk
+2026-03-24 03:12:22,939-0700 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-24 03:12:22,939-0700 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-24 03:12:22,941-0700 INFO  miktex-gftopk - this process (4104) finishes with exit code 0
+2026-03-24 03:12:22,941-0700 WARN  miktex-gftopk.core - still open: shuffle10.480gf
+2026-03-24 03:12:22,942-0700 WARN  miktex-gftopk.core - still open: shuffle10.pk
+2026-03-24 03:12:24,471-0700 INFO  miktex-gftopk - this process (12716) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik29064 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose tcrm0800.600gf tcrm0800.pk
+2026-03-24 03:12:24,472-0700 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-24 03:12:24,472-0700 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-24 03:12:24,475-0700 INFO  miktex-gftopk - this process (12716) finishes with exit code 0
+2026-03-24 03:12:24,475-0700 WARN  miktex-gftopk.core - still open: tcrm0800.600gf
+2026-03-24 03:12:24,475-0700 WARN  miktex-gftopk.core - still open: tcrm0800.pk
+2026-03-24 06:11:45,747-0700 INFO  miktex-gftopk - this process (14256) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik44830 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose shuffle7.600gf shuffle7.pk
+2026-03-24 06:11:45,747-0700 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-24 06:11:45,748-0700 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-24 06:11:45,749-0700 INFO  miktex-gftopk - this process (14256) finishes with exit code 0
+2026-03-24 06:11:45,749-0700 WARN  miktex-gftopk.core - still open: shuffle7.pk
+2026-03-24 06:11:45,750-0700 WARN  miktex-gftopk.core - still open: shuffle7.600gf
+2026-03-31 20:17:37,275+0530 INFO  miktex-gftopk - this process (9148) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik93788 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecti1000.600gf ecti1000.pk
+2026-03-31 20:17:37,275+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:37,276+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:37,282+0530 INFO  miktex-gftopk - this process (9148) finishes with exit code 0
+2026-03-31 20:17:37,283+0530 WARN  miktex-gftopk.core - still open: ecti1000.600gf
+2026-03-31 20:17:37,283+0530 WARN  miktex-gftopk.core - still open: ecti1000.pk
+2026-03-31 20:17:38,889+0530 INFO  miktex-gftopk - this process (15464) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik17249 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecbx1000.600gf ecbx1000.pk
+2026-03-31 20:17:38,889+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:38,889+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:38,894+0530 INFO  miktex-gftopk - this process (15464) finishes with exit code 0
+2026-03-31 20:17:38,895+0530 WARN  miktex-gftopk.core - still open: ecbx1000.pk
+2026-03-31 20:17:38,895+0530 WARN  miktex-gftopk.core - still open: ecbx1000.600gf
+2026-03-31 20:17:40,229+0530 INFO  miktex-gftopk - this process (5128) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik73646 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose tcrm1000.600gf tcrm1000.pk
+2026-03-31 20:17:40,230+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:40,230+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:40,233+0530 INFO  miktex-gftopk - this process (5128) finishes with exit code 0
+2026-03-31 20:17:40,233+0530 WARN  miktex-gftopk.core - still open: tcrm1000.pk
+2026-03-31 20:17:40,233+0530 WARN  miktex-gftopk.core - still open: tcrm1000.600gf
+2026-03-31 20:17:41,614+0530 INFO  miktex-gftopk - this process (14572) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik9046 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecbx1200.600gf ecbx1200.pk
+2026-03-31 20:17:41,614+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:41,615+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:41,620+0530 INFO  miktex-gftopk - this process (14572) finishes with exit code 0
+2026-03-31 20:17:41,620+0530 WARN  miktex-gftopk.core - still open: ecbx1200.600gf
+2026-03-31 20:17:41,620+0530 WARN  miktex-gftopk.core - still open: ecbx1200.pk
+2026-03-31 20:17:43,014+0530 INFO  miktex-gftopk - this process (8368) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik72071 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecrm1000.600gf ecrm1000.pk
+2026-03-31 20:17:43,014+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:43,015+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:43,019+0530 INFO  miktex-gftopk - this process (8368) finishes with exit code 0
+2026-03-31 20:17:43,020+0530 WARN  miktex-gftopk.core - still open: ecrm1000.pk
+2026-03-31 20:17:43,020+0530 WARN  miktex-gftopk.core - still open: ecrm1000.600gf
+2026-03-31 20:17:44,384+0530 INFO  miktex-gftopk - this process (14548) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik20977 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecbx1440.600gf ecbx1440.pk
+2026-03-31 20:17:44,384+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:44,385+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:44,391+0530 INFO  miktex-gftopk - this process (14548) finishes with exit code 0
+2026-03-31 20:17:44,392+0530 WARN  miktex-gftopk.core - still open: ecbx1440.600gf
+2026-03-31 20:17:44,392+0530 WARN  miktex-gftopk.core - still open: ecbx1440.pk
+2026-03-31 20:17:45,766+0530 INFO  miktex-gftopk - this process (14440) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik99963 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecrm1200.600gf ecrm1200.pk
+2026-03-31 20:17:45,766+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:45,767+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:45,772+0530 INFO  miktex-gftopk - this process (14440) finishes with exit code 0
+2026-03-31 20:17:45,772+0530 WARN  miktex-gftopk.core - still open: ecrm1200.pk
+2026-03-31 20:17:45,772+0530 WARN  miktex-gftopk.core - still open: ecrm1200.600gf
+2026-03-31 20:17:47,201+0530 INFO  miktex-gftopk - this process (15596) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik95769 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ecrm1728.600gf ecrm1728.pk
+2026-03-31 20:17:47,201+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:17:47,202+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:17:47,209+0530 INFO  miktex-gftopk - this process (15596) finishes with exit code 0
+2026-03-31 20:17:47,209+0530 WARN  miktex-gftopk.core - still open: ecrm1728.pk
+2026-03-31 20:17:47,209+0530 WARN  miktex-gftopk.core - still open: ecrm1728.600gf
+2026-03-31 20:29:02,644+0530 INFO  miktex-gftopk - this process (11768) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik65397 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose eccc1000.600gf eccc1000.pk
+2026-03-31 20:29:02,645+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:29:02,645+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:29:02,650+0530 INFO  miktex-gftopk - this process (11768) finishes with exit code 0
+2026-03-31 20:29:02,650+0530 WARN  miktex-gftopk.core - still open: eccc1000.600gf
+2026-03-31 20:29:02,650+0530 WARN  miktex-gftopk.core - still open: eccc1000.pk
+2026-03-31 20:29:04,379+0530 INFO  miktex-gftopk - this process (16264) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik35660 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose ectt1000.600gf ectt1000.pk
+2026-03-31 20:29:04,380+0530 INFO  miktex-gftopk - running on Windows 10.0.26200
+2026-03-31 20:29:04,380+0530 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-03-31 20:29:04,384+0530 INFO  miktex-gftopk - this process (16264) finishes with exit code 0
+2026-03-31 20:29:04,385+0530 WARN  miktex-gftopk.core - still open: ectt1000.600gf
+2026-03-31 20:29:04,385+0530 WARN  miktex-gftopk.core - still open: ectt1000.pk
+2026-10-28 18:55:31,778+0900 INFO  miktex-gftopk - this process (11312) started by miktex-makepk in directory C:\Users\atraj\AppData\Local\Temp\mik7639 with command line: miktex-gftopk.exe --miktex-enable-installer --miktex-disable-maintenance --miktex-disable-diagnose tcrm1095.600gf tcrm1095.pk
+2026-10-28 18:55:31,779+0900 INFO  miktex-gftopk - running on Windows 10.0.26300
+2026-10-28 18:55:31,780+0900 INFO  miktex-gftopk - this is MiKTeX-GFTOPK  (MiKTeX 26.2)
+2026-10-28 18:55:31,783+0900 INFO  miktex-gftopk - this process (11312) finishes with exit code 0
+2026-10-28 18:55:31,784+0900 WARN  miktex-gftopk.core - still open: tcrm1095.600gf
+2026-10-28 18:55:31,784+0900 WARN  miktex-gftopk.core - still open: tcrm1095.pk

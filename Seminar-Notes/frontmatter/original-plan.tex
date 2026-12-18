@@ -1,0 +1,40 @@
+% Keep the plan's native page dimensions and original black typography.
+\begingroup
+\newsavebox{\originalplanpage}
+\sbox{\originalplanpage}{\includegraphics[page=1]{frontmatter/study-plan-2026-10-28.pdf}}
+\setlength{\paperwidth}{\wd\originalplanpage}
+\setlength{\paperheight}{\dimexpr\ht\originalplanpage+\dp\originalplanpage\relax}
+\ifdefined\pdfpagewidth
+  \setlength{\pdfpagewidth}{\paperwidth}\setlength{\pdfpageheight}{\paperheight}
+\else\ifdefined\pagewidth
+  \setlength{\pagewidth}{\paperwidth}\setlength{\pageheight}{\paperheight}
+\fi\fi
+\let\OriginalPlanGraphic\includegraphics
+\renewcommand{\includegraphics}[2][]{\textcolor{black}{\OriginalPlanGraphic[#1]{#2}}}
+% Transparent links on the original plan, measured in PDF points from the top left.
+% The XeTeX driver discards a hyperlink whose entire contents are invisible.
+% Give that driver the clickable rectangle directly.
+\ifdefined\XeTeXversion
+  \newcommand{\planlink}[5]{\put(#1bp,-#2bp){%
+    \special{pdf:ann width #3bp height #4bp depth 0bp
+      << /Subtype /Link /Border [0 0 0] /A << /S /URI
+      /URI (https://pi.math.cornell.edu/\string~hatcher/AT/AT.pdf\string##page=\number\numexpr#5+9\relax) >> >>}}}
+\else
+  \newcommand{\planlink}[5]{\put(#1bp,-#2bp){\HatcherPage{#5}{\phantom{\rule{#3bp}{#4bp}}}}}
+\fi
+\AddToHook{shipout/foreground}[planreading]{%
+  \ifnum\value{page}=2
+    \planlink{237.08}{361.39}{97.99}{9.96}{97}
+    \planlink{135.20}{385.30}{83.07}{9.96}{108}
+    \planlink{250.94}{385.30}{93.02}{9.96}{110}
+    \planlink{202.62}{405.14}{98.13}{9.96}{132}
+    \planlink{254.97}{448.89}{43.83}{9.96}{1}
+  \else\ifnum\value{page}=3
+    \planlink{235.93}{69.74}{98.81}{9.96}{113}
+  \fi\fi}
+\includepdf[pages=-,fitpaper=true,noautoscale=true,pagecommand={\thispagestyle{empty}},
+  pagecommand*={\thispagestyle{empty}\phantomsection\label{plan:issued}%
+  \addcontentsline{toc}{chapter}{Study plan, 28 October 2026}}]
+  {frontmatter/study-plan-2026-10-28.pdf}
+\RemoveFromHook{shipout/foreground}[planreading]
+\endgroup

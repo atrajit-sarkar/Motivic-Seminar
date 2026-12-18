@@ -1,0 +1,8 @@
+2026-11-19 15:20:30,961+0900 INFO  pdffonts - this process (5720) started by bash in directory C:\Users\atraj\Downloads\papers\relations and derivatives with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdffonts.exe 2602.08176v2.pdf
+2026-11-19 15:20:30,961+0900 INFO  pdffonts - running on Windows 10.0.26300
+2026-11-19 15:20:31,294+0900 INFO  pdffonts - this process (5720) finishes with exit code 0
+2026-11-19 15:20:31,295+0900 WARN  pdffonts - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:21:57,243+0900 INFO  pdffonts - this process (8484) started by bash in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdffonts.exe build/lemma_2_19_derivation.pdf
+2026-11-19 15:21:57,245+0900 INFO  pdffonts - running on Windows 10.0.26300
+2026-11-19 15:21:57,279+0900 INFO  pdffonts - this process (8484) finishes with exit code 0
+2026-11-19 15:21:57,280+0900 WARN  pdffonts - minor issue: It has been a long time since you have checked for MiKTeX updates.

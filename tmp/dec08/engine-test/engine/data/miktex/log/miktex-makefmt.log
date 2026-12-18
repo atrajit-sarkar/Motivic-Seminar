@@ -1,0 +1,510 @@
+2026-11-24 17:37:07,366+0900 INFO  miktex-makefmt - this process (9448) started by miktex in directory D:\downloads\Motivic Seminar\tmp\tex-engine with command line: miktex-makefmt.exe --engine=pdftex --dest-name=pdflatex --no-dump pdflatex.ini --engine-option=-tcx=cp227.tcx --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:37:07,366+0900 INFO  miktex-makefmt - running on Windows 10.0.26300
+2026-11-24 17:37:07,366+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,366+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,366+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,366+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,368+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,369+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,370+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,371+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,372+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,372+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,372+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,372+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:07,372+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,390+0900 INFO  makefmt - found input file: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex\latex\tex-ini-files\pdflatex.ini
+2026-11-24 17:37:07,392+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,392+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,392+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,392+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,393+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,394+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,394+0900 INFO  makefmt - Creating the pdflatex format file...
+2026-11-24 17:37:07,598+0900 INFO  makefmt - Running miktex-pdftex.exe...
+2026-11-24 17:37:07,599+0900 INFO  makefmt - running: miktex-pdftex.exe --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:37:07,599+0900 INFO  miktex-makefmt.core - start process: miktex-pdftex.exe --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,605+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:07,607+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:07,607+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:07,607+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:07,607+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:07,607+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:18,801+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex\log\makefmt\pdflatex\2026-11-24-17-37-07.log"...
+2026-11-24 17:37:19,052+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex/data/le/pdftex\pdflatex.fmt"...
+2026-11-24 17:37:19,066+0900 INFO  miktex-makefmt - this process (9448) finishes with exit code 0
+2026-11-24 17:37:19,066+0900 WARN  miktex-makefmt.core - still open: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/config\pdftexconfig.tex.in
+2026-11-24 17:37:19,066+0900 WARN  miktex-makefmt.core - still open: "D:\downloads\Motivic Seminar\tmp\tex-engine/config\tex\generic\config\pdftexconfig.tex"
+2026-11-24 17:37:42,383+0900 INFO  miktex-makefmt - this process (1432) started by miktex in directory D:\downloads\Motivic Seminar\tmp\tex-engine with command line: miktex-makefmt.exe --engine=pdftex --dest-name=pdflatex --no-dump pdflatex.ini --engine-option=-tcx=cp227.tcx --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:37:42,384+0900 INFO  miktex-makefmt - running on Windows 10.0.26300
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,384+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,385+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,386+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:37:42,387+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,392+0900 INFO  makefmt - found input file: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex\latex\tex-ini-files\pdflatex.ini
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,394+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,395+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,396+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,396+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,396+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,396+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,396+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,396+0900 INFO  makefmt - Creating the pdflatex format file...
+2026-11-24 17:37:42,406+0900 INFO  makefmt - Running miktex-pdftex.exe...
+2026-11-24 17:37:42,406+0900 INFO  makefmt - running: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:37:42,406+0900 INFO  miktex-makefmt.core - start process: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,411+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,412+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:42,413+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:37:42,413+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:37:42,413+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:37:42,413+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:37:42,413+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:37:55,910+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex\log\makefmt\pdflatex\2026-11-24-17-37-42.log"...
+2026-11-24 17:37:56,026+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex/data/le/pdftex\pdflatex.fmt"...
+2026-11-24 17:37:56,040+0900 INFO  miktex-makefmt - this process (1432) finishes with exit code 0
+2026-11-24 17:37:56,040+0900 WARN  miktex-makefmt.core - still open: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/config\pdftexconfig.tex.in
+2026-11-24 17:37:56,041+0900 WARN  miktex-makefmt.core - still open: "D:\downloads\Motivic Seminar\tmp\tex-engine/config\tex\generic\config\pdftexconfig.tex"
+2026-11-24 17:38:05,172+0900 INFO  miktex-makefmt - this process (12040) started by miktex in directory D:\downloads\Motivic Seminar with command line: miktex-makefmt.exe --engine=pdftex --dest-name=pdflatex --no-dump pdflatex.ini --engine-option=-tcx=cp227.tcx --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:38:05,172+0900 INFO  miktex-makefmt - running on Windows 10.0.26300
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,172+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,173+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,174+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:38:05,175+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,181+0900 INFO  makefmt - found input file: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex\latex\tex-ini-files\pdflatex.ini
+2026-11-24 17:38:05,182+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,182+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,182+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,182+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,182+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,183+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,184+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,185+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,185+0900 INFO  makefmt - Creating the pdflatex format file...
+2026-11-24 17:38:05,194+0900 INFO  makefmt - Running miktex-pdftex.exe...
+2026-11-24 17:38:05,194+0900 INFO  makefmt - running: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:38:05,194+0900 INFO  miktex-makefmt.core - start process: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,199+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,200+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:05,201+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:38:05,201+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:38:05,201+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:38:05,201+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:38:05,201+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:38:18,320+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex\log\makefmt\pdflatex\2026-11-24-17-38-05.log"...
+2026-11-24 17:38:18,486+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex/data/le/pdftex\pdflatex.fmt"...
+2026-11-24 17:38:18,505+0900 INFO  miktex-makefmt - this process (12040) finishes with exit code 0
+2026-11-24 17:38:18,505+0900 WARN  miktex-makefmt.core - still open: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/config\pdftexconfig.tex.in
+2026-11-24 17:38:18,505+0900 WARN  miktex-makefmt.core - still open: "D:\downloads\Motivic Seminar\tmp\tex-engine/config\tex\generic\config\pdftexconfig.tex"
+2026-11-24 17:40:11,605+0900 INFO  miktex-makefmt - this process (3380) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-makefmt.exe --engine=pdftex --dest-name=pdflatex --no-dump pdflatex.ini --engine-option=-tcx=cp227.tcx --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:40:11,605+0900 INFO  miktex-makefmt - running on Windows 10.0.26300
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,606+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:40:11,607+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,608+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:40:11,609+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,617+0900 INFO  makefmt - found input file: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex\latex\tex-ini-files\pdflatex.ini
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,619+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,620+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,621+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,621+0900 INFO  makefmt - Creating the pdflatex format file...
+2026-11-24 17:40:11,632+0900 INFO  makefmt - Running miktex-pdftex.exe...
+2026-11-24 17:40:11,632+0900 INFO  makefmt - running: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:40:11,632+0900 INFO  miktex-makefmt.core - start process: miktex-pdftex.exe --miktex-disable-installer --miktex-disable-maintenance --miktex-disable-diagnose --interaction=nonstopmode --initialize --halt-on-error --alias=pdflatex --job-name=pdflatex -tcx=cp227.tcx --enable-etex pdflatex.ini
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,638+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,639+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Access is denied.
+
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Function: RegOpenKeyExW
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Result: 5
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:40:11,640+0900 ERROR miktex-makefmt.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:40:27,850+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex\log\makefmt\pdflatex\2026-11-24-17-40-11.log"...
+2026-11-24 17:40:27,966+0900 INFO  makefmt - Installing "D:\downloads\Motivic Seminar\tmp\tex-engine/data\miktex/data/le/pdftex\pdflatex.fmt"...
+2026-11-24 17:40:27,984+0900 INFO  miktex-makefmt - this process (3380) finishes with exit code 0
+2026-11-24 17:40:27,985+0900 WARN  miktex-makefmt.core - still open: C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/config\pdftexconfig.tex.in
+2026-11-24 17:40:27,985+0900 WARN  miktex-makefmt.core - still open: "D:\downloads\Motivic Seminar\tmp\tex-engine/config\tex\generic\config\pdftexconfig.tex"

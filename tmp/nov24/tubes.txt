@@ -1,0 +1,106 @@
+\begin{figure}[htbp]
+\centering
+% All four objects are vector drawings. In the torus view, t selects
+% the visible half of each meridian of the parametrized torus.
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,font=\small,
+  declare function={
+   nvlim(\u)=atan(1.73205*sin(\u));
+   nvx(\u,\v)=(1.06+.29*cos(\v))*cos(\u);
+   nvy(\u,\v)=.53*(1.06+.29*cos(\v))*sin(\u)+.848*.29*sin(\v);
+   nbvis(\u)=atan(-.57735*cos(\u));
+   nbx(\u,\v)=.866*(.70+.30*cos(\v))*cos(\u)-.15*sin(\v);
+   nby(\u,\v)=(.70+.30*cos(\v))*sin(\u);
+  }]
+% The two parts of the torus are painted back to front in projection.
+\begin{scope}[shift={(0,0)},scale=1.05]
+ \foreach \ua/\ub in {0/180,180/360}{
+  \foreach \i in {0,...,14}{
+   \pgfmathsetmacro{\va}{12*\i}
+   \pgfmathsetmacro{\vb}{12*(\i+1)}
+   \pgfmathtruncatemacro{\brightness}{22+65*sin(\va+6)}
+   \path[fill=white!\brightness!Teal,draw=white!\brightness!Teal,line width=.25pt]
+    plot[domain=\ua:\ub,samples=33,variable=\u] ({nvx(\u,nvlim(\u)+\va)},{nvy(\u,nvlim(\u)+\va)})
+    --plot[domain=\ub:\ua,samples=33,variable=\u] ({nvx(\u,nvlim(\u)+\vb)},{nvy(\u,nvlim(\u)+\vb)}) --cycle;
+  }
+  \foreach \i in {0,1,...,5}{
+   \pgfmathsetmacro{\u}{\ua+30*\i}
+   \draw[Teal!65!white,line width=.30pt] plot[domain=0:180,samples=21,variable=\v]
+      ({nvx(\u,nvlim(\u)+\v)},{nvy(\u,nvlim(\u)+\v)});
+  }
+ }
+ \foreach \delta in {0,180}{
+   \draw[Teal!85!black,line width=.55pt] plot[smooth cycle,domain=0:355,samples=72,variable=\u]
+       ({nvx(\u,nvlim(\u)+\delta)},{nvy(\u,nvlim(\u)+\delta)});
+ }
+\end{scope}
+% Each bent band is a semicircular tube with two straight product
+% collars. Reflect the second view so the pairs of open mouths face.
+\foreach \xx/\sgn/\body in {3.36/1/Teal,7.52/-1/Muted}{
+ \begin{scope}[shift={(\xx,0)},xscale=\sgn]
+  \foreach \i in {0,...,19}{
+   \pgfmathsetmacro{\va}{9*\i}
+   \pgfmathsetmacro{\vb}{9*(\i+1)}
+   \pgfmathtruncatemacro{\br}{15+73*sin(\va+4.5)}
+   \path[fill=white!\br!\body,draw=white!\br!\body,line width=.22pt]
+    plot[domain=90:270,samples=29,variable=\u] ({nbx(\u,nbvis(\u)+\va)},{nby(\u,nbvis(\u)+\va)})
+    --plot[domain=270:90,samples=29,variable=\u] ({nbx(\u,nbvis(\u)+\vb)},{nby(\u,nbvis(\u)+\vb)}) --cycle;
+   \foreach \yy/\sy/\collar in {.70/1/Copper,-.70/-1/Teal}{
+    \foreach \xlo/\xhi/\col in {0/.53/\body,.53/1.23/\collar}{
+     \path[fill=white!\br!\col,draw=white!\br!\col,line width=.20pt]
+      ({\xlo-.15*sin(\va)},{\yy+\sy*.30*cos(\va)}) --
+      ({\xhi-.15*sin(\va)},{\yy+\sy*.30*cos(\va)}) --
+      ({\xhi-.15*sin(\vb)},{\yy+\sy*.30*cos(\vb)}) --
+      ({\xlo-.15*sin(\vb)},{\yy+\sy*.30*cos(\vb)}) --cycle;
+    }
+   }
+  }
+  \foreach \d in {0,180}{
+   \draw[\body!85!black,line width=.55pt]
+    (1.23,{.70+.30*cos(\d)}) --(0,{.70+.30*cos(\d)})
+    --plot[domain=90:270,samples=30,variable=\u]
+      ({nbx(\u,nbvis(\u)+\d)},{nby(\u,nbvis(\u)+\d)})
+    --(1.23,{-.70-.30*cos(\d)});
+  }
+  \foreach \yy/\sy/\c in {.70/1/Copper,-.70/-1/Teal}{
+   \draw[\c!75!black,line width=.45pt] plot[domain=0:180,samples=22,variable=\v]
+        ({.53-.15*sin(\v)},{\yy+\sy*.30*cos(\v)});
+   \shade[top color=\c!80!black,bottom color=\c!18!white,draw=\c!65!black,line width=.8pt]
+       (1.23,\yy) ellipse[x radius=.15,y radius=.30];
+   \draw[white,line width=.32pt] (1.23,\yy) ellipse[x radius=.132,y radius=.275];
+  }
+  \foreach \u in {135,188,235}{
+   \draw[\body!60!white,line width=.35pt] plot[domain=0:180,samples=19,variable=\v]
+      ({nbx(\u,nbvis(\u)+\v)},{nby(\u,nbvis(\u)+\v)});
+  }
+ \end{scope}
+}
+\draw[Copper,densely dashed,thin] (4.82,.70)--(6.06,.70);
+\draw[Teal,densely dashed,thin] (4.82,-.70)--(6.06,-.70);
+\node[above=1pt,font=\scriptsize,text=Copper] at (5.44,.70) {$C_+$};
+\node[above=1pt,font=\scriptsize,text=Teal] at (5.44,-.70) {$C_-$};
+\node at (0,-1.30) {$T^2=A\cup B$};
+\node at (3.42,-1.30) {$A=U\times S^1_{\mathrm f}$};
+\node at (7.50,-1.30) {$B=V\times S^1_{\mathrm f}$};
+% Detached views of the two intersection cylinders.
+\foreach \yy/\col in {.65/Copper,-.65/Teal}{
+ \begin{scope}[shift={(9.60,\yy)}]
+  \foreach \i in {0,...,19}{
+   \pgfmathsetmacro{\va}{9*\i}
+   \pgfmathsetmacro{\vb}{9*(\i+1)}
+   \pgfmathtruncatemacro{\br}{15+73*sin(\va+4.5)}
+   \path[fill=white!\br!\col,draw=white!\br!\col,line width=.2pt]
+     ({-.13*sin(\va)},{.26*cos(\va)})--({.96-.13*sin(\va)},{.26*cos(\va)})
+     --({.96-.13*sin(\vb)},{.26*cos(\vb)})--({-.13*sin(\vb)},{.26*cos(\vb)})--cycle;
+  }
+  \draw[\col!80!black,thin] (.96,.26)--(0,.26)
+      arc[start angle=90,end angle=270,x radius=.13,y radius=.26]--(.96,-.26);
+  \shade[top color=\col!80!black,bottom color=\col!18!white,draw=\col!65!black,line width=.65pt]
+        (.96,0) ellipse[x radius=.13,y radius=.26];
+  \draw[white,line width=.28pt] (.96,0) ellipse[x radius=.112,y radius=.238];
+ \end{scope}
+}
+\node at (10.05,-1.30) {$A\cap B=C_+\sqcup C_-$};
+\end{tikzpicture}
+\caption{The torus and its two bent cylinders. The upper cuffs overlap in the cylinder \(C_+\) and the lower cuffs overlap in \(C_-\). Each pair is identified at the same fiber coordinate. The elliptical rims show the ends of the open pieces.}
+\label{fig:nov24-tubes}
+\end{figure}

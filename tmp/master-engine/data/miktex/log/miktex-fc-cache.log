@@ -1,0 +1,693 @@
+2026-11-24 17:42:09,100+0900 INFO  miktex-fc-cache - this process (10440) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:42:09,100+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:42:09,101+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,101+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,101+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,101+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:42:09,101+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,108+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,109+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,110+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:42:09,111+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:42:12,424+0900 INFO  miktex-fc-cache - this process (10440) finishes with exit code 0
+2026-11-24 17:45:31,924+0900 INFO  miktex-fc-cache - this process (18712) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:45:31,924+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:45:31,924+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:45:31,925+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,926+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,927+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,928+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:31,929+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:45:31,929+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:45:31,929+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:45:31,929+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:45:31,929+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:45:32,164+0900 INFO  miktex-fc-cache - this process (18712) finishes with exit code 0
+2026-11-24 17:47:13,996+0900 INFO  miktex-fc-cache - this process (14300) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:47:13,996+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,996+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:13,997+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,998+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,998+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,998+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,998+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:13,998+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:13,999+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:14,000+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:14,001+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:47:14,001+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:47:14,001+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:47:14,001+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:47:14,001+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:47:14,328+0900 INFO  miktex-fc-cache - this process (14300) finishes with exit code 0
+2026-11-24 17:48:22,251+0900 INFO  miktex-fc-cache - this process (21744) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:48:22,251+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,251+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,252+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,253+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,254+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:22,255+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:22,555+0900 INFO  miktex-fc-cache - this process (21744) finishes with exit code 0
+2026-11-24 17:50:03,440+0900 INFO  miktex-fc-cache - this process (18656) started by miktex in directory D:\downloads\Motivic Seminar\tmp\edition-verify with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:50:03,440+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,440+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,441+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,442+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:50:03,443+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:50:03,664+0900 INFO  miktex-fc-cache - this process (18656) finishes with exit code 0
+2026-11-24 17:51:16,790+0900 INFO  miktex-fc-cache - this process (6404) started by miktex in directory D:\downloads\Motivic Seminar\tmp\edition-verify with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 17:51:16,790+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,791+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,792+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,793+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:16,794+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 17:51:16,794+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 17:51:16,794+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 17:51:16,794+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:51:16,794+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:51:17,082+0900 INFO  miktex-fc-cache - this process (6404) finishes with exit code 0
+2026-11-24 18:14:28,519+0900 INFO  miktex-fc-cache - this process (23620) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 18:14:28,519+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:14:28,519+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,520+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,521+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:14:28,522+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:14:28,768+0900 INFO  miktex-fc-cache - this process (23620) finishes with exit code 0
+2026-11-24 18:15:37,049+0900 INFO  miktex-fc-cache - this process (7940) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 18:15:37,049+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 18:15:37,049+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,049+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,049+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,049+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,050+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,051+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:15:37,052+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:15:37,053+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:15:37,390+0900 INFO  miktex-fc-cache - this process (7940) finishes with exit code 0
+2026-11-24 18:16:36,533+0900 INFO  miktex-fc-cache - this process (25552) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-11-24 18:16:36,533+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-11-24 18:16:36,533+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,533+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,533+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,533+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:16:36,533+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,534+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,535+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-11-24 18:16:36,536+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-11-24 18:16:36,537+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 18:16:36,537+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 18:16:36,834+0900 INFO  miktex-fc-cache - this process (25552) finishes with exit code 0
+2026-12-08 16:51:35,488+0900 INFO  miktex-fc-cache - this process (24392) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-12-08 16:51:35,587+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-12-08 16:51:35,588+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,588+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,588+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,588+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:51:35,588+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,589+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,590+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,591+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,592+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:51:35,592+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:51:35,592+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:51:35,592+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:51:35,592+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:51:35,880+0900 INFO  miktex-fc-cache - this process (24392) finishes with exit code 0
+2026-12-08 16:54:11,210+0900 INFO  miktex-fc-cache - this process (14152) started by miktex in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: miktex-fc-cache --miktex-disable-maintenance --miktex-disable-diagnose
+2026-12-08 16:54:11,211+0900 INFO  miktex-fc-cache - running on Windows 10.0.26300
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:54:11,211+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,212+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,213+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Access is denied.
+
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Function: RegOpenKeyExW
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Result: 5
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-12-08 16:54:11,214+0900 ERROR miktex-fc-cache.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-12-08 16:54:11,495+0900 INFO  miktex-fc-cache - this process (14152) finishes with exit code 0

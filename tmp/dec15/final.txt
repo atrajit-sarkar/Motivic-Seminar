@@ -1,0 +1,254 @@
+note: Running TeX ...
+(motivic-seminar.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+Fontconfig error: Cannot load config file "localfonts2.conf": No such file: localfonts2.conf
+Fontconfig error: Cannot load config file from D:\downloads\Motivic Seminar\tmp\master-engine/config/fontconfig/config/localfonts.conf
+Fontconfig error: Cannot load config file from D:\downloads\Motivic Seminar\tmp\master-engine\config\fontconfig\config\fonts.conf
+(size11.clo)) (fontenc.sty (t1lmr.fd)) (babel.sty (xebabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(bblopts.cfg) (babel-english.tex) (english.ldf)) (lmodern.sty) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (mathtools.sty (keyval.sty) (calc.sty) (mhsetup.sty))
+(geometry.sty (ifvtex.sty (iftex.sty)) (geometry.cfg)) (xcolor.sty (color.cfg)
+(xetex.def) (mathcolor.ltx)) (graphicx.sty (graphics.sty (trig.sty)
+(graphics.cfg))) (tikz.sty (pgf.sty (pgfrcs.sty (pgfutil-common.tex)
+(pgfutil-latex.def) (pgfrcs.code.tex (pgf.revision.tex))) (pgfcore.sty
+(pgfsys.sty (pgfsys.code.tex (pgfkeys.code.tex (pgfkeyslibraryfiltered.code.tex
+)) (pgf.cfg) (pgfsys-xetex.def (pgfsys-dvipdfmx.def (pgfsys-common-pdf.def))))
+(pgfsyssoftpath.code.tex) (pgfsysprotocol.code.tex)) (pgfcore.code.tex
+(pgfmath.code.tex (pgfmathutil.code.tex) (pgfmathparser.code.tex)
+(pgfmathfunctions.code.tex) (pgfmathfunctions.basic.code.tex)
+(pgfmathfunctions.trigonometric.code.tex) (pgfmathfunctions.random.code.tex)
+(pgfmathfunctions.comparison.code.tex) (pgfmathfunctions.base.code.tex)
+(pgfmathfunctions.round.code.tex) (pgfmathfunctions.misc.code.tex)
+(pgfmathfunctions.integerarithmetics.code.tex) (pgfmathcalc.code.tex)
+(pgfmathfloat.code.tex)) (pgfint.code.tex) (pgfcorepoints.code.tex)
+(pgfcorepathconstruct.code.tex) (pgfcorepathusage.code.tex)
+(pgfcorescopes.code.tex) (pgfcoregraphicstate.code.tex)
+(pgfcoretransformations.code.tex) (pgfcorequick.code.tex)
+(pgfcoreobjects.code.tex) (pgfcorepathprocessing.code.tex)
+(pgfcorearrows.code.tex) (pgfcoreshade.code.tex) (pgfcoreimage.code.tex)
+(pgfcoreexternal.code.tex) (pgfcorelayers.code.tex)
+(pgfcoretransparency.code.tex) (pgfcorepatterns.code.tex) (pgfcorerdf.code.tex)
+)) (pgfmoduleshapes.code.tex) (pgfmoduleplot.code.tex)
+(pgfcomp-version-0-65.sty) (pgfcomp-version-1-18.sty)) (pgffor.sty (pgfkeys.sty
+ (pgfkeys.code.tex)) (pgfmath.sty (pgfmath.code.tex)) (pgffor.code.tex))
+(tikz.code.tex (pgflibraryplothandlers.code.tex) (pgfmodulematrix.code.tex)
+(tikzlibrarytopaths.code.tex))) (booktabs.sty) (array.sty) (tabularx.sty)
+(fancyhdr.sty) (pdfpages.sty (ifthen.sty) (eso-pic.sty) (etoolbox.sty)
+(ppxetex.def)) (pgflibraryarrows.meta.code.tex) (tikzlibrarycalc.code.tex)
+(tikzlibrarypositioning.code.tex)
+(tikzlibrarydecorations.pathreplacing.code.tex (tikzlibrarydecorations.code.tex
+(pgfmoduledecorations.code.tex)) (pgflibrarydecorations.pathreplacing.code.tex)
+) (hyperref.sty (kvsetkeys.sty) (kvdefinekeys.sty) (pdfescape.sty (ltxcmds.sty)
+ (pdftexcmds.sty (infwarerr.sty))) (hycolor.sty) (nameref.sty (refcount.sty)
+(gettitlestring.sty (kvoptions.sty))) (stringenc.sty) (pd1enc.def) (intcalc.sty
+) (puenc.def) (psdextra.def) (url.sty) (bitset.sty (bigintcalc.sty)))
+(hxetex.def (rerunfilecheck.sty (uniquecounter.sty))) (se-ascii-print.def)
+(frontmatter/typography.tex) (frontmatter/source-pages.tex)
+(l3backend-xetex.def)
+No file motivic-seminar.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(pdflscape.sty (pdflscape-nometadata.sty (lscape.sty)))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(frontmatter/cover.tex (t1lmss.fd) (figures/cover-torus.tex) (ot1lmr.fd)
+(omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (umsb.fd)
+[1]) (frontmatter/original-plan.tex
+[2]
+[3]) (frontmatter/session-guide.tex
+No file motivic-seminar.sessions.
+
+LaTeX Warning: Hyper reference `plan:issued' on page 4 undefined on input line 
+17.
+
+
+LaTeX Warning: Hyper reference `sec:bib' on page 4 undefined on input line 32.
+
+) (chapters/2026-10-20.tex
+[4]
+[5]
+[6]
+[7]
+[8]) (chapters/2026-10-27.tex
+[9]
+[10]
+[11]
+[12]) (chapters/2026-11-10.tex
+[13]
+[14]
+[15]
+[16]) (chapters/2026-11-24.tex
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
+[25]) (chapters/2026-12-08.tex
+[26]
+[27]
+[28]
+[29]) (chapters/2026-12-15.tex
+[30]
+
+LaTeX Warning: Hyper reference `meeting:2026-12-08' on page 31 undefined on inp
+ut line 9.
+
+
+[31]
+
+LaTeX Warning: Hyper reference `sec:nov24-torus' on page 32 undefined on input 
+line 153.
+
+
+LaTeX Warning: Hyper reference `sec:nov24-homology' on page 32 undefined on inp
+ut line 166.
+
+
+LaTeX Warning: Hyper reference `sec:nov24-cochains' on page 32 undefined on inp
+ut line 167.
+
+
+[32]
+
+LaTeX Warning: Reference `fig:dec15-domains' on page 33 undefined on input line
+ 229.
+
+
+[33]
+[34]
+[35]) (frontmatter/references.tex
+[36]
+[37])
+[38] (motivic-seminar.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `motivic-seminar.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+Output written on motivic-seminar.xdv (38 pages, 800752 bytes).
+Transcript written on motivic-seminar.log.
+note: Rerunning TeX because I was told to ...
+(motivic-seminar.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(size11.clo)) (fontenc.sty (t1lmr.fd)) (babel.sty (xebabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(bblopts.cfg) (babel-english.tex) (english.ldf)) (lmodern.sty) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (mathtools.sty (keyval.sty) (calc.sty) (mhsetup.sty))
+(geometry.sty (ifvtex.sty (iftex.sty)) (geometry.cfg)) (xcolor.sty (color.cfg)
+(xetex.def) (mathcolor.ltx)) (graphicx.sty (graphics.sty (trig.sty)
+(graphics.cfg))) (tikz.sty (pgf.sty (pgfrcs.sty (pgfutil-common.tex)
+(pgfutil-latex.def) (pgfrcs.code.tex (pgf.revision.tex))) (pgfcore.sty
+(pgfsys.sty (pgfsys.code.tex (pgfkeys.code.tex (pgfkeyslibraryfiltered.code.tex
+)) (pgf.cfg) (pgfsys-xetex.def (pgfsys-dvipdfmx.def (pgfsys-common-pdf.def))))
+(pgfsyssoftpath.code.tex) (pgfsysprotocol.code.tex)) (pgfcore.code.tex
+(pgfmath.code.tex (pgfmathutil.code.tex) (pgfmathparser.code.tex)
+(pgfmathfunctions.code.tex) (pgfmathfunctions.basic.code.tex)
+(pgfmathfunctions.trigonometric.code.tex) (pgfmathfunctions.random.code.tex)
+(pgfmathfunctions.comparison.code.tex) (pgfmathfunctions.base.code.tex)
+(pgfmathfunctions.round.code.tex) (pgfmathfunctions.misc.code.tex)
+(pgfmathfunctions.integerarithmetics.code.tex) (pgfmathcalc.code.tex)
+(pgfmathfloat.code.tex)) (pgfint.code.tex) (pgfcorepoints.code.tex)
+(pgfcorepathconstruct.code.tex) (pgfcorepathusage.code.tex)
+(pgfcorescopes.code.tex) (pgfcoregraphicstate.code.tex)
+(pgfcoretransformations.code.tex) (pgfcorequick.code.tex)
+(pgfcoreobjects.code.tex) (pgfcorepathprocessing.code.tex)
+(pgfcorearrows.code.tex) (pgfcoreshade.code.tex) (pgfcoreimage.code.tex)
+(pgfcoreexternal.code.tex) (pgfcorelayers.code.tex)
+(pgfcoretransparency.code.tex) (pgfcorepatterns.code.tex) (pgfcorerdf.code.tex)
+)) (pgfmoduleshapes.code.tex) (pgfmoduleplot.code.tex)
+(pgfcomp-version-0-65.sty) (pgfcomp-version-1-18.sty)) (pgffor.sty (pgfkeys.sty
+ (pgfkeys.code.tex)) (pgfmath.sty (pgfmath.code.tex)) (pgffor.code.tex))
+(tikz.code.tex (pgflibraryplothandlers.code.tex) (pgfmodulematrix.code.tex)
+(tikzlibrarytopaths.code.tex))) (booktabs.sty) (array.sty) (tabularx.sty)
+(fancyhdr.sty) (pdfpages.sty (ifthen.sty) (eso-pic.sty) (etoolbox.sty)
+(ppxetex.def)) (pgflibraryarrows.meta.code.tex) (tikzlibrarycalc.code.tex)
+(tikzlibrarypositioning.code.tex)
+(tikzlibrarydecorations.pathreplacing.code.tex (tikzlibrarydecorations.code.tex
+(pgfmoduledecorations.code.tex)) (pgflibrarydecorations.pathreplacing.code.tex)
+) (hyperref.sty (kvsetkeys.sty) (kvdefinekeys.sty) (pdfescape.sty (ltxcmds.sty)
+ (pdftexcmds.sty (infwarerr.sty))) (hycolor.sty) (nameref.sty (refcount.sty)
+(gettitlestring.sty (kvoptions.sty))) (stringenc.sty) (pd1enc.def) (intcalc.sty
+) (puenc.def) (psdextra.def) (url.sty) (bitset.sty (bigintcalc.sty)))
+(hxetex.def (rerunfilecheck.sty (uniquecounter.sty))) (se-ascii-print.def)
+(frontmatter/typography.tex) (frontmatter/source-pages.tex)
+(l3backend-xetex.def) (motivic-seminar.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(pdflscape.sty (pdflscape-nometadata.sty (lscape.sty))) (motivic-seminar.out)
+(motivic-seminar.out) (frontmatter/cover.tex (t1lmss.fd)
+(figures/cover-torus.tex) (ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd)
+(umsa.fd) (umsb.fd)
+[1]) (frontmatter/original-plan.tex
+[2]
+[3]) (frontmatter/session-guide.tex (motivic-seminar.sessions))
+(chapters/2026-10-20.tex
+[4]
+[5]
+[6]
+[7]
+[8]) (chapters/2026-10-27.tex
+[9]
+[10]
+[11]
+[12]) (chapters/2026-11-10.tex
+[13]
+[14]
+[15]
+[16]) (chapters/2026-11-24.tex
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
+[25]) (chapters/2026-12-08.tex
+[26]
+[27]
+[28]
+[29]) (chapters/2026-12-15.tex
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]) (frontmatter/references.tex
+[36]
+[37])
+[38] (motivic-seminar.aux) )
+Output written on motivic-seminar.xdv (38 pages, 812864 bytes).
+Transcript written on motivic-seminar.log.
+note: Running xdvipdfmx ...
+[1][2][3][4][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20][21][22][23][24][25][26][27][28][29][30][31][32][33][34][35][36][37][38]446328 bytes written
+note: Writing `tmp/dec15/build\motivic-seminar.out` (6.298828125 KiB)
+note: Writing `tmp/dec15/build\motivic-seminar.sessions` (693 B)
+note: Writing `tmp/dec15/build\motivic-seminar.pdf` (435.8671875 KiB)
+note: Writing `tmp/dec15/build\motivic-seminar.log` (28.8125 KiB)
+note: Writing `tmp/dec15/build\motivic-seminar.aux` (19.197265625 KiB)

@@ -1,0 +1,58 @@
+2026-03-31 20:17:48,900+0530 INFO  bibtex - this process (6008) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:17:48,900+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:17:48,903+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:17:48,925+0530 INFO  bibtex - this process (6008) finishes with exit code 0
+2026-03-31 20:17:50,539+0530 INFO  bibtex - this process (10432) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:17:50,539+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:17:50,542+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:17:50,575+0530 INFO  bibtex - this process (10432) finishes with exit code 0
+2026-03-31 20:18:31,881+0530 INFO  bibtex - this process (6840) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:18:31,882+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:18:31,884+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:18:31,907+0530 INFO  bibtex - this process (6840) finishes with exit code 0
+2026-03-31 20:22:45,838+0530 INFO  bibtex - this process (14460) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:22:45,838+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:22:45,841+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:22:45,862+0530 INFO  bibtex - this process (14460) finishes with exit code 1
+2026-03-31 20:22:46,896+0530 INFO  bibtex - this process (14688) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:22:46,896+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:22:46,900+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:22:46,913+0530 FATAL bibtex.core - No such file or directory: path="main.aux", modeString="rb"
+2026-03-31 20:22:46,913+0530 FATAL bibtex.core - Function: _wopen
+2026-03-31 20:22:46,913+0530 FATAL bibtex.core - Result: 2
+2026-03-31 20:22:46,913+0530 FATAL bibtex.core - Data: path="main.aux", modeString="rb"
+2026-03-31 20:22:46,915+0530 FATAL bibtex.core - Source: Libraries\MiKTeX\Core\File\win\winFile.cpp:543
+2026-03-31 20:22:46,918+0530 INFO  bibtex - this process (14688) finishes with exit code 0
+2026-03-31 20:22:52,629+0530 INFO  bibtex - this process (4352) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:22:52,629+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:22:52,632+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:22:52,654+0530 INFO  bibtex - this process (4352) finishes with exit code 0
+2026-03-31 20:23:05,086+0530 INFO  bibtex - this process (1152) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:23:05,086+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:23:05,089+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:23:05,111+0530 INFO  bibtex - this process (1152) finishes with exit code 0
+2026-03-31 20:23:39,071+0530 INFO  bibtex - this process (4380) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:23:39,071+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:23:39,074+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:23:39,096+0530 INFO  bibtex - this process (4380) finishes with exit code 0
+2026-03-31 20:23:49,369+0530 INFO  bibtex - this process (3396) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:23:49,369+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:23:49,372+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:23:49,395+0530 INFO  bibtex - this process (3396) finishes with exit code 0
+2026-03-31 20:25:57,376+0530 INFO  bibtex - this process (15384) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:25:57,376+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:25:57,379+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:25:57,399+0530 INFO  bibtex - this process (15384) finishes with exit code 0
+2026-03-31 20:28:59,925+0530 INFO  bibtex - this process (10128) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:28:59,925+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:28:59,927+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:28:59,954+0530 INFO  bibtex - this process (10128) finishes with exit code 0
+2026-03-31 20:29:06,966+0530 INFO  bibtex - this process (9004) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf\build with command line: bibtex main.aux
+2026-03-31 20:29:06,967+0530 INFO  bibtex - running on Windows 10.0.26200
+2026-03-31 20:29:06,970+0530 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-03-31 20:29:06,997+0530 INFO  bibtex - this process (9004) finishes with exit code 0
+2026-11-19 18:20:34,273+0900 INFO  bibtex - this process (14212) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\bibtex.exe --version
+2026-11-19 18:20:34,274+0900 INFO  bibtex - running on Windows 10.0.26300
+2026-11-19 18:20:34,278+0900 INFO  bibtex - this is MiKTeX-BIBTEX 4.2.0 (0.99e) (MiKTeX 26.2)
+2026-11-19 18:20:34,291+0900 INFO  bibtex - this process (14212) finishes with exit code 0
+2026-11-19 18:20:34,294+0900 WARN  bibtex - minor issue: It has been a long time since you have checked for MiKTeX updates.

@@ -1,0 +1,263 @@
+\session[Manuscript shared by]{meeting:2026-12-08}{8 December 2026}
+  {From products to the Yoneda lemma}{Yunyang Luo}
+  {What can we learn about an object from the maps into or out of it?
+   The projections characterize a product. By the end of the meeting,
+   the same question identifies a two-element set as the object
+   representing the power-set functor.}
+
+\section{The universal property of a product}
+Let \(A\) and \(B\) be objects of a category \(\mathcal C\). A \emph{product}
+of \(A\) and \(B\) is an object \(P\) with projections
+\(\pi_A\colon P\to A\) and \(\pi_B\colon P\to B\) satisfying the following
+condition. For each pair of morphisms \(a\colon X\to A\) and \(b\colon X\to B\),
+there is a unique morphism \(\langle a,b\rangle\colon X\to P\) such that
+\[
+  \pi_A\circ\langle a,b\rangle=a,\qquad
+  \pi_B\circ\langle a,b\rangle=b .
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,thick,font=\small]
+  \node (x) at (0,1.65) {\(X\)};
+  \node (p) at (0,0) {\(P\)};
+  \node (a) at (-2.5,0) {\(A\)};
+  \node (b) at (2.5,0) {\(B\)};
+  \draw[->] (x) -- node[above left] {\(a\)} (a);
+  \draw[->] (x) -- node[above right] {\(b\)} (b);
+  \draw[->] (p) -- node[below] {\(\pi_A\)} (a);
+  \draw[->] (p) -- node[below] {\(\pi_B\)} (b);
+  \draw[->,dashed,Teal] (x) -- node[right] {\(\langle a,b\rangle\)} (p);
+\end{tikzpicture}
+\end{center}
+
+\paragraph{Why one may write \(A\times B\).}
+Suppose \((P,p_A,p_B)\) and \((Q,q_A,q_B)\) are two products of the same
+objects. The projections from \(P\) determine a unique \(u\colon P\to Q\)
+with \(q_Au=p_A\) and \(q_Bu=p_B\). Reversing the roles gives
+\(v\colon Q\to P\) with \(p_Av=q_A\) and \(p_Bv=q_B\).
+Now \(vu\) and \(\mathrm{id}_P\) have the same two projections, so uniqueness
+gives \(vu=\mathrm{id}_P\). Similarly \(uv=\mathrm{id}_Q\).
+These two identities make \(u\) an \emph{isomorphism} with inverse \(v\).
+Thus \(u\) is the unique isomorphism that preserves both projections.
+
+\paragraph{The four-element example.}
+In \(\mathbf{Set}\), take \(A=\{1,2\}\) and \(B=\{3,4\}\). Their product is
+\(\{(1,3),(1,4),(2,3),(2,4)\}\), with the two coordinate projections.
+For functions \(a\colon X\to A\) and \(b\colon X\to B\), the only possible
+value of \(\langle a,b\rangle(x)\) is \((a(x),b(x))\). This formula gives
+the required function for every \(X\).
+
+\section{Limits, equalizers, and pullbacks}
+A \emph{diagram} of shape \(I\) is a functor \(F\colon I\to\mathcal C\).
+A \emph{cone} over \(F\) with vertex \(X\) consists of a morphism
+\(a_i\colon X\to F(i)\) for each object \(i\) of \(I\). For every arrow
+\(\alpha\colon i\to j\) the legs must satisfy \(F(\alpha)\circ a_i=a_j\).
+A \emph{limit} is a cone \((L,(\lambda_i))\) through which each cone factors
+uniquely. Explicitly, each cone \((X,(a_i))\) gives a unique \(h\colon X\to L\) with
+\(\lambda_i\circ h=a_i\) for every \(i\).
+For the discrete category on two objects, the only arrows are identities.
+A cone is then an arbitrary pair of arrows to \(A\) and \(B\), so the limit
+is their product.
+
+For two parallel arrows \(f,g\colon A\to B\), a cone amounts to a map
+\(a\colon X\to A\) satisfying \(fa=ga\), since its leg to \(B\) must be this
+common composite. The limit is the \emph{equalizer}, a map \(e\colon E\to A\)
+with \(fe=ge\) through which each such \(a\) factors uniquely.
+In \(\mathbf{Set}\), \(E=\{x\in A\mid f(x)=g(x)\}\) and \(e\) is the inclusion.
+For homomorphisms of abelian groups, this subgroup is \(\ker(f-g)\).
+
+{\small\color{Muted}\textit{Further reading.}\enspace
+Riehl, \emph{Category Theory in Context},
+\RiehlPage{84}{p.~84 on universal cones},
+\RiehlPage{85}{p.~85 on products} and
+\RiehlPage{86}{p.~86 on equalizers}.\par}
+
+% Manuscript pp. 4--6: pullbacks, cancellation, groupoids and matrices.
+\clearpage
+\subsection{Pullbacks}
+For two arrows \(A\xrightarrow{f}B\xleftarrow{g}C\), a cone from \(T\) is
+specified by two maps \(u:T\to A\) and \(v:T\to C\) satisfying \(fu=gv\).
+Their common composite supplies the third leg of the cone. The limit of this
+diagram is the \emph{pullback} \(P=A\times_B C\), with projections \(p\) and \(q\).
+The square below commutes, and each compatible pair \(u,v\) determines a
+unique arrow \(h:T\to P\) with \(ph=u\) and \(qh=v\).
+\[
+\begin{tikzpicture}[>=Stealth,baseline=(P.base),font=\small]
+ \node (T) at (-1.65,1.05) {\(T\)};
+ \node (P) at (0,0) {\(A\times_B C\)};
+ \node (A) at (2.30,0) {\(A\)};
+ \node (C) at (0,-1.20) {\(C\)};
+ \node (B) at (2.30,-1.20) {\(B\)};
+ \draw[->] (P)--node[above]{\(p\)} (A);
+ \draw[->] (P)--node[right]{\(q\)} (C);
+ \draw[->] (A)--node[right]{\(f\)} (B);
+ \draw[->] (C)--node[below]{\(g\)} (B);
+ \draw[->] (T) to[bend left=13] node[above]{\(u\)} (A);
+ \draw[->] (T) to[bend right=17] node[left]{\(v\)} (C);
+ \draw[->,dashed,Teal] (T)--node[above right,inner sep=1pt]{\(h\)} (P);
+\end{tikzpicture}
+\]
+For ring homomorphisms \(g:R_1\to S\) and \(f:R_2\to S\), the pullback is
+the subring
+\[
+ R_1\times_S R_2=\{(r_1,r_2)\in R_1\times R_2\mid g(r_1)=f(r_2)\}
+\]
+with coordinatewise operations. Given compatible homomorphisms
+\(u:T\to R_1\) and \(v:T\to R_2\), the required map is
+\(t\mapsto(u(t),v(t))\). Its two coordinates determine it uniquely.
+See \RiehlPage{87}{Riehl, \S3.1, p.~87} for the universal square.
+
+\section{Monomorphisms and epimorphisms}
+Fix a morphism \(f:A\to B\). Two cancellation rules distinguish how \(f\)
+acts on arrows into \(A\) and out of \(B\).
+\begin{itemize}
+ \item \(f\) is a \emph{monomorphism} if, for every object \(T\) and pair
+ \(u,v:T\to A\), the equality \(fu=fv\) implies \(u=v\).
+ \item \(f\) is an \emph{epimorphism} if, for every object \(T\) and pair
+ \(u,v:B\to T\), the equality \(uf=vf\) implies \(u=v\).
+\end{itemize}
+For the categorical definitions see
+\RiehlPage{12}{Riehl, Definition~1.2.7, p.~12}.
+
+\paragraph{In abelian groups.}
+A homomorphism \(f:A\to B\) is monic exactly when it is injective and epic
+exactly when it is surjective. Injectivity lets one cancel \(f\) in \(fu=fv\)
+by evaluating at each element of \(T\). Conversely, take \(a\in\ker f\).
+The map \(\mathbb Z\to A,\ n\mapsto na\), and the zero map have the same
+composite with \(f\). If \(f\) is monic these maps agree at \(1\), so \(a=0\).
+
+For the second assertion, \(uf=vf\) says exactly that \(u\) and \(v\) agree
+on \(f(A)\). If \(f\) is surjective this is all of \(B\). Conversely, the
+quotient map \(B\to B/f(A)\) and the zero map agree on \(f(A)\). If \(f\)
+is epic, the quotient map must vanish, so \(B=f(A)\).
+
+\clearpage
+\section{The fundamental groupoid}
+A \emph{groupoid} is a category in which every arrow \(a:x\to y\) has
+an inverse \(a^{-1}:y\to x\) with
+\(a^{-1}a=\mathrm{id}_x\) and \(aa^{-1}=\mathrm{id}_y\).
+In particular, the endomorphisms of any one object form a group under
+composition.
+
+For a topological space \(X\), the objects of the \emph{fundamental groupoid}
+\(\Pi_1(X)\) are the points of \(X\). A morphism \(x\to y\) is the class of a
+path \(\gamma:[0,1]\to X\) from \(x\) to \(y\) under homotopies that keep
+both endpoints fixed. To compose \([\alpha]:x\to y\) with
+\([\beta]:y\to z\), follow \(\alpha\) and then \(\beta\). The identity at
+\(x\) is the class of its constant path. Reversing a path,
+\(\bar\alpha(t)=\alpha(1-t)\), gives the inverse because the outward and return
+segments contract together. Reparametrizing a path preserves its class, which
+makes the composition associative. At a chosen point \(x\) the group of loops is the
+based fundamental group,
+\[
+ \operatorname{Aut}_{\Pi_1(X)}(x)=\pi_1(X,x).
+\]
+A path class between distinct points also relates their fundamental groups. For instance,
+\(a:x\to y\) identifies the two vertex groups by
+\(\ell\mapsto a\circ\ell\circ a^{-1}\).
+See \HatcherPage{26}{Hatcher, Proposition~1.3, p.~26} and its
+\HatcherPage{27}{proof by path homotopies, p.~27}. Brown's \BrownPage{6}{groupoid formulation, \S2, p.~390}, allows one to keep several basepoints at once.
+
+\section{Matrices and finite-dimensional vector spaces}
+Fix a field \(k\). In the category \(\mathbf{Mat}_k\), the objects are
+the nonnegative integers and a morphism \(M:m\to n\) is an \(n\times m\)
+matrix over \(k\). The columns of \(M\) are the images of the \(m\) standard
+basis vectors under the map \(k^m\to k^n\). This gives the functor
+\[
+ E:\mathbf{Mat}_k\longrightarrow\mathbf{Vect}^{\mathrm{fd}}_k,
+ \qquad n\longmapsto k^n,\qquad M\longmapsto (v\mapsto Mv).
+\]
+The identity matrix acts as the identity map, and \(N(Mv)=(NM)v\) gives
+the composition rule. The object \(0\) corresponds to the zero vector space.
+
+\subsection*{When is a functor an equivalence?}
+For \(F:\mathcal C\to\mathcal D\), fix two objects \(X,Y\) and consider
+\[
+   \operatorname{Hom}_{\mathcal C}(X,Y)
+     \longrightarrow \operatorname{Hom}_{\mathcal D}(F(X),F(Y)),
+   \qquad f\longmapsto F(f).
+\]
+The functor is \emph{faithful} if this map is injective for every pair,
+\emph{full} if it is surjective for every pair, and \emph{fully faithful}
+if it is bijective for every pair. It is \emph{essentially surjective}
+if each object of \(\mathcal D\) is isomorphic to some \(F(X)\), and
+\emph{essentially injective on objects} if \(F(X)\cong F(Y)\) implies
+\(X\cong Y\).
+
+A fully faithful functor is essentially injective on objects. Indeed,
+given an isomorphism \(u:F(X)\to F(Y)\), fullness lifts \(u\) and
+\(u^{-1}\) to arrows \(a:X\to Y\) and \(b:Y\to X\). Then
+\[
+   F(ba)=u^{-1}u=F(\mathrm{id}_X),\qquad
+   F(ab)=uu^{-1}=F(\mathrm{id}_Y).
+\]
+Faithfulness gives \(ba=\mathrm{id}_X\) and \(ab=\mathrm{id}_Y\).
+
+An \emph{equivalence of categories} is a functor \(F\) admitting a
+quasi-inverse \(G\), with natural isomorphisms
+\(GF\cong\mathrm{Id}_{\mathcal C}\) and \(FG\cong\mathrm{Id}_{\mathcal D}\).
+With the usual choice of representatives, this is equivalent to \(F\) being fully faithful and
+essentially surjective (\RiehlPage{33}{Riehl, Theorem~1.5.9, p.~33}).
+The matrix functor satisfies both conditions. A linear map \(k^m\to k^n\)
+has a unique matrix in the standard bases, and any finite-dimensional
+space \(V\) has a basis giving an isomorphism \(k^{\dim V}\cong V\). See \RiehlPage{35}{Riehl, Example~1.5.12, p.~35}, for the positive-dimensional case.
+
+\clearpage
+\section{Representable functors and the Yoneda lemma}
+Fix \(X\) in a locally small category \(\mathcal C\). The covariant
+functor \(H_X=\operatorname{Hom}_{\mathcal C}(X,-)\) sends
+\(f:T\to T'\) to postcomposition, \(g\mapsto f\circ g\).
+A \emph{natural transformation} \(\eta:H_X\Rightarrow K\) to a functor
+\(K:\mathcal C\to\mathbf{Set}\) is a family of functions \(\eta_T:H_X(T)\to K(T)\)
+satisfying \(K(f)\circ\eta_T=\eta_{T'}\circ H_X(f)\) for every \(f:T\to T'\).
+The \RiehlPage{61}{Yoneda lemma (Riehl, Theorem~2.2.4, p.~61)} gives the bijection
+\[
+  \operatorname{Nat}(H_X,K)\ \xrightarrow{\ \sim\ }\ K(X),
+  \qquad \eta\longmapsto \eta_X(\mathrm{id}_X).
+\]
+Indeed, naturality along \(g:X\to T\) forces
+\(\eta_T(g)=K(g)(\eta_X(\mathrm{id}_X))\). Conversely, each \(a\in K(X)\)
+defines a natural transformation by \(g\mapsto K(g)(a)\).
+Setting \(K=H_Y\) identifies \(\operatorname{Nat}(H_X,H_Y)\) with
+\(\operatorname{Hom}_{\mathcal C}(Y,X)\). The reversal comes from
+precomposition. Thus \(X\mapsto H_X\) gives a fully faithful embedding
+of \(\mathcal C^{\mathrm{op}}\) into the category of covariant
+set-valued functors on \(\mathcal C\). In particular, a natural
+isomorphism \(H_X\cong H_Y\) gives an isomorphism \(X\cong Y\).
+
+A covariant set-valued functor \(K\) is \emph{represented by \(X\)} if
+\(K\cong\operatorname{Hom}_{\mathcal C}(X,-)\) naturally.
+For a contravariant functor the representing object occurs in the other slot, giving
+\(K\cong\operatorname{Hom}_{\mathcal C}(-,X)\).
+
+\paragraph{Which object represents the power set?}
+For a set \(T\), write \(\mathcal P(T)\) for its set of subsets. A
+function \(f:S\to T\) takes a subset \(B\subseteq T\) back to
+\(f^{-1}(B)\subseteq S\). This makes \(\mathcal P\) a functor
+\(\mathbf{Set}^{\mathrm{op}}\to\mathbf{Set}\). The bijection
+\[
+   \mathcal P(T)\ \xrightarrow{\ \sim\ }\
+   \operatorname{Hom}_{\mathbf{Set}}(T,\{0,1\}),\qquad
+   B\longmapsto\chi_B
+\]
+sends a subset to its characteristic function. Its inverse sends
+\(h\) to \(h^{-1}(\{1\})\). The identity
+\(\chi_{f^{-1}(B)}=\chi_B\circ f\) shows that these bijections are
+natural in \(T\). Writing \(2=\{0,1\}\), the two routes around the square
+both send \(B\) to the function \(s\mapsto\chi_B(f(s))\).
+\[
+\begin{tikzpicture}[>=Stealth,font=\small]
+  \node (pt) at (0,0) {\(\mathcal P(T)\)};
+  \node (ft) at (4.9,0) {\(\operatorname{Hom}(T,2)\)};
+  \node (ps) at (0,-1.45) {\(\mathcal P(S)\)};
+  \node (fs) at (4.9,-1.45) {\(\operatorname{Hom}(S,2)\)};
+  \draw[->] (pt)--node[above] {\(B\mapsto\chi_B\)} (ft);
+  \draw[->] (ps)--node[below] {\(A\mapsto\chi_A\)} (fs);
+  \draw[->] (pt)--node[left] {\(f^{-1}\)} (ps);
+  \draw[->] (ft)--node[right] {\(h\mapsto h\circ f\)} (fs);
+\end{tikzpicture}
+\]
+Thus the two-element set represents the power-set
+functor. Any other representing set is isomorphic to it by the
+contravariant form of the Yoneda lemma. See \RiehlPage{64}{Riehl,
+Corollary~2.2.8, p.~64}, for both Yoneda embeddings and
+\RiehlPage{68}{Example~2.3.6, p.~68}, for the power set.

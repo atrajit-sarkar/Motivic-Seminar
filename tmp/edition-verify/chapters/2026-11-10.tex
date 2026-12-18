@@ -1,0 +1,313 @@
+\session{meeting:2026-11-10}{10 November 2026}
+  {Relative homology and excision}{Yunyang Luo}
+  {Passing to chains modulo a subspace allows a path with endpoints to become a cycle. Barycentric subdivision then explains exactly which parts of a pair can be excised.}
+
+% Source: Yunyang Luo, Note20261110.pdf, manuscript pp. 1--17.
+\section{Relative cycles and maps of pairs}
+
+The path from \(1\) to \(2\) in the punctured plane has two distinct endpoints.
+Can it nevertheless represent a homology class? The answer depends on which
+chains we declare to be zero. This is the starting point of relative homology.
+
+Recall that for a chain complex \(D_\bullet\) with \(\partial^2=0\),
+\(H_n(D_\bullet)=\ker\partial_n/\operatorname{im}\partial_{n+1}\).
+A chain map \(f\) commutes with \(\partial\), so it sends \([z]\) to \([f(z)]\).
+If \(f-g=\partial T+T\partial\), then \(f(z)-g(z)=\partial T(z)\) for every
+cycle \(z\). Hence chain-homotopic maps induce the same map on homology.
+For \(C_\bullet(X)\), the generators in degree \(n\) are continuous
+\(\sigma\colon\Delta^n\to X\), and \(\partial\sigma\) is the alternating sum
+of the restrictions to the ordered faces. A continuous map acts on these
+generators by composition.
+
+For a subspace \(A\subseteq X\), form the quotient complex
+\[
+ C_n(X,A)=C_n(X)/C_n(A),\qquad
+ \partial(c+C_n(A))=\partial c+C_{n-1}(A).
+\]
+Consequently, an \(n\)-chain \(c\) represents a relative cycle precisely when
+\(\partial c\in C_{n-1}(A)\). Two relative cycles \(c,c'\) represent the same
+class when \(c-c'=\partial d+a\) for \(d\in C_{n+1}(X)\) and \(a\in C_n(A)\).
+
+\paragraph{The path in the punctured plane.}
+Take \(X=\mathbb C^\times=\mathbb C\setminus\{0\}\), \(A=\{1,2\}\) and
+\(\gamma(t)=1+t\), \(0\leq t\leq1\). Then
+\(\partial\gamma=[2]-[1]\) vanishes in \(C_0(X,A)\).
+In fact \([\gamma]\neq0\) in \(H_1(X,A)\). The connecting homomorphism sends
+it to \([2]-[1]\in H_0(A)\), a nonzero difference of the two component classes.
+
+\paragraph{Homotopies of pairs.}
+A map \(f\colon(X,A)\to(Y,B)\) satisfies \(f(A)\subseteq B\), so composition
+descends to \(C_\bullet(X,A)\to C_\bullet(Y,B)\). A homotopy \(F\) through such
+maps satisfies \(F(A\times[0,1])\subseteq B\). Its prism operator carries
+\(C_n(A)\) into \(C_{n+1}(B)\) and therefore induces a chain homotopy on the
+quotients. Thus its endpoints give the same map on relative homology
+\cite[\S2.1, Prop.~2.19]{hatcher}.
+
+In the cylinder sketch take \(X=S^1\times[0,1]\) and fix the vertical segment
+\(A=\{p\}\times[0,1]\), where \(p\in S^1\).
+The homotopy \(F((u,z),t)=(u,(1-t)z)\) stays in the pair at every time.
+It retracts \((X,A)\) onto \((S^1\times\{0\},\{(p,0)\})\). In particular
+\(H_1(X,A)\cong\mathbb Z\). Viewed as a self-map of \((X,A)\), the final
+collapse followed by inclusion induces the identity.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small,line cap=round,line join=round]
+  \begin{scope}
+    \draw[->,Muted] (-.8,0)--(3.1,0);
+    \draw[->,Muted] (0,-.77)--(0,1.17);
+    \node[Muted,above left] at (0,1.08) {\(\mathbb C^\times\)};
+    \draw[Teal,fill=white,line width=.8pt] (0,0) circle (.065);
+    \node[below left,Muted] at (0,-.025) {\(0\)};
+    \draw[Copper,line width=1.4pt] (1.0,0)--(2.25,0);
+    \draw[->,Copper,line width=1.4pt] (1.33,0)--(1.90,0);
+    \foreach \x/\v in {1/1,2.25/2}{
+       \fill[Ink] (\x,0) circle (.05);
+       \node[below] at (\x,-.03) {\(\v\)};}
+    \node[above,Copper] at (1.63,.04) {\(\gamma\)};
+  \end{scope}
+  \begin{scope}[xshift=5.25cm]
+    \shade[left color=Teal!40,middle color=Teal!6,right color=Teal!42]
+      (-.98,0) arc[start angle=180,end angle=360,x radius=.98,y radius=.24]
+      --(.98,1.16) arc[start angle=0,end angle=-180,x radius=.98,y radius=.24]--cycle;
+    \draw[Teal,dashed] (.98,0) arc[start angle=0,end angle=180,x radius=.98,y radius=.24];
+    \draw[Teal,thick] (-.98,1.16)--(-.98,0)
+      arc[start angle=180,end angle=360,x radius=.98,y radius=.24]--(.98,1.16);
+    \draw[Teal,thick] (0,1.16) ellipse[x radius=.98,y radius=.24];
+    \draw[Copper,line width=1.55pt] (0,-.24)--(0,.92);
+    \node[Copper,right] at (.02,.38) {\(A\)};
+    \draw[->,Ink] (1.22,.48)--(2.37,.48) node[midway,above] {\(F_1\)};
+    \draw[Teal,thick] (3.49,.46) ellipse[x radius=.84,y radius=.22];
+    \fill[Copper] (3.49,.24) circle (.06);
+    \node[below] at (3.49,.20) {\((p,0)\)};
+  \end{scope}
+\end{tikzpicture}
+\caption{At left, both endpoints belong to the relative subspace \(A=\{1,2\}\).
+At right, collapsing the cylinder vertically carries its marked segment to a point.}
+\label{fig:nov10-pairs}
+\end{figure}
+
+\subsection{A chain model for the quotient}
+
+A chain map is a \emph{quasi-isomorphism} if it induces an isomorphism in every
+homological degree. The following exercise constructs one explicitly. Let
+\(i\colon C_\bullet(A)\hookrightarrow C_\bullet(X)\) and set
+\[
+ L_n=C_n(X)\oplus C_{n-1}(A),\qquad
+ d(x,a)=(\partial x-i(a),-\partial a),
+\]
+using \(C_{-1}(A)=0\) in this ordinary, unaugmented complex.
+The minus sign in the second component gives \(d^2=0\).
+The surjective chain map \(q\colon L_\bullet\to C_\bullet(X,A)\),
+\(q(x,a)=x+C_n(A)\), is a quasi-isomorphism. Indeed, its kernel consists of
+pairs \((x,a)\) with \(x\in C_n(A)\), identifying \(i(x)\) with \(x\).
+On the kernel put \(h(x,a)=(0,-x)\). Directly,
+\[
+ dh(x,a)=(x,\partial x),\qquad hd(x,a)=(0,-\partial x+a).
+\]
+Hence \(dh+hd=1\), so the kernel has zero homology. The long exact sequence of
+\(0\to\ker q\to L_\bullet\to C_\bullet(X,A)\to0\) gives the claim.
+
+\section{Excision and barycentric subdivision}
+
+\textbf{Excision theorem.}
+Suppose \(A,B\subseteq X\) and \(\operatorname{int}_X A\cup
+\operatorname{int}_X B=X\). Inclusion induces an isomorphism in every degree,
+\[
+ H_n(B,A\cap B)\xrightarrow{\ \cong\ }H_n(X,A).
+\]
+In the deletion formulation, set \(B=X\setminus Z\). The hypothesis is
+\(\overline Z\subseteq\operatorname{int}_X A\), and the smaller pair is
+\((X\setminus Z,A\setminus Z)\) \cite[\S2.1, Thm.~2.20]{hatcher}.
+
+Write \(C_\bullet(A+B)=C_\bullet(A)+C_\bullet(B)\) inside \(C_\bullet(X)\).
+Its generators are the simplices whose images lie wholly in \(A\) or wholly
+in \(B\); call these \emph{small}. Since the chain groups are free on the
+singular simplices, \(C_\bullet(A)\cap C_\bullet(B)=C_\bullet(A\cap B)\).
+The second isomorphism theorem gives
+\[
+ \frac{C_\bullet(B)}{C_\bullet(A\cap B)}
+ \ \cong\ \frac{C_\bullet(A+B)}{C_\bullet(A)}
+ \ \lhook\joinrel\longrightarrow\ \frac{C_\bullet(X)}{C_\bullet(A)} .
+\]
+To handle the last inclusion, we will replace each simplex by small simplices
+in a way compatible with boundaries.
+
+\subsection{Coning an affine simplex}
+
+In a convex set \(Y\subseteq\mathbb R^N\), the ordered points \(y_0,\ldots,y_n\)
+determine the affine simplex \(y=[y_0,\ldots,y_n]\), whose value at
+\((t_0,\ldots,t_n)\in\Delta^n\) is \(\sum_i t_i y_i\).
+Write \(LC_n(Y)\) for the free group on affine \(n\)-simplices, including
+degenerate ones. For the subdivision construction only, augment in degree
+\(-1\) by \(\mathbb Z\langle[\,]\rangle\), with \(\partial[y_0]=[\,]\).
+For \(b\in Y\), define the cone by
+\[
+ C_b[\,]=[b],\qquad C_b[y_0,\ldots,y_n]=[b,y_0,\ldots,y_n].
+\]
+In the alternating boundary of the cone, deleting its first vertex recovers
+\(y\). Deleting any other vertex gives the corresponding face of \(y\) coned
+to \(b\), with its sign reversed. Thus
+\(\partial C_b(y)=y-C_b(\partial y)\).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small,line join=round,line cap=round]
+  \coordinate (a) at (0,0); \coordinate (d) at (2.05,.28);
+  \coordinate (b) at (.66,1.54);
+  \fill[Teal!13] (a)--(d)--(b)--cycle;
+  \draw[Teal,thick] (a)--(b)--(d);
+  \draw[Copper,line width=1.35pt,->] (a)--(d);
+  \fill[Ink] (b) circle (.045) node[above] {\(b\)};
+  \node[below left] at (a) {\(y_0\)}; \node[below right] at (d) {\(y_1\)};
+  \begin{scope}[xshift=4.82cm]
+    \coordinate (a2) at (0,.39); \coordinate (b2) at (1.13,-.20);
+    \coordinate (c2) at (2.55,.44); \coordinate (t2) at (1.37,1.95);
+    \fill[Teal!25] (a2)--(b2)--(t2)--cycle;
+    \fill[Teal!11] (b2)--(c2)--(t2)--cycle;
+    \draw[Teal,thick] (a2)--(t2)--(c2) (b2)--(t2);
+    \draw[Copper,line width=1.2pt] (a2)--(b2)--(c2);
+    \draw[Copper,dashed] (a2)--(c2);
+    \fill[Ink] (t2) circle (.045) node[above] {\(b\)};
+    \node[left] at (a2) {\(y_0\)}; \node[below] at (b2) {\(y_1\)};
+    \node[right] at (c2) {\(y_2\)};
+  \end{scope}
+\end{tikzpicture}
+\caption{Coning adds the vertex \(b\). An edge sweeps out a triangle, and a
+triangular face sweeps out a tetrahedron. The copper edges mark the base.}
+\label{fig:nov10-cone}
+\end{figure}
+
+\subsection{Subdividing and preserving the homology class}
+
+The barycenter of a generator \(y=[y_0,\ldots,y_n]\) is
+\(\beta_y=(y_0+\cdots+y_n)/(n+1)\). Subdivide the boundary first, then cone
+each piece to this point. In formulas,
+\[
+ S[\,]=[\,],\qquad S(y)=C_{\beta_y}\bigl(S(\partial y)\bigr).
+\]
+Thus \(S[y_0]=[y_0]\). Induction and the cone identity give, in positive degrees,
+\[
+ \partial S(y)=S(\partial y)-C_{\beta_y}\bigl(\partial S(\partial y)\bigr)
+              =S(\partial y),
+\]
+because \(\partial S(\partial y)=S(\partial^2 y)=0\).
+For the chain homotopy use \(T=0\) in degrees \(-1\) and \(0\), and define
+on a generator of positive degree
+\[
+ T(y)=-C_{\beta_y}\bigl(y+T(\partial y)\bigr).
+\]
+Indeed, by induction \(\partial(y+T\partial y)=S\partial y\). Applying the
+cone identity once more gives
+\(\partial T(y)=-y-T\partial y+C_{\beta_y}S\partial y\), hence
+\[
+ S-\mathrm{id}=\partial T+T\partial .
+\]
+
+For an arbitrary singular simplex \(\sigma\colon\Delta^n\to X\), carry out
+these affine constructions in its \emph{domain}. With
+\(\iota_n=\mathrm{id}_{\Delta^n}\), set \(S\sigma=\sigma_\#(S\iota_n)\)
+and \(T\sigma=\sigma_\#(T\iota_n)\). The affine formulas commute with each
+face inclusion, so both identities pass to singular chains. Every produced
+simplex has image contained in the image of \(\sigma\).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,line join=round,line cap=round,font=\small]
+  \coordinate (a) at (0,0); \coordinate (b) at (3,.12);
+  \coordinate (c) at (.63,1.89); \coordinate (m) at (1.21,.67);
+  \fill[Teal!10] (a)--(b)--(c)--cycle;
+  \fill[Teal!31] (a)--(1.5,.06)--(m)--cycle;
+  \fill[Teal!31] (b)--(1.815,1.005)--(m)--cycle;
+  \fill[Teal!31] (c)--(.315,.945)--(m)--cycle;
+  \draw[Teal,thick] (a)--(b)--(c)--cycle;
+  \foreach \v in {a,b,c} {\draw[Teal] (\v)--(m);}
+  \draw[Teal] (1.5,.06)--(m)--(.315,.945) (m)--(1.815,1.005);
+  \fill[Copper] (m) circle (.055);
+  \node[below] at (1.5,-.11) {\(\Delta^2\)};
+  \draw[->,Ink,thick] (3.33,.78)--(4.66,.78) node[above,midway] {\(\sigma\)};
+  \begin{scope}[xshift=5.0cm]
+    \draw[Muted!65,fill=Muted!4] (-.32,.45) .. controls (-.4,1.74) and (.29,2.12) .. (1.44,2.10)
+       .. controls (2.85,2.27) and (3.66,1.57) .. (3.56,.68)
+       .. controls (3.60,-.36) and (1.85,-.62) .. (.62,-.34)
+       .. controls (.12,-.30) and (-.35,-.19) .. cycle;
+    \coordinate (v0) at (.27,.10); \coordinate (v1) at (2.98,.41);
+    \coordinate (v2) at (.94,1.79); \coordinate (vm) at (1.49,.83);
+    \draw[Teal,thick,fill=Teal!13] (v0)
+      .. controls (.93,.29) and (1.04,-.02) .. (1.57,.15)
+      .. controls (2.12,.33) and (2.53,.07) .. (v1)
+      .. controls (2.69,.62) and (2.39,.74) .. (2.17,.97)
+      .. controls (1.68,1.53) and (1.43,1.35) .. (v2)
+      .. controls (.77,1.39) and (.57,1.07) .. (.68,.85)
+      .. controls (.74,.52) and (.39,.42) .. cycle;
+    \draw[Teal] (v0) .. controls (.69,.55) and (1.14,.26) .. (vm)
+      .. controls (1.89,.42) and (2.56,.60) .. (v1)
+      (vm) .. controls (1.40,1.30) and (1.05,1.30) .. (v2)
+      (1.57,.15) .. controls (1.42,.44) and (1.67,.59) .. (vm)
+      .. controls (1.70,1.03) and (1.91,.74) .. (2.17,.97)
+      (vm) .. controls (1.18,.91) and (1.03,.63) .. (.68,.85);
+    \fill[Copper] (vm) circle (.055);
+    \node[Muted] at (3.12,1.54) {\(X\)};
+  \end{scope}
+\end{tikzpicture}
+\caption{A first subdivision cuts the domain triangle into six. Composing each
+affine piece with \(\sigma\) gives its singular image; the curved picture shows
+one possible map. The copper point is the image of the domain barycenter at right.}
+\label{fig:nov10-subdivide}
+\end{figure}
+
+\section{The small-chain inverse}
+
+The pullbacks of \(\operatorname{int} A\) and \(\operatorname{int} B\) cover the
+compact metric simplex \(\Delta^n\). Choose a Lebesgue number for this cover.
+For \(n>0\), each barycentric subdivision multiplies the mesh (the maximum
+diameter of a subsimplex) by at most \(n/(n+1)\). Indeed, any edge of a
+subdivided simplex joins the barycenters of nested faces. If these have
+\(p\leq q\) vertices, their barycenters are at distance at most
+\((1-p/q)\) times the old diameter, and \(q\leq n+1\).
+After finitely many subdivisions every subsimplex lies in a member of the
+pullback cover. In particular its image lies in \(A\) or \(B\).
+
+For each generator \(\sigma\), let \(m(\sigma)\) be the least subdivision depth
+at which \emph{each geometric subsimplex} has image in \(A\) or \(B\).
+Small generators have depth zero. Subdivision restricts to faces, so
+\(m(\tau)\leq m(\sigma)\) for each face \(\tau\) of \(\sigma\).
+For a fixed depth \(m\) we may telescope the chain homotopies:
+\[
+ T_0=0,\qquad T_m=\sum_{j=0}^{m-1}T S^j,\qquad
+ \partial T_m+T_m\partial=S^m-\mathrm{id}.
+\]
+More generally, if endomorphisms \(F,G\) are chain-homotopic via \(K\), then
+\(\sum_{j=0}^{m-1}F^{m-1-j}KG^j\) is a chain homotopy from \(G^m\) to \(F^m\).
+
+Depth can vary from one simplex to the next. Merely sending \(\sigma\) to
+\(S^{m(\sigma)}\sigma\) can therefore give incompatible subdivisions on
+shared faces. Instead define \(\widetilde T(\sigma)=T_{m(\sigma)}\sigma\)
+on generators, extend linearly, and set
+\[
+ \varphi=\mathrm{id}+\partial\widetilde T+\widetilde T\partial .
+\]
+The equality \(\partial^2=0\) makes \(\varphi\) a chain map. To see why it has
+small image, fix \(m=m(\sigma)\). If the faces are \(\tau_i\), then
+\[
+ \varphi(\sigma)
+ = S^m\sigma+\sum_{i=0}^n(-1)^i
+         (T_{m(\tau_i)}-T_m)\tau_i \qquad(n>0).
+\]
+In each correction term the difference is a negative sum of \(T S^j\tau_i\)
+with \(j\geq m(\tau_i)\). At those depths \(S^j\tau_i\) is already small, and
+\(T\) keeps each resulting simplex inside its original image. In degree zero
+every generator is already small. Thus \(\varphi\) takes values in \(C_\bullet(A+B)\).
+
+Write \(i\colon C_\bullet(A+B)\hookrightarrow C_\bullet(X)\). On small
+generators and their faces \(\widetilde T=0\), giving \(\varphi i=\mathrm{id}\).
+On all chains \(i\varphi-\mathrm{id}=\partial\widetilde T+\widetilde T\partial\).
+In particular these identities pass to the quotients by \(C_\bullet(A)\).
+The last inclusion in the excision argument is therefore a chain homotopy
+equivalence, proving the theorem.
+
+\paragraph{Further reading.}
+The complete small-chain argument is in Hatcher \cite[\S2.1,
+Prop.~2.21 and proof of Thm.~2.20, pp.~119--124]{hatcher}.
+Eilenberg's paper \cite{eilenberg1944} develops the singular theory from its
+chain-level foundations and gives a historical companion to the calculation.

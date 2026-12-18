@@ -1,0 +1,11 @@
+$state = $PSScriptRoot
+$env:MIKTEX_USERSTARTUPFILE = "$state/startup.ini"
+$env:MIKTEX_COMMONSTARTUPFILE = "$state/startup.ini"
+$env:MIKTEX_USERCONFIG = "$state/config"
+$env:MIKTEX_USERDATA = "$state/data"
+$env:MIKTEX_USERINSTALL = 'C:\Users\atraj\AppData\Local\Programs\MiKTeX'
+$env:MIKTEX_USERROOTS = 'C:\Users\atraj\AppData\Local\MiKTeX;C:\Users\atraj\AppData\Roaming\MiKTeX'
+$env:MIKTEX_CORE_LASTUSERMAINTENANCE = '1795480000'
+$env:MIKTEX_MPM_LASTUSERUPDATEDB = '1795480000'
+$env:MIKTEX_MPM_LASTUSERUPDATECHECK = '1795480000'
+$env:MIKTEX_CORE_NOREGISTRY = 'true'

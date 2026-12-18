@@ -1,0 +1,4 @@
+2026-11-19 18:20:35,732+0900 INFO  makeindex - this process (15296) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\makeindex.exe --version
+2026-11-19 18:20:35,733+0900 INFO  makeindex - running on Windows 10.0.26300
+2026-11-19 18:20:35,735+0900 INFO  makeindex - this process (15296) finishes with exit code 1
+2026-11-19 18:20:35,736+0900 WARN  makeindex - minor issue: It has been a long time since you have checked for MiKTeX updates.

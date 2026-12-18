@@ -1,0 +1,443 @@
+1 [0x00002300] INFO pdflatex null - this process (15816) started by pwsh in directory D:\downloads\Motivic Seminar with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdflatex.exe --disable-installer -halt-on-error -interaction=nonstopmode -output-directory=tmp/nov24 tmp/nov24/test.tex
+
+1 [0x00002300] INFO pdflatex null - running on Windows 10.0.26300
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+2 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Setup
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+3 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+4 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+5 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+5 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+5 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+5 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+5 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+6 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+6 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+6 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+6 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+6 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+7 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+7 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+7 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+8 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+9 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+10 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+11 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+11 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+11 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+11 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+11 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+12 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+
+13 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+13 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+13 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+13 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+13 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+14 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+14 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+14 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+14 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+14 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+15 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+15 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+15 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+15 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+15 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+It seems that this is a fresh TeX installation.
+Please finish the setup before proceeding.
+For more information, visit:
+https://miktex.org/howto/install-miktex-win
+27 [0x00002300] INFO pdflatex null - this process (15816) finishes with exit code 1
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+29 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+30 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+31 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+32 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Function: RegOpenKeyExW
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+
+33 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+
+35 [0x00002300] ERROR trace.pdflatex.core null - Access is denied.
+
+
+
+35 [0x00002300] ERROR trace.pdflatex.core null - Function: CreateDirectoryW
+
+35 [0x00002300] ERROR trace.pdflatex.core null - Result: 5
+
+35 [0x00002300] ERROR trace.pdflatex.core null - Data: path="C:\Users\atraj\AppData\Roaming\MiKTeX\2.9"
+
+35 [0x00002300] ERROR trace.pdflatex.core null - Source: Libraries\MiKTeX\Core\win\win.cpp:271
+

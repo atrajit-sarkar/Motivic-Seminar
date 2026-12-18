@@ -1,0 +1,40 @@
+2026-11-20 15:34:32,383+0900 INFO  pdftotext - this process (16412) started by powershell in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe thm.pdf -
+2026-11-20 15:34:32,383+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-20 15:34:32,391+0900 INFO  pdftotext - this process (16412) finishes with exit code 0
+2026-11-20 15:34:32,392+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:34:57,755+0900 INFO  pdftotext - this process (9280) started by powershell in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe rep.pdf -
+2026-11-20 15:34:57,755+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-20 15:34:57,775+0900 INFO  pdftotext - this process (9280) finishes with exit code 0
+2026-11-20 15:34:57,776+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:35:07,290+0900 INFO  pdftotext - this process (8932) started by powershell in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe art.pdf -
+2026-11-20 15:35:07,290+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-20 15:35:07,305+0900 INFO  pdftotext - this process (8932) finishes with exit code 0
+2026-11-20 15:35:07,306+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:16:24,883+0900 INFO  pdftotext - this process (8480) started by powershell in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\bibtest with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe b.pdf -
+2026-11-20 17:16:24,883+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-20 17:16:24,937+0900 INFO  pdftotext - this process (8480) finishes with exit code 0
+2026-11-20 17:16:24,938+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:33:33,740+0900 INFO  pdftotext - this process (13532) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe -f 2 -l 3 prop22_study_guide.pdf -
+2026-11-21 00:33:33,741+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 00:33:33,763+0900 INFO  pdftotext - this process (13532) finishes with exit code 0
+2026-11-21 00:33:33,764+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:22:14,227+0900 INFO  pdftotext - this process (2704) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe -l 1 sa_sol_D.pdf -
+2026-11-21 01:22:14,227+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 01:22:14,245+0900 INFO  pdftotext - this process (2704) finishes with exit code 0
+2026-11-21 01:22:14,246+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:10:29,111+0900 INFO  pdftotext - this process (23780) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe -f 15 -l 15 sa_ch06_groups.pdf -
+2026-11-21 09:10:29,111+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 09:10:29,125+0900 INFO  pdftotext - this process (23780) finishes with exit code 0
+2026-11-21 09:10:29,126+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:11:09,160+0900 INFO  pdftotext - this process (15284) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe problems.pdf -
+2026-11-21 09:11:09,161+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 09:11:09,326+0900 INFO  pdftotext - this process (15284) finishes with exit code 0
+2026-11-21 09:11:09,328+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 11:01:49,319+0900 INFO  pdftotext - this process (15860) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe -f 9 -l 14 -layout 02_paper_commentary/excerpts/Goncharov2005_excerpts_pp213-214_219-230_271-275.pdf -
+2026-11-21 11:01:49,319+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 11:01:49,488+0900 INFO  pdftotext - this process (15860) finishes with exit code 0
+2026-11-21 11:01:49,489+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 11:06:17,342+0900 INFO  pdftotext - this process (3504) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdftotext.exe -f 3 -l 3 -layout ../Goncharov_GaloisSym.pdf -
+2026-11-21 11:06:17,342+0900 INFO  pdftotext - running on Windows 10.0.26300
+2026-11-21 11:06:17,362+0900 INFO  pdftotext - this process (3504) finishes with exit code 0
+2026-11-21 11:06:17,363+0900 WARN  pdftotext - minor issue: It has been a long time since you have checked for MiKTeX updates.

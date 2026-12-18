@@ -1,0 +1,47 @@
+% !TeX program = pdflatex
+% Compile twice from this directory, or run latexmk -pdf motivic-seminar.tex.
+% Each meeting has one dated file. To extend the volume, copy a chapter's
+% \session line into a new chapter file, edit its five fields, and add one
+% \input below in chronological order. The session guide and PDF bookmarks
+% are generated from the chapters. Keep scheduled readings in the dated plan.
+\documentclass[a4paper,11pt,oneside]{report}
+\usepackage[T1]{fontenc}
+\ifdefined\XeTeXversion\else\usepackage[utf8]{inputenc}\fi
+\usepackage[english]{babel}
+\usepackage{lmodern,amsmath,amssymb,mathtools}
+% Tectonic's XeTeX engine lacks the paragraph hooks used by microtype.
+\ifdefined\XeTeXversion\else\usepackage{microtype}\fi
+\usepackage[a4paper,left=25mm,right=25mm,top=25mm,bottom=23mm,
+  headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,tabularx,fancyhdr,pdfpages}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\definecolor{Ink}{HTML}{1B313C}
+\definecolor{Teal}{HTML}{08685F}
+\definecolor{Copper}{HTML}{944A2F}
+\definecolor{Muted}{HTML}{435C65}
+\definecolor{Rule}{HTML}{B7CBC8}
+\definecolor{Soft}{HTML}{EAF3F0}
+\usepackage[colorlinks=true,linkcolor=Teal,citecolor=Teal,urlcolor=Teal,
+  bookmarksnumbered=true,bookmarksdepth=2,pdfencoding=auto,psdextra]{hyperref}
+\hypersetup{pdftitle={Motivic MZV Seminar | Seminar notes},
+  pdfauthor={Motivic MZV Seminar, Nagoya University},
+  pdfsubject={Homology, cohomology, categories, factorization, and periods}}
+\urlstyle{same}
+\input{frontmatter/typography}
+\input{frontmatter/source-pages}
+\begin{document}
+{\color{Ink}\input{frontmatter/cover}}
+% The two original plan pages are imported directly, preserving the original
+% typography, diagrams (if any), page numbers and repeated dates.
+\input{frontmatter/original-plan}
+\color{Ink}
+\input{frontmatter/session-guide}
+\input{chapters/2026-10-20}
+\input{chapters/2026-10-27}
+\input{chapters/2026-11-10}
+\input{chapters/2026-11-24}
+\input{chapters/2026-12-08}
+\input{chapters/2026-12-15}
+% Add the next dated \input here.
+\input{frontmatter/references}
+\end{document}

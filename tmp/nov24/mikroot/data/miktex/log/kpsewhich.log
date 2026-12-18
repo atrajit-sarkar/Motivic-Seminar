@@ -1,0 +1,873 @@
+2026-03-22 08:13:24,049-0700 INFO  kpsewhich - this process (10436) started by powershell in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-03-22 08:13:24,050-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-22 08:13:24,176-0700 INFO  kpsewhich - this process (10436) finishes with exit code 0
+2026-03-22 08:13:24,177-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 02:28:25,187-0700 INFO  kpsewhich - this process (1912) started by Antigravity in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-03-24 02:28:25,187-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 02:28:25,311-0700 INFO  kpsewhich - this process (1912) finishes with exit code 0
+2026-03-24 02:28:25,322-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 02:35:18,518-0700 INFO  kpsewhich - this process (10488) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 02:35:18,518-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 02:35:18,638-0700 INFO  kpsewhich - this process (10488) finishes with exit code 1
+2026-03-24 02:35:18,639-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:03:53,891-0700 INFO  kpsewhich - this process (15060) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:03:53,892-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:03:54,016-0700 INFO  kpsewhich - this process (15060) finishes with exit code 1
+2026-03-24 03:03:54,018-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:19:43,356-0700 INFO  kpsewhich - this process (14428) started by biber in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:19:43,356-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:19:43,589-0700 INFO  kpsewhich - this process (14428) finishes with exit code 1
+2026-03-24 03:19:43,590-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:20:17,965-0700 INFO  kpsewhich - this process (7632) started by biber in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:20:17,965-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:20:18,085-0700 INFO  kpsewhich - this process (7632) finishes with exit code 1
+2026-03-24 03:20:18,086-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:23:34,317-0700 INFO  kpsewhich - this process (7984) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:23:34,317-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:23:34,438-0700 INFO  kpsewhich - this process (7984) finishes with exit code 1
+2026-03-24 03:23:34,439-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:33:01,646-0700 INFO  kpsewhich - this process (14332) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:33:01,647-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:33:01,772-0700 INFO  kpsewhich - this process (14332) finishes with exit code 1
+2026-03-24 03:33:01,773-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 03:45:23,851-0700 INFO  kpsewhich - this process (6764) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 03:45:23,852-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 03:45:23,988-0700 INFO  kpsewhich - this process (6764) finishes with exit code 1
+2026-03-24 03:45:23,989-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 06:08:46,677-0700 INFO  kpsewhich - this process (3152) started by Antigravity in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-03-24 06:08:46,677-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 06:08:46,796-0700 INFO  kpsewhich - this process (3152) finishes with exit code 0
+2026-03-24 06:08:46,798-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-24 06:12:09,957-0700 INFO  kpsewhich - this process (10064) started by biber in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: kpsewhich biber.conf
+2026-03-24 06:12:09,957-0700 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-24 06:12:10,074-0700 INFO  kpsewhich - this process (10064) finishes with exit code 1
+2026-03-24 06:12:10,075-0700 ERROR kpsewhich - major issue: So far, you have not checked for MiKTeX updates.
+2026-03-29 22:01:26,429+0530 INFO  kpsewhich - this process (5112) started by Antigravity in directory d:\Japan.Go\MZV-RoadMap\HI-thoughts\R-homomorphism-on-shuffle-product with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-03-29 22:01:26,430+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-29 22:01:26,553+0530 INFO  kpsewhich - this process (5112) finishes with exit code 0
+2026-03-31 20:10:55,743+0530 INFO  kpsewhich - this process (3408) started by Code in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-03-31 20:10:55,744+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:10:55,864+0530 INFO  kpsewhich - this process (3408) finishes with exit code 0
+2026-03-31 20:17:47,738+0530 INFO  kpsewhich - this process (12252) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:17:47,738+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:47,749+0530 INFO  kpsewhich - this process (12252) finishes with exit code 0
+2026-03-31 20:17:48,014+0530 INFO  kpsewhich - this process (4732) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:17:48,015+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:48,030+0530 INFO  kpsewhich - this process (4732) finishes with exit code 0
+2026-03-31 20:17:49,965+0530 INFO  kpsewhich - this process (7412) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:17:49,965+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:49,977+0530 INFO  kpsewhich - this process (7412) finishes with exit code 0
+2026-03-31 20:17:50,256+0530 INFO  kpsewhich - this process (11092) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:17:50,256+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:50,270+0530 INFO  kpsewhich - this process (11092) finishes with exit code 0
+2026-03-31 20:17:51,574+0530 INFO  kpsewhich - this process (3848) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:17:51,574+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:51,586+0530 INFO  kpsewhich - this process (3848) finishes with exit code 0
+2026-03-31 20:17:51,891+0530 INFO  kpsewhich - this process (15804) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:17:51,891+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:17:51,905+0530 INFO  kpsewhich - this process (15804) finishes with exit code 0
+2026-03-31 20:18:23,765+0530 INFO  kpsewhich - this process (10468) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:18:23,765+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:23,776+0530 INFO  kpsewhich - this process (10468) finishes with exit code 0
+2026-03-31 20:18:24,074+0530 INFO  kpsewhich - this process (12044) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:18:24,074+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:24,087+0530 INFO  kpsewhich - this process (12044) finishes with exit code 0
+2026-03-31 20:18:31,027+0530 INFO  kpsewhich - this process (5736) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:18:31,028+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:31,039+0530 INFO  kpsewhich - this process (5736) finishes with exit code 0
+2026-03-31 20:18:31,365+0530 INFO  kpsewhich - this process (15172) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:18:31,365+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:31,381+0530 INFO  kpsewhich - this process (15172) finishes with exit code 0
+2026-03-31 20:18:33,128+0530 INFO  kpsewhich - this process (5728) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:18:33,128+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:33,140+0530 INFO  kpsewhich - this process (5728) finishes with exit code 0
+2026-03-31 20:18:33,516+0530 INFO  kpsewhich - this process (15720) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:18:33,516+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:18:33,529+0530 INFO  kpsewhich - this process (15720) finishes with exit code 0
+2026-03-31 20:22:48,243+0530 INFO  kpsewhich - this process (9000) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:22:48,243+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:22:48,255+0530 INFO  kpsewhich - this process (9000) finishes with exit code 0
+2026-03-31 20:22:48,554+0530 INFO  kpsewhich - this process (14084) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:22:48,554+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:22:48,568+0530 INFO  kpsewhich - this process (14084) finishes with exit code 0
+2026-03-31 20:22:50,146+0530 INFO  kpsewhich - this process (9312) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:22:50,146+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:22:50,157+0530 INFO  kpsewhich - this process (9312) finishes with exit code 0
+2026-03-31 20:22:50,467+0530 INFO  kpsewhich - this process (11688) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:22:50,468+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:22:50,481+0530 INFO  kpsewhich - this process (11688) finishes with exit code 0
+2026-03-31 20:23:06,441+0530 INFO  kpsewhich - this process (6740) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:23:06,441+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:23:06,452+0530 INFO  kpsewhich - this process (6740) finishes with exit code 0
+2026-03-31 20:23:06,738+0530 INFO  kpsewhich - this process (2200) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:23:06,738+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:23:06,752+0530 INFO  kpsewhich - this process (2200) finishes with exit code 0
+2026-03-31 20:25:58,886+0530 INFO  kpsewhich - this process (8232) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:25:58,886+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:25:58,899+0530 INFO  kpsewhich - this process (8232) finishes with exit code 0
+2026-03-31 20:25:59,215+0530 INFO  kpsewhich - this process (5860) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst plain
+2026-03-31 20:25:59,215+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:25:59,229+0530 INFO  kpsewhich - this process (5860) finishes with exit code 0
+2026-03-31 20:28:34,599+0530 INFO  kpsewhich - this process (8376) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:28:34,599+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:34,612+0530 INFO  kpsewhich - this process (8376) finishes with exit code 0
+2026-03-31 20:28:35,051+0530 INFO  kpsewhich - this process (15820) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib main-blx.bib
+2026-03-31 20:28:35,051+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:35,067+0530 INFO  kpsewhich - this process (15820) finishes with exit code 0
+2026-03-31 20:28:35,419+0530 INFO  kpsewhich - this process (4696) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst biblatex
+2026-03-31 20:28:35,419+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:35,436+0530 INFO  kpsewhich - this process (4696) finishes with exit code 0
+2026-03-31 20:28:38,080+0530 INFO  kpsewhich - this process (6152) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:28:38,080+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:38,091+0530 INFO  kpsewhich - this process (6152) finishes with exit code 0
+2026-03-31 20:28:38,383+0530 INFO  kpsewhich - this process (12112) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib main-blx.bib
+2026-03-31 20:28:38,383+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:38,395+0530 INFO  kpsewhich - this process (12112) finishes with exit code 0
+2026-03-31 20:28:38,703+0530 INFO  kpsewhich - this process (3296) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst biblatex
+2026-03-31 20:28:38,703+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:28:38,718+0530 INFO  kpsewhich - this process (3296) finishes with exit code 0
+2026-03-31 20:29:05,758+0530 INFO  kpsewhich - this process (6676) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib main-blx.bib
+2026-03-31 20:29:05,758+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:05,774+0530 INFO  kpsewhich - this process (6676) finishes with exit code 0
+2026-03-31 20:29:06,274+0530 INFO  kpsewhich - this process (12216) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:29:06,275+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:06,307+0530 INFO  kpsewhich - this process (12216) finishes with exit code 0
+2026-03-31 20:29:06,661+0530 INFO  kpsewhich - this process (11128) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst biblatex
+2026-03-31 20:29:06,661+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:06,675+0530 INFO  kpsewhich - this process (11128) finishes with exit code 0
+2026-03-31 20:29:08,823+0530 INFO  kpsewhich - this process (8880) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib main-blx.bib
+2026-03-31 20:29:08,823+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:08,834+0530 INFO  kpsewhich - this process (8880) finishes with exit code 0
+2026-03-31 20:29:09,135+0530 INFO  kpsewhich - this process (7296) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:29:09,136+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:09,148+0530 INFO  kpsewhich - this process (7296) finishes with exit code 0
+2026-03-31 20:29:09,538+0530 INFO  kpsewhich - this process (15240) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst biblatex
+2026-03-31 20:29:09,539+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:09,552+0530 INFO  kpsewhich - this process (15240) finishes with exit code 0
+2026-03-31 20:29:11,468+0530 INFO  kpsewhich - this process (12136) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib refs.bib
+2026-03-31 20:29:11,468+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:11,480+0530 INFO  kpsewhich - this process (12136) finishes with exit code 0
+2026-03-31 20:29:11,796+0530 INFO  kpsewhich - this process (16164) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bib main-blx.bib
+2026-03-31 20:29:11,797+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:11,808+0530 INFO  kpsewhich - this process (16164) finishes with exit code 0
+2026-03-31 20:29:12,112+0530 INFO  kpsewhich - this process (12544) started by perl in directory d:\Japan.Go\Teaching\Abstract Alg overleaf with command line: kpsewhich -format=bst biblatex
+2026-03-31 20:29:12,113+0530 INFO  kpsewhich - running on Windows 10.0.26200
+2026-03-31 20:29:12,126+0530 INFO  kpsewhich - this process (12544) finishes with exit code 0
+2026-10-22 18:12:07,014+0900 INFO  kpsewhich - this process (4584) started by Code in directory d:\AS\math-portfolio\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz3-rank-and-functions with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-22 18:12:07,015+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-22 18:12:07,139+0900 INFO  kpsewhich - this process (4584) finishes with exit code 0
+2026-10-22 18:12:07,153+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-22 20:11:22,724+0900 INFO  kpsewhich - this process (11276) started by Code in directory d:\AS\math-portfolio\_site\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz3-rank-and-functions with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-22 20:11:22,726+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-22 20:11:22,850+0900 INFO  kpsewhich - this process (11276) finishes with exit code 0
+2026-10-22 20:11:22,850+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-22 20:23:36,222+0900 INFO  kpsewhich - this process (4028) started by Code in directory d:\AS\math-portfolio\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz3-rank-and-functions with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-22 20:23:36,223+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-22 20:23:36,338+0900 INFO  kpsewhich - this process (4028) finishes with exit code 0
+2026-10-22 20:23:36,339+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-25 14:00:19,386+0900 INFO  kpsewhich - this process (8540) started by Code in directory d:\AS\math-portfolio\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz3-rank-and-functions with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-25 14:00:19,387+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-25 14:00:19,531+0900 INFO  kpsewhich - this process (8540) finishes with exit code 0
+2026-10-25 14:00:19,533+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-25 14:14:54,776+0900 INFO  kpsewhich - this process (25744) started by Code in directory d:\AS\math-portfolio\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz3-rank-and-functions with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-25 14:14:54,777+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-25 14:14:54,999+0900 INFO  kpsewhich - this process (25744) finishes with exit code 0
+2026-10-25 14:14:55,001+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-27 18:30:51,991+0900 INFO  kpsewhich - this process (10040) started by Code in directory d:\AS\math-portfolio\_site\templates\tex with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-27 18:30:51,992+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-27 18:30:52,137+0900 INFO  kpsewhich - this process (10040) finishes with exit code 0
+2026-10-27 18:30:52,140+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-10-27 18:33:28,878+0900 INFO  kpsewhich - this process (27356) started by Code in directory d:\AS\math-portfolio\pdfs\Teaching\TA\Linear ALgebra I and Mathematics Tutorial 1b\quiz4-linear-maps with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-10-27 18:33:28,884+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-10-27 18:33:29,005+0900 INFO  kpsewhich - this process (27356) finishes with exit code 0
+2026-10-27 18:33:29,006+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:13:34,841+0900 INFO  kpsewhich - this process (17832) started by Code in directory c:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-19 15:13:34,842+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 15:13:34,966+0900 INFO  kpsewhich - this process (17832) finishes with exit code 0
+2026-11-19 15:13:34,979+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:21:20,760+0900 INFO  kpsewhich - this process (2752) started by bash in directory C:\Users\atraj\Downloads\papers\relations and derivatives with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe shuffle.sty
+2026-11-19 15:21:20,760+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 15:21:20,890+0900 INFO  kpsewhich - this process (2752) finishes with exit code 0
+2026-11-19 15:21:20,891+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:21:21,196+0900 INFO  kpsewhich - this process (18740) started by bash in directory C:\Users\atraj\Downloads\papers\relations and derivatives with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe shuffle10.mf
+2026-11-19 15:21:21,197+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 15:21:21,245+0900 INFO  kpsewhich - this process (18740) finishes with exit code 0
+2026-11-19 15:21:21,246+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:21:21,652+0900 INFO  kpsewhich - this process (14828) started by bash in directory C:\Users\atraj\Downloads\papers\relations and derivatives with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe ushuffle.fd
+2026-11-19 15:21:21,653+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 15:21:21,772+0900 INFO  kpsewhich - this process (14828) finishes with exit code 0
+2026-11-19 15:21:21,773+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 15:27:46,338+0900 INFO  kpsewhich - this process (17348) started by Code in directory c:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-19 15:27:46,339+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 15:27:46,481+0900 INFO  kpsewhich - this process (17348) finishes with exit code 0
+2026-11-19 15:27:46,483+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 18:18:47,096+0900 INFO  kpsewhich - this process (21844) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe lmodern.sty
+2026-11-19 18:18:47,107+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 18:18:47,227+0900 INFO  kpsewhich - this process (21844) finishes with exit code 0
+2026-11-19 18:18:47,228+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 18:18:47,509+0900 INFO  kpsewhich - this process (7960) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe sfrm1000.pfb
+2026-11-19 18:18:47,510+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 18:18:47,625+0900 INFO  kpsewhich - installing package cm-super triggered by fonts/type1/public/cm-super\sfrm1000.pfb
+2026-11-19 18:18:47,636+0900 INFO  kpsewhich.packagemanager - going to download https://api2.miktex.org/hello
+2026-11-19 18:18:48,689+0900 INFO  kpsewhich.packagemanager - going to download https://api2.miktex.org/repositories?&releaseState=Stable&orderBy=ranking&take=1&onlySecure=true
+2026-11-19 18:18:48,982+0900 INFO  kpsewhich - mpm: starting package maintenance...
+2026-11-19 18:18:48,983+0900 INFO  kpsewhich - mpm: installation directory: C:\Users\atraj\AppData\Local\Programs\MiKTeX
+2026-11-19 18:18:48,983+0900 INFO  kpsewhich - mpm: package repository: https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/
+2026-11-19 18:18:49,922+0900 WARN  kpsewhich.packagemanager - dependency problem: ms is required by _miktex-latex-packages
+2026-11-19 18:18:49,922+0900 WARN  kpsewhich.packagemanager - dependency problem: showframe is required by _miktex-latex-packages
+2026-11-19 18:18:49,922+0900 WARN  kpsewhich.packagemanager - dependency problem: thailatex is required by _miktex-latex-packages
+2026-11-19 18:18:49,924+0900 WARN  kpsewhich.packagemanager - dependency problem: luxi is required by _miktex-fonts-type1
+2026-11-19 18:18:49,975+0900 INFO  kpsewhich - mpm: visiting repository https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/...
+2026-11-19 18:18:49,975+0900 INFO  kpsewhich - mpm: repository type: remote package repository
+2026-11-19 18:18:49,989+0900 INFO  kpsewhich - mpm: loading package repository manifest...
+2026-11-19 18:18:49,990+0900 INFO  kpsewhich - mpm: downloading https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/miktex-zzdb1-2.9.tar.lzma...
+2026-11-19 18:18:49,992+0900 INFO  kpsewhich.packagemanager - going to download https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/miktex-zzdb1-2.9.tar.lzma
+2026-11-19 18:18:50,419+0900 INFO  kpsewhich - mpm: 0.45 MB, 8.50 Mbit/s
+2026-11-19 18:18:50,837+0900 INFO  kpsewhich - mpm: package repository digest: 0a541b046d946e5688817ead880dcba2
+2026-11-19 18:18:50,837+0900 INFO  kpsewhich - mpm: going to download 64797738 bytes
+2026-11-19 18:18:50,837+0900 INFO  kpsewhich - mpm: going to install 840 file(s) (1 package(s))
+2026-11-19 18:18:51,526+0900 INFO  kpsewhich.packagemanager - installing package cm-super
+2026-11-19 18:18:51,527+0900 INFO  kpsewhich - mpm: downloading https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/cm-super.tar.lzma...
+2026-11-19 18:18:51,527+0900 INFO  kpsewhich.packagemanager - going to download https://ftp.yz.yamagata-u.ac.jp/pub/CTAN/systems/win32/miktex/tm/packages/cm-super.tar.lzma
+2026-11-19 18:19:47,145+0900 INFO  kpsewhich - mpm: 64.80 MB, 9.32 Mbit/s
+2026-11-19 18:19:47,281+0900 INFO  kpsewhich - mpm: extracting files from cm-super.tar.lzma...
+2026-11-19 18:19:51,958+0900 INFO  kpsewhich.core - start process: miktex fontmaps configure
+2026-11-19 18:19:55,725+0900 INFO  kpsewhich - this process (7960) finishes with exit code 0
+2026-11-19 18:19:55,726+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 18:19:56,042+0900 INFO  kpsewhich - this process (7464) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe lmr10.pfb
+2026-11-19 18:19:56,043+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 18:19:56,162+0900 INFO  kpsewhich - this process (7464) finishes with exit code 0
+2026-11-19 18:19:56,163+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 18:19:56,461+0900 INFO  kpsewhich - this process (15124) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe t1lmr.fd
+2026-11-19 18:19:56,462+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 18:19:56,584+0900 INFO  kpsewhich - this process (15124) finishes with exit code 0
+2026-11-19 18:19:56,585+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-19 18:20:37,143+0900 INFO  kpsewhich - this process (7184) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe --version
+2026-11-19 18:20:37,143+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-19 18:20:37,148+0900 INFO  kpsewhich - this process (7184) finishes with exit code 0
+2026-11-19 18:20:37,150+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 11:46:47,467+0900 INFO  kpsewhich - this process (10272) started by Code in directory c:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-20 11:46:47,468+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 11:46:47,683+0900 INFO  kpsewhich - this process (10272) finishes with exit code 0
+2026-11-20 11:46:47,686+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:25:18,671+0900 INFO  kpsewhich - this process (21296) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest with command line: kpsewhich biber.conf
+2026-11-20 15:25:18,671+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:25:18,793+0900 INFO  kpsewhich - this process (21296) finishes with exit code 1
+2026-11-20 15:25:18,794+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:25:27,231+0900 INFO  kpsewhich - this process (1040) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest with command line: kpsewhich biber.conf
+2026-11-20 15:25:27,232+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:25:27,354+0900 INFO  kpsewhich - this process (1040) finishes with exit code 1
+2026-11-20 15:25:27,355+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:33:22,310+0900 INFO  kpsewhich - this process (2212) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: kpsewhich biber.conf
+2026-11-20 15:33:22,310+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:33:22,431+0900 INFO  kpsewhich - this process (2212) finishes with exit code 1
+2026-11-20 15:33:22,432+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:33:31,570+0900 INFO  kpsewhich - this process (10432) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: kpsewhich biber.conf
+2026-11-20 15:33:31,570+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:33:31,690+0900 INFO  kpsewhich - this process (10432) finishes with exit code 1
+2026-11-20 15:33:31,691+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:33:53,307+0900 INFO  kpsewhich - this process (8572) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: kpsewhich biber.conf
+2026-11-20 15:33:53,308+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:33:53,434+0900 INFO  kpsewhich - this process (8572) finishes with exit code 1
+2026-11-20 15:33:53,435+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:34:52,169+0900 INFO  kpsewhich - this process (17576) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: kpsewhich biber.conf
+2026-11-20 15:34:52,170+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:34:52,288+0900 INFO  kpsewhich - this process (17576) finishes with exit code 1
+2026-11-20 15:34:52,289+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 15:35:01,852+0900 INFO  kpsewhich - this process (25404) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\textest2 with command line: kpsewhich biber.conf
+2026-11-20 15:35:01,852+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 15:35:01,973+0900 INFO  kpsewhich - this process (25404) finishes with exit code 1
+2026-11-20 15:35:01,974+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:16:18,233+0900 INFO  kpsewhich - this process (23064) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\bibtest with command line: kpsewhich biber.conf
+2026-11-20 17:16:18,233+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:16:18,353+0900 INFO  kpsewhich - this process (23064) finishes with exit code 1
+2026-11-20 17:16:18,354+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:30:27,964+0900 INFO  kpsewhich - this process (24184) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:30:27,964+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:30:28,081+0900 INFO  kpsewhich - this process (24184) finishes with exit code 1
+2026-11-20 17:30:28,082+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:33:02,303+0900 INFO  kpsewhich - this process (16000) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:33:02,303+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:33:02,426+0900 INFO  kpsewhich - this process (16000) finishes with exit code 1
+2026-11-20 17:33:02,427+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:05,235+0900 INFO  kpsewhich - this process (16184) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:05,235+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:05,363+0900 INFO  kpsewhich - this process (16184) finishes with exit code 1
+2026-11-20 17:34:05,364+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:18,924+0900 INFO  kpsewhich - this process (15264) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:18,925+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:19,099+0900 INFO  kpsewhich - this process (15264) finishes with exit code 1
+2026-11-20 17:34:19,101+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:26,335+0900 INFO  kpsewhich - this process (8452) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:26,335+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:26,481+0900 INFO  kpsewhich - this process (8452) finishes with exit code 1
+2026-11-20 17:34:26,482+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:33,758+0900 INFO  kpsewhich - this process (20192) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:33,758+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:33,881+0900 INFO  kpsewhich - this process (20192) finishes with exit code 1
+2026-11-20 17:34:33,882+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:44,972+0900 INFO  kpsewhich - this process (5760) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:44,972+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:45,094+0900 INFO  kpsewhich - this process (5760) finishes with exit code 1
+2026-11-20 17:34:45,095+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:34:53,436+0900 INFO  kpsewhich - this process (22504) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:34:53,436+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:34:53,556+0900 INFO  kpsewhich - this process (22504) finishes with exit code 1
+2026-11-20 17:34:53,557+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:35:04,679+0900 INFO  kpsewhich - this process (26500) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:35:04,679+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:35:04,799+0900 INFO  kpsewhich - this process (26500) finishes with exit code 1
+2026-11-20 17:35:04,800+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:35:16,838+0900 INFO  kpsewhich - this process (26072) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:35:16,838+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:35:16,960+0900 INFO  kpsewhich - this process (26072) finishes with exit code 1
+2026-11-20 17:35:16,961+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:35:34,409+0900 INFO  kpsewhich - this process (26544) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:35:34,409+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:35:34,527+0900 INFO  kpsewhich - this process (26544) finishes with exit code 1
+2026-11-20 17:35:34,528+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:36:34,469+0900 INFO  kpsewhich - this process (2212) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:36:34,469+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:36:34,587+0900 INFO  kpsewhich - this process (2212) finishes with exit code 1
+2026-11-20 17:36:34,588+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:36:54,799+0900 INFO  kpsewhich - this process (4672) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:36:54,799+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:36:54,937+0900 INFO  kpsewhich - this process (4672) finishes with exit code 1
+2026-11-20 17:36:54,938+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:37:08,117+0900 INFO  kpsewhich - this process (2464) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:37:08,118+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:37:08,235+0900 INFO  kpsewhich - this process (2464) finishes with exit code 1
+2026-11-20 17:37:08,236+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:37:20,273+0900 INFO  kpsewhich - this process (16716) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:37:20,273+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:37:20,433+0900 INFO  kpsewhich - this process (16716) finishes with exit code 1
+2026-11-20 17:37:20,435+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:37:24,050+0900 INFO  kpsewhich - this process (15112) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:37:24,050+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:37:24,175+0900 INFO  kpsewhich - this process (15112) finishes with exit code 1
+2026-11-20 17:37:24,176+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:38:04,506+0900 INFO  kpsewhich - this process (13980) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:38:04,506+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:38:04,625+0900 INFO  kpsewhich - this process (13980) finishes with exit code 1
+2026-11-20 17:38:04,626+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:38:16,013+0900 INFO  kpsewhich - this process (7440) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:38:16,013+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:38:16,133+0900 INFO  kpsewhich - this process (7440) finishes with exit code 1
+2026-11-20 17:38:16,134+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:40:01,899+0900 INFO  kpsewhich - this process (22792) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:40:01,899+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:40:02,017+0900 INFO  kpsewhich - this process (22792) finishes with exit code 1
+2026-11-20 17:40:02,018+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:40:15,072+0900 INFO  kpsewhich - this process (20380) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:40:15,073+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:40:15,246+0900 INFO  kpsewhich - this process (20380) finishes with exit code 1
+2026-11-20 17:40:15,248+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:43:08,413+0900 INFO  kpsewhich - this process (13348) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:43:08,413+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:43:08,533+0900 INFO  kpsewhich - this process (13348) finishes with exit code 1
+2026-11-20 17:43:08,534+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-20 17:43:20,886+0900 INFO  kpsewhich - this process (7180) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-20 17:43:20,887+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-20 17:43:21,044+0900 INFO  kpsewhich - this process (7180) finishes with exit code 1
+2026-11-20 17:43:21,045+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:20:46,740+0900 INFO  kpsewhich - this process (15144) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 00:20:46,778+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:20:46,915+0900 INFO  kpsewhich - this process (15144) finishes with exit code 1
+2026-11-21 00:20:46,916+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:21:05,261+0900 INFO  kpsewhich - this process (17968) started by Code in directory d:\downloads\papers\Goncharov_galois_sym\prop-2.2\My stuffs with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-21 00:21:05,262+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:21:05,464+0900 INFO  kpsewhich - this process (17968) finishes with exit code 0
+2026-11-21 00:21:05,465+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:21:24,997+0900 INFO  kpsewhich - this process (6356) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 00:21:24,997+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:21:25,130+0900 INFO  kpsewhich - this process (6356) finishes with exit code 1
+2026-11-21 00:21:25,131+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:28:51,638+0900 INFO  kpsewhich - this process (24936) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:28:51,638+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:28:51,760+0900 INFO  kpsewhich - this process (24936) finishes with exit code 1
+2026-11-21 00:28:51,761+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:29:17,847+0900 INFO  kpsewhich - this process (8344) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:29:17,848+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:29:17,965+0900 INFO  kpsewhich - this process (8344) finishes with exit code 1
+2026-11-21 00:29:17,966+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:29:41,879+0900 INFO  kpsewhich - this process (24516) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:29:41,879+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:29:41,998+0900 INFO  kpsewhich - this process (24516) finishes with exit code 1
+2026-11-21 00:29:41,999+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:30:02,575+0900 INFO  kpsewhich - this process (3504) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:30:02,575+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:30:02,690+0900 INFO  kpsewhich - this process (3504) finishes with exit code 1
+2026-11-21 00:30:02,691+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:30:27,935+0900 INFO  kpsewhich - this process (1444) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:30:27,935+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:30:28,062+0900 INFO  kpsewhich - this process (1444) finishes with exit code 1
+2026-11-21 00:30:28,063+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:30:30,862+0900 INFO  kpsewhich - this process (5460) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:30:30,862+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:30:30,980+0900 INFO  kpsewhich - this process (5460) finishes with exit code 1
+2026-11-21 00:30:30,981+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:30:53,843+0900 INFO  kpsewhich - this process (11416) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:30:53,844+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:30:53,960+0900 INFO  kpsewhich - this process (11416) finishes with exit code 1
+2026-11-21 00:30:53,962+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:31:01,680+0900 INFO  kpsewhich - this process (17232) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:31:01,680+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:31:01,797+0900 INFO  kpsewhich - this process (17232) finishes with exit code 1
+2026-11-21 00:31:01,798+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:31:06,847+0900 INFO  kpsewhich - this process (13756) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:31:06,848+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:31:06,966+0900 INFO  kpsewhich - this process (13756) finishes with exit code 1
+2026-11-21 00:31:06,967+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:31:18,139+0900 INFO  kpsewhich - this process (8436) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:31:18,139+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:31:18,261+0900 INFO  kpsewhich - this process (8436) finishes with exit code 1
+2026-11-21 00:31:18,262+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:31:20,342+0900 INFO  kpsewhich - this process (11172) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:31:20,342+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:31:20,470+0900 INFO  kpsewhich - this process (11172) finishes with exit code 1
+2026-11-21 00:31:20,471+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:31:31,882+0900 INFO  kpsewhich - this process (17604) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 00:31:31,882+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:31:31,999+0900 INFO  kpsewhich - this process (17604) finishes with exit code 1
+2026-11-21 00:31:32,000+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:32:31,540+0900 INFO  kpsewhich - this process (2396) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 00:32:31,540+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:32:31,657+0900 INFO  kpsewhich - this process (2396) finishes with exit code 1
+2026-11-21 00:32:31,658+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:35:57,594+0900 INFO  kpsewhich - this process (1772) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:35:57,594+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:35:57,715+0900 INFO  kpsewhich - this process (1772) finishes with exit code 1
+2026-11-21 00:35:57,716+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:36:15,339+0900 INFO  kpsewhich - this process (19196) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:36:15,339+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:36:15,457+0900 INFO  kpsewhich - this process (19196) finishes with exit code 1
+2026-11-21 00:36:15,458+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:36:31,265+0900 INFO  kpsewhich - this process (23556) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:36:31,265+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:36:31,381+0900 INFO  kpsewhich - this process (23556) finishes with exit code 1
+2026-11-21 00:36:31,382+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:36:52,671+0900 INFO  kpsewhich - this process (26104) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:36:52,671+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:36:52,789+0900 INFO  kpsewhich - this process (26104) finishes with exit code 1
+2026-11-21 00:36:52,790+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:37:34,621+0900 INFO  kpsewhich - this process (13492) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:37:34,622+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:37:34,738+0900 INFO  kpsewhich - this process (13492) finishes with exit code 1
+2026-11-21 00:37:34,739+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:37:58,707+0900 INFO  kpsewhich - this process (24052) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:37:58,707+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:37:58,825+0900 INFO  kpsewhich - this process (24052) finishes with exit code 1
+2026-11-21 00:37:58,833+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:38:17,328+0900 INFO  kpsewhich - this process (17836) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:38:17,328+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:38:17,445+0900 INFO  kpsewhich - this process (17836) finishes with exit code 1
+2026-11-21 00:38:17,446+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:38:35,710+0900 INFO  kpsewhich - this process (24680) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:38:35,711+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:38:35,830+0900 INFO  kpsewhich - this process (24680) finishes with exit code 1
+2026-11-21 00:38:35,831+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:39:04,190+0900 INFO  kpsewhich - this process (4000) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:39:04,190+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:39:04,309+0900 INFO  kpsewhich - this process (4000) finishes with exit code 1
+2026-11-21 00:39:04,310+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:40:17,035+0900 INFO  kpsewhich - this process (17644) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:40:17,035+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:40:17,150+0900 INFO  kpsewhich - this process (17644) finishes with exit code 1
+2026-11-21 00:40:17,151+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:40:24,739+0900 INFO  kpsewhich - this process (19260) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:40:24,739+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:40:24,855+0900 INFO  kpsewhich - this process (19260) finishes with exit code 1
+2026-11-21 00:40:24,856+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:40:56,654+0900 INFO  kpsewhich - this process (24344) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:40:56,654+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:40:56,771+0900 INFO  kpsewhich - this process (24344) finishes with exit code 1
+2026-11-21 00:40:56,772+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:41:07,024+0900 INFO  kpsewhich - this process (21700) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:41:07,024+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:41:07,142+0900 INFO  kpsewhich - this process (21700) finishes with exit code 1
+2026-11-21 00:41:07,143+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:41:31,527+0900 INFO  kpsewhich - this process (12828) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:41:31,528+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:41:31,643+0900 INFO  kpsewhich - this process (12828) finishes with exit code 1
+2026-11-21 00:41:31,644+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:41:41,848+0900 INFO  kpsewhich - this process (872) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:41:41,848+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:41:41,964+0900 INFO  kpsewhich - this process (872) finishes with exit code 1
+2026-11-21 00:41:41,965+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:41:47,809+0900 INFO  kpsewhich - this process (4848) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 00:41:47,809+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:41:47,926+0900 INFO  kpsewhich - this process (4848) finishes with exit code 1
+2026-11-21 00:41:47,927+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:41:58,519+0900 INFO  kpsewhich - this process (2572) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 00:41:58,519+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:41:58,637+0900 INFO  kpsewhich - this process (2572) finishes with exit code 1
+2026-11-21 00:41:58,638+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:42:06,393+0900 INFO  kpsewhich - this process (17668) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 00:42:06,393+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:42:06,514+0900 INFO  kpsewhich - this process (17668) finishes with exit code 1
+2026-11-21 00:42:06,515+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:42:26,603+0900 INFO  kpsewhich - this process (23740) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 00:42:26,603+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:42:26,719+0900 INFO  kpsewhich - this process (23740) finishes with exit code 1
+2026-11-21 00:42:26,720+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:43:02,330+0900 INFO  kpsewhich - this process (26344) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 00:43:02,331+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:43:02,447+0900 INFO  kpsewhich - this process (26344) finishes with exit code 1
+2026-11-21 00:43:02,448+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:43:31,308+0900 INFO  kpsewhich - this process (19752) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 00:43:31,309+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:43:31,427+0900 INFO  kpsewhich - this process (19752) finishes with exit code 1
+2026-11-21 00:43:31,428+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:43:42,432+0900 INFO  kpsewhich - this process (9428) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:43:42,432+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:43:42,552+0900 INFO  kpsewhich - this process (9428) finishes with exit code 1
+2026-11-21 00:43:42,553+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:43:52,600+0900 INFO  kpsewhich - this process (10472) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 00:43:52,600+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:43:52,721+0900 INFO  kpsewhich - this process (10472) finishes with exit code 1
+2026-11-21 00:43:52,723+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:44:02,717+0900 INFO  kpsewhich - this process (7592) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\04_cheatsheet with command line: kpsewhich biber.conf
+2026-11-21 00:44:02,718+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:44:02,837+0900 INFO  kpsewhich - this process (7592) finishes with exit code 1
+2026-11-21 00:44:02,838+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 00:44:13,262+0900 INFO  kpsewhich - this process (19276) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 00:44:13,263+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 00:44:13,384+0900 INFO  kpsewhich - this process (19276) finishes with exit code 1
+2026-11-21 00:44:13,385+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:21:02,443+0900 INFO  kpsewhich - this process (20364) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:21:02,443+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:21:02,570+0900 INFO  kpsewhich - this process (20364) finishes with exit code 1
+2026-11-21 01:21:02,571+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:21:12,736+0900 INFO  kpsewhich - this process (20876) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:21:12,737+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:21:12,854+0900 INFO  kpsewhich - this process (20876) finishes with exit code 1
+2026-11-21 01:21:12,855+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:21:57,933+0900 INFO  kpsewhich - this process (11600) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:21:57,933+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:21:58,051+0900 INFO  kpsewhich - this process (11600) finishes with exit code 1
+2026-11-21 01:21:58,052+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:22:07,926+0900 INFO  kpsewhich - this process (6420) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:22:07,926+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:22:08,041+0900 INFO  kpsewhich - this process (6420) finishes with exit code 1
+2026-11-21 01:22:08,042+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:33:47,831+0900 INFO  kpsewhich - this process (15644) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:33:47,831+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:33:47,949+0900 INFO  kpsewhich - this process (15644) finishes with exit code 1
+2026-11-21 01:33:47,950+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:34:29,295+0900 INFO  kpsewhich - this process (6204) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:34:29,295+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:34:29,413+0900 INFO  kpsewhich - this process (6204) finishes with exit code 1
+2026-11-21 01:34:29,415+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:35:03,051+0900 INFO  kpsewhich - this process (9916) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:35:03,052+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:35:03,167+0900 INFO  kpsewhich - this process (9916) finishes with exit code 1
+2026-11-21 01:35:03,168+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 01:35:03,635+0900 INFO  kpsewhich - this process (7384) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 01:35:03,635+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 01:35:03,757+0900 INFO  kpsewhich - this process (7384) finishes with exit code 1
+2026-11-21 01:35:03,758+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 08:46:21,374+0900 INFO  kpsewhich - this process (13556) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 08:46:21,374+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 08:46:21,496+0900 INFO  kpsewhich - this process (13556) finishes with exit code 1
+2026-11-21 08:46:21,497+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 08:46:31,141+0900 INFO  kpsewhich - this process (20124) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 08:46:31,141+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 08:46:31,257+0900 INFO  kpsewhich - this process (20124) finishes with exit code 1
+2026-11-21 08:46:31,258+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 08:46:41,030+0900 INFO  kpsewhich - this process (20604) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 08:46:41,030+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 08:46:41,146+0900 INFO  kpsewhich - this process (20604) finishes with exit code 1
+2026-11-21 08:46:41,147+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 08:46:51,673+0900 INFO  kpsewhich - this process (8504) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 08:46:51,673+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 08:46:51,792+0900 INFO  kpsewhich - this process (8504) finishes with exit code 1
+2026-11-21 08:46:51,793+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 08:47:03,098+0900 INFO  kpsewhich - this process (23224) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 08:47:03,098+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 08:47:03,217+0900 INFO  kpsewhich - this process (23224) finishes with exit code 1
+2026-11-21 08:47:03,218+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:03:12,160+0900 INFO  kpsewhich - this process (3348) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:03:12,160+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:03:12,277+0900 INFO  kpsewhich - this process (3348) finishes with exit code 1
+2026-11-21 09:03:12,278+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:04:02,280+0900 INFO  kpsewhich - this process (8020) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:04:02,280+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:04:02,401+0900 INFO  kpsewhich - this process (8020) finishes with exit code 1
+2026-11-21 09:04:02,401+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:04:25,029+0900 INFO  kpsewhich - this process (17740) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:04:25,030+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:04:25,145+0900 INFO  kpsewhich - this process (17740) finishes with exit code 1
+2026-11-21 09:04:25,146+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:04:40,480+0900 INFO  kpsewhich - this process (20948) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:04:40,480+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:04:40,595+0900 INFO  kpsewhich - this process (20948) finishes with exit code 1
+2026-11-21 09:04:40,596+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:06:54,671+0900 INFO  kpsewhich - this process (15624) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:06:54,671+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:06:54,790+0900 INFO  kpsewhich - this process (15624) finishes with exit code 1
+2026-11-21 09:06:54,791+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:08:03,060+0900 INFO  kpsewhich - this process (18372) started by biber in directory C:\Users\atraj\AppData\Local\Temp\claude\2f08c768b37f9ef2\ed50a30c-08fd-461d-8146-2edfd1f5f7d5\scratchpad\linktest\doc with command line: kpsewhich biber.conf
+2026-11-21 09:08:03,061+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:08:03,194+0900 INFO  kpsewhich - this process (18372) finishes with exit code 1
+2026-11-21 09:08:03,195+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:09:52,613+0900 INFO  kpsewhich - this process (21724) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:09:52,613+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:09:52,740+0900 INFO  kpsewhich - this process (21724) finishes with exit code 1
+2026-11-21 09:09:52,741+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:10:21,671+0900 INFO  kpsewhich - this process (15624) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:10:21,671+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:10:21,787+0900 INFO  kpsewhich - this process (15624) finishes with exit code 1
+2026-11-21 09:10:21,788+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:10:45,832+0900 INFO  kpsewhich - this process (7104) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:10:45,832+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:10:45,954+0900 INFO  kpsewhich - this process (7104) finishes with exit code 1
+2026-11-21 09:10:45,955+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:11:01,975+0900 INFO  kpsewhich - this process (22836) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:11:01,975+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:11:02,096+0900 INFO  kpsewhich - this process (22836) finishes with exit code 1
+2026-11-21 09:11:02,097+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:12:35,522+0900 INFO  kpsewhich - this process (19244) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:12:35,522+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:12:35,649+0900 INFO  kpsewhich - this process (19244) finishes with exit code 1
+2026-11-21 09:12:35,650+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:13:37,629+0900 INFO  kpsewhich - this process (14848) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 09:13:37,629+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:13:37,746+0900 INFO  kpsewhich - this process (14848) finishes with exit code 1
+2026-11-21 09:13:37,747+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:14:00,696+0900 INFO  kpsewhich - this process (10500) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:14:00,696+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:14:00,816+0900 INFO  kpsewhich - this process (10500) finishes with exit code 1
+2026-11-21 09:14:00,817+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:17:30,744+0900 INFO  kpsewhich - this process (11576) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 09:17:30,744+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:17:30,860+0900 INFO  kpsewhich - this process (11576) finishes with exit code 1
+2026-11-21 09:17:30,861+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:19:44,424+0900 INFO  kpsewhich - this process (26076) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:19:44,424+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:19:44,544+0900 INFO  kpsewhich - this process (26076) finishes with exit code 1
+2026-11-21 09:19:44,545+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:20:36,036+0900 INFO  kpsewhich - this process (23616) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:20:36,036+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:20:36,152+0900 INFO  kpsewhich - this process (23616) finishes with exit code 1
+2026-11-21 09:20:36,153+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:21:04,287+0900 INFO  kpsewhich - this process (9300) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:21:04,287+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:21:04,403+0900 INFO  kpsewhich - this process (9300) finishes with exit code 1
+2026-11-21 09:21:04,404+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:21:15,310+0900 INFO  kpsewhich - this process (14892) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:21:15,310+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:21:15,428+0900 INFO  kpsewhich - this process (14892) finishes with exit code 1
+2026-11-21 09:21:15,429+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:21:25,439+0900 INFO  kpsewhich - this process (16044) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:21:25,439+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:21:25,632+0900 INFO  kpsewhich - this process (16044) finishes with exit code 1
+2026-11-21 09:21:25,634+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:21:28,689+0900 INFO  kpsewhich - this process (24140) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:21:28,689+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:21:28,807+0900 INFO  kpsewhich - this process (24140) finishes with exit code 1
+2026-11-21 09:21:28,808+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:22:20,024+0900 INFO  kpsewhich - this process (26396) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 09:22:20,024+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:22:20,141+0900 INFO  kpsewhich - this process (26396) finishes with exit code 1
+2026-11-21 09:22:20,142+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:25:44,378+0900 INFO  kpsewhich - this process (18712) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 09:25:44,378+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:25:44,496+0900 INFO  kpsewhich - this process (18712) finishes with exit code 1
+2026-11-21 09:25:44,497+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:26:14,202+0900 INFO  kpsewhich - this process (1792) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:26:14,202+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:26:14,319+0900 INFO  kpsewhich - this process (1792) finishes with exit code 1
+2026-11-21 09:26:14,320+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 09:29:00,752+0900 INFO  kpsewhich - this process (17516) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 09:29:00,752+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 09:29:00,870+0900 INFO  kpsewhich - this process (17516) finishes with exit code 1
+2026-11-21 09:29:00,871+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 10:58:42,932+0900 INFO  kpsewhich - this process (10480) started by Code in directory d:\downloads\papers\Goncharov_galois_sym\prop-2.2\My stuffs with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-21 10:58:42,932+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 10:58:43,051+0900 INFO  kpsewhich - this process (10480) finishes with exit code 0
+2026-11-21 10:58:43,052+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:37:24,445+0900 INFO  kpsewhich - this process (11884) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\04_cheatsheet with command line: kpsewhich biber.conf
+2026-11-21 12:37:24,445+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:37:24,575+0900 INFO  kpsewhich - this process (11884) finishes with exit code 1
+2026-11-21 12:37:24,576+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:37:25,215+0900 INFO  kpsewhich - this process (4708) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:37:25,222+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:37:25,349+0900 INFO  kpsewhich - this process (4708) finishes with exit code 1
+2026-11-21 12:37:25,350+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:37:25,537+0900 INFO  kpsewhich - this process (19276) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 12:37:25,537+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:37:25,668+0900 INFO  kpsewhich - this process (19276) finishes with exit code 1
+2026-11-21 12:37:25,670+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:37:26,455+0900 INFO  kpsewhich - this process (19144) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:37:26,456+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:37:26,580+0900 INFO  kpsewhich - this process (19144) finishes with exit code 1
+2026-11-21 12:37:26,581+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:03,991+0900 INFO  kpsewhich - this process (20340) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:03,991+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:04,107+0900 INFO  kpsewhich - this process (20340) finishes with exit code 1
+2026-11-21 12:38:04,108+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:15,866+0900 INFO  kpsewhich - this process (3680) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:15,866+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:15,982+0900 INFO  kpsewhich - this process (3680) finishes with exit code 1
+2026-11-21 12:38:15,983+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:25,665+0900 INFO  kpsewhich - this process (3272) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:25,665+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:25,782+0900 INFO  kpsewhich - this process (3272) finishes with exit code 1
+2026-11-21 12:38:25,783+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:35,581+0900 INFO  kpsewhich - this process (17904) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:35,581+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:35,698+0900 INFO  kpsewhich - this process (17904) finishes with exit code 1
+2026-11-21 12:38:35,699+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:45,495+0900 INFO  kpsewhich - this process (14488) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:45,495+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:45,611+0900 INFO  kpsewhich - this process (14488) finishes with exit code 1
+2026-11-21 12:38:45,612+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:38:55,925+0900 INFO  kpsewhich - this process (16572) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:38:55,926+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:38:56,073+0900 INFO  kpsewhich - this process (16572) finishes with exit code 1
+2026-11-21 12:38:56,074+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:39:04,146+0900 INFO  kpsewhich - this process (13516) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 12:39:04,146+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:39:04,267+0900 INFO  kpsewhich - this process (13516) finishes with exit code 1
+2026-11-21 12:39:04,268+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:39:06,234+0900 INFO  kpsewhich - this process (25564) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:39:06,234+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:39:06,350+0900 INFO  kpsewhich - this process (25564) finishes with exit code 1
+2026-11-21 12:39:06,351+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:39:14,877+0900 INFO  kpsewhich - this process (21976) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 12:39:14,877+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:39:14,994+0900 INFO  kpsewhich - this process (21976) finishes with exit code 1
+2026-11-21 12:39:14,995+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:39:45,062+0900 INFO  kpsewhich - this process (14008) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:39:45,063+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:39:45,180+0900 INFO  kpsewhich - this process (14008) finishes with exit code 1
+2026-11-21 12:39:45,181+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:39:55,641+0900 INFO  kpsewhich - this process (23632) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:39:55,641+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:39:55,760+0900 INFO  kpsewhich - this process (23632) finishes with exit code 1
+2026-11-21 12:39:55,761+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:05,898+0900 INFO  kpsewhich - this process (7340) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:40:05,898+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:06,016+0900 INFO  kpsewhich - this process (7340) finishes with exit code 1
+2026-11-21 12:40:06,017+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:18,669+0900 INFO  kpsewhich - this process (24916) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:40:18,670+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:18,788+0900 INFO  kpsewhich - this process (24916) finishes with exit code 1
+2026-11-21 12:40:18,789+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:26,645+0900 INFO  kpsewhich - this process (18056) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\04_cheatsheet with command line: kpsewhich biber.conf
+2026-11-21 12:40:26,645+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:26,814+0900 INFO  kpsewhich - this process (18056) finishes with exit code 1
+2026-11-21 12:40:26,815+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:27,629+0900 INFO  kpsewhich - this process (9712) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:40:27,629+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:27,820+0900 INFO  kpsewhich - this process (9712) finishes with exit code 1
+2026-11-21 12:40:27,821+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:27,907+0900 INFO  kpsewhich - this process (18328) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:40:27,907+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:27,979+0900 INFO  kpsewhich - this process (21084) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\02_paper_commentary with command line: kpsewhich biber.conf
+2026-11-21 12:40:27,980+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:28,095+0900 INFO  kpsewhich - this process (18328) finishes with exit code 1
+2026-11-21 12:40:28,097+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:28,183+0900 INFO  kpsewhich - this process (21084) finishes with exit code 1
+2026-11-21 12:40:28,184+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:29,365+0900 INFO  kpsewhich - this process (7708) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\05_references with command line: kpsewhich biber.conf
+2026-11-21 12:40:29,365+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:29,570+0900 INFO  kpsewhich - this process (7708) finishes with exit code 1
+2026-11-21 12:40:29,571+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:35,987+0900 INFO  kpsewhich - this process (1524) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:40:35,987+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:36,133+0900 INFO  kpsewhich - this process (1524) finishes with exit code 1
+2026-11-21 12:40:36,134+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:41,974+0900 INFO  kpsewhich - this process (9776) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:40:41,974+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:42,090+0900 INFO  kpsewhich - this process (9776) finishes with exit code 1
+2026-11-21 12:40:42,091+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:48,091+0900 INFO  kpsewhich - this process (26032) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:40:48,091+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:48,216+0900 INFO  kpsewhich - this process (26032) finishes with exit code 1
+2026-11-21 12:40:48,218+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:40:52,157+0900 INFO  kpsewhich - this process (16216) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:40:52,158+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:40:52,278+0900 INFO  kpsewhich - this process (16216) finishes with exit code 1
+2026-11-21 12:40:52,279+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:00,140+0900 INFO  kpsewhich - this process (26288) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:41:00,140+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:00,258+0900 INFO  kpsewhich - this process (26288) finishes with exit code 1
+2026-11-21 12:41:00,259+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:02,093+0900 INFO  kpsewhich - this process (11248) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:41:02,094+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:02,212+0900 INFO  kpsewhich - this process (11248) finishes with exit code 1
+2026-11-21 12:41:02,213+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:12,259+0900 INFO  kpsewhich - this process (6216) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:41:12,259+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:12,375+0900 INFO  kpsewhich - this process (6216) finishes with exit code 1
+2026-11-21 12:41:12,376+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:13,431+0900 INFO  kpsewhich - this process (23640) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:41:13,431+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:13,550+0900 INFO  kpsewhich - this process (23640) finishes with exit code 1
+2026-11-21 12:41:13,551+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:22,720+0900 INFO  kpsewhich - this process (25436) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:41:22,720+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:22,839+0900 INFO  kpsewhich - this process (25436) finishes with exit code 1
+2026-11-21 12:41:22,840+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:27,598+0900 INFO  kpsewhich - this process (9172) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:41:27,598+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:27,719+0900 INFO  kpsewhich - this process (9172) finishes with exit code 1
+2026-11-21 12:41:27,720+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:33,036+0900 INFO  kpsewhich - this process (1856) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:41:33,036+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:33,154+0900 INFO  kpsewhich - this process (1856) finishes with exit code 1
+2026-11-21 12:41:33,155+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:40,054+0900 INFO  kpsewhich - this process (24568) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:41:40,054+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:40,169+0900 INFO  kpsewhich - this process (24568) finishes with exit code 1
+2026-11-21 12:41:40,170+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:41:52,303+0900 INFO  kpsewhich - this process (19192) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:41:52,303+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:41:52,422+0900 INFO  kpsewhich - this process (19192) finishes with exit code 1
+2026-11-21 12:41:52,423+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:42:04,649+0900 INFO  kpsewhich - this process (25840) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide\standalone with command line: kpsewhich biber.conf
+2026-11-21 12:42:04,649+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:42:04,766+0900 INFO  kpsewhich - this process (25840) finishes with exit code 1
+2026-11-21 12:42:04,767+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:42:29,899+0900 INFO  kpsewhich - this process (20724) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\03_exercises with command line: kpsewhich biber.conf
+2026-11-21 12:42:29,899+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:42:30,016+0900 INFO  kpsewhich - this process (20724) finishes with exit code 1
+2026-11-21 12:42:30,017+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-21 12:42:37,745+0900 INFO  kpsewhich - this process (19668) started by biber in directory D:\downloads\papers\Goncharov_galois_sym\prop-2.2\01_main_guide with command line: kpsewhich biber.conf
+2026-11-21 12:42:37,745+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-21 12:42:37,863+0900 INFO  kpsewhich - this process (19668) finishes with exit code 1
+2026-11-21 12:42:37,864+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-22 16:35:07,688+0900 INFO  kpsewhich - this process (8864) started by powershell in directory D:\downloads\papers\Goncharov_galois_sym with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe pdfpages.sty
+2026-11-22 16:35:07,690+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-22 16:35:07,813+0900 INFO  kpsewhich - installing package pdfpages triggered by tex/latex/pdfpages\pdfpages.sty
+2026-11-22 16:35:07,818+0900 INFO  kpsewhich.packagemanager - going to download https://api2.miktex.org/hello
+2026-11-22 16:35:08,724+0900 INFO  kpsewhich.packagemanager - going to download https://api2.miktex.org/repositories?&releaseState=Stable&orderBy=ranking&take=1&onlySecure=true
+2026-11-22 16:35:09,004+0900 INFO  kpsewhich - mpm: starting package maintenance...
+2026-11-22 16:35:09,004+0900 INFO  kpsewhich - mpm: installation directory: C:\Users\atraj\AppData\Local\Programs\MiKTeX
+2026-11-22 16:35:09,005+0900 INFO  kpsewhich - mpm: package repository: https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/
+2026-11-22 16:35:10,106+0900 WARN  kpsewhich.packagemanager - dependency problem: ms is required by _miktex-latex-packages
+2026-11-22 16:35:10,106+0900 WARN  kpsewhich.packagemanager - dependency problem: showframe is required by _miktex-latex-packages
+2026-11-22 16:35:10,106+0900 WARN  kpsewhich.packagemanager - dependency problem: thailatex is required by _miktex-latex-packages
+2026-11-22 16:35:10,108+0900 WARN  kpsewhich.packagemanager - dependency problem: luxi is required by _miktex-fonts-type1
+2026-11-22 16:35:10,169+0900 INFO  kpsewhich - mpm: visiting repository https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/...
+2026-11-22 16:35:10,169+0900 INFO  kpsewhich - mpm: repository type: remote package repository
+2026-11-22 16:35:10,210+0900 INFO  kpsewhich - mpm: loading package repository manifest...
+2026-11-22 16:35:10,211+0900 INFO  kpsewhich - mpm: downloading https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/miktex-zzdb1-2.9.tar.lzma...
+2026-11-22 16:35:10,212+0900 INFO  kpsewhich.packagemanager - going to download https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/miktex-zzdb1-2.9.tar.lzma
+2026-11-22 16:35:10,608+0900 INFO  kpsewhich - mpm: 0.45 MB, 9.21 Mbit/s
+2026-11-22 16:35:11,267+0900 INFO  kpsewhich - mpm: package repository digest: 7c12bcc811d34be944c4a123ef149027
+2026-11-22 16:35:11,267+0900 INFO  kpsewhich - mpm: going to download 15208 bytes
+2026-11-22 16:35:11,267+0900 INFO  kpsewhich - mpm: going to install 9 file(s) (1 package(s))
+2026-11-22 16:35:11,993+0900 INFO  kpsewhich.packagemanager - installing package pdfpages
+2026-11-22 16:35:11,994+0900 INFO  kpsewhich - mpm: downloading https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/pdfpages.tar.lzma...
+2026-11-22 16:35:11,994+0900 INFO  kpsewhich.packagemanager - going to download https://mirror.aria-on-the-planet.es/CTAN/systems/win32/miktex/tm/packages/pdfpages.tar.lzma
+2026-11-22 16:35:12,029+0900 INFO  kpsewhich - mpm: 0.02 MB, 3.48 Mbit/s
+2026-11-22 16:35:12,031+0900 INFO  kpsewhich - mpm: extracting files from pdfpages.tar.lzma...
+2026-11-22 16:35:13,038+0900 INFO  kpsewhich.core - start process: miktex fontmaps configure
+2026-11-22 16:35:16,272+0900 INFO  kpsewhich - this process (8864) finishes with exit code 0
+2026-11-22 16:35:16,273+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.
+2026-11-24 17:03:46,780+0900 INFO  kpsewhich - this process (22948) started by Code in directory d:\downloads\papers\Goncharov_galois_sym\prop-2.2\04_cheatsheet with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\kpsewhich.exe article.cls
+2026-11-24 17:03:46,781+0900 INFO  kpsewhich - running on Windows 10.0.26300
+2026-11-24 17:03:46,905+0900 INFO  kpsewhich - this process (22948) finishes with exit code 0
+2026-11-24 17:03:46,907+0900 WARN  kpsewhich - minor issue: It has been a long time since you have checked for MiKTeX updates.

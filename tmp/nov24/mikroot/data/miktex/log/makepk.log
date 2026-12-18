@@ -1,0 +1,4 @@
+2026-11-19 18:20:40,037+0900 INFO  makepk - this process (20364) started by powershell in directory C:\Users\atraj\Downloads\papers\relations and derivatives\Notes and Explanations with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\makepk.exe --version
+2026-11-19 18:20:40,037+0900 INFO  makepk - running on Windows 10.0.26300
+2026-11-19 18:20:40,041+0900 INFO  makepk - this process (20364) finishes with exit code 0
+2026-11-19 18:20:40,042+0900 WARN  makepk - minor issue: It has been a long time since you have checked for MiKTeX updates.

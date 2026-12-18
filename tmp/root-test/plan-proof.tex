@@ -1,0 +1,14 @@
+\documentclass[a4paper]{report}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{xcolor,pdfpages,hyperref}
+\begin{document}
+{\color{red}COVER\clearpage}
+\begingroup
+\setlength{\paperwidth}{419.528bp}\setlength{\paperheight}{595.276bp}
+\setlength{\pdfpagewidth}{\paperwidth}\setlength{\pdfpageheight}{\paperheight}
+\let\OriginalGraphic\includegraphics
+\renewcommand{\includegraphics}[2][]{\textcolor{black}{\OriginalGraphic[#1]{#2}}}
+\includepdf[pages=-,fitpaper=true,noautoscale=true,pagecommand={\thispagestyle{empty}}]{frontmatter/study-plan-2026-10-28.pdf}
+\endgroup
+last
+\end{document}

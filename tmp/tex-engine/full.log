@@ -1,0 +1,50 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(../../motivic-seminar-notes_24112026.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo))
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/en\babel
+-english.tex)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/babel-english\english.l
+df))
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mathtools.sty
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty)
+(C:\Users\atraj\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mhsetup.sty))
+
+
+! LaTeX Error: File `mathpazo.sty' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: sty)
+
+Enter file name: 
+! Emergency stop.
+<read *> 
+         
+l.14 \usepackage
+                [scaled=.92]{helvet}^^M
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on known-good.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

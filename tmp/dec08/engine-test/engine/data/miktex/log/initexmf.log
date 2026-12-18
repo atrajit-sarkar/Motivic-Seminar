@@ -1,0 +1,491 @@
+2026-11-24 17:35:46,419+0900 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 26.2)
+2026-11-24 17:35:46,419+0900 INFO  initexmf - this process (12240) started by pwsh in directory D:\downloads\Motivic Seminar with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --report
+2026-11-24 17:35:46,419+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,419+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,419+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,419+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,419+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,420+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,420+0900 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,439+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,440+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,441+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,452+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,453+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:46,454+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,455+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,456+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,456+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,456+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,456+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,456+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,467+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Function: RegCreateKeyExW
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Data: path="Software\MiKTeX.org\MiKTeX\2.9\Setup"
+2026-11-24 17:35:46,468+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:207
+2026-11-24 17:35:46,471+0900 FATAL initexmf - Windows API error 5: Access is denied.
+
+2026-11-24 17:35:46,471+0900 FATAL initexmf - Info: path="Software\MiKTeX.org\MiKTeX\2.9\Setup"
+2026-11-24 17:35:46,471+0900 FATAL initexmf - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp
+2026-11-24 17:35:46,471+0900 FATAL initexmf - Line: 207
+2026-11-24 17:35:46,471+0900 INFO  initexmf - this process (12240) finishes with exit code 1
+2026-11-24 17:35:59,127+0900 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 26.2)
+2026-11-24 17:35:59,128+0900 INFO  initexmf - this process (22724) started by pwsh in directory D:\downloads\Motivic Seminar with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --update-fndb
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,128+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,128+0900 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-11-24 17:35:59,132+0900 INFO  initexmf - running: miktex fndb refresh
+2026-11-24 17:35:59,132+0900 INFO  initexmf.core - start process: miktex fndb refresh
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,136+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,137+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,137+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,137+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,137+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,137+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,463+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,463+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,463+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,463+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:35:59,464+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:35:59,467+0900 ERROR initexmf - sub-process error output has been saved to 'D:\downloads\Motivic Seminar\tmp\tex-engine\data\miktex\log\miktex_2026-11-24-173559.out'
+2026-11-24 17:35:59,468+0900 FATAL initexmf - Windows API error 5: Access is denied.
+2026-11-24 17:35:59,468+0900 FATAL initexmf - Info: path="Software\MiKTeX.org\MiKTeX\2.9\Core"
+2026-11-24 17:35:59,468+0900 FATAL initexmf - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp
+2026-11-24 17:35:59,468+0900 FATAL initexmf - Line: 207
+2026-11-24 17:35:59,469+0900 INFO  initexmf - this process (22724) finishes with exit code 1
+2026-11-24 17:36:22,493+0900 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 26.2)
+2026-11-24 17:36:22,494+0900 INFO  initexmf - this process (10900) started by pwsh in directory D:\downloads\Motivic Seminar\tmp\tex-engine with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --report
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,494+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,494+0900 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-11-24 17:36:22,509+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,509+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,509+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,509+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,509+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,510+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,511+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,512+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,523+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,524+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:36:22,525+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,526+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Function: RegOpenKeyExW
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:36:22,536+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:36:22,537+0900 ERROR initexmf.core - Access is denied.
+
+2026-11-24 17:36:22,537+0900 ERROR initexmf.core - Function: RegCreateKeyExW
+2026-11-24 17:36:22,537+0900 ERROR initexmf.core - Result: 5
+2026-11-24 17:36:22,537+0900 ERROR initexmf.core - Data: path="Software\MiKTeX.org\MiKTeX\2.9\Setup"
+2026-11-24 17:36:22,537+0900 ERROR initexmf.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:207
+2026-11-24 17:36:22,588+0900 FATAL initexmf - Windows API error 5: Access is denied.
+
+2026-11-24 17:36:22,588+0900 FATAL initexmf - Info: path="Software\MiKTeX.org\MiKTeX\2.9\Setup"
+2026-11-24 17:36:22,588+0900 FATAL initexmf - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp
+2026-11-24 17:36:22,588+0900 FATAL initexmf - Line: 207
+2026-11-24 17:36:22,588+0900 INFO  initexmf - this process (10900) finishes with exit code 1

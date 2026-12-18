@@ -1,0 +1,18 @@
+% Keep the plan's native page dimensions and original black typography.
+\begingroup
+\newsavebox{\originalplanpage}
+\sbox{\originalplanpage}{\includegraphics[page=1]{frontmatter/study-plan-2026-10-28.pdf}}
+\setlength{\paperwidth}{\wd\originalplanpage}
+\setlength{\paperheight}{\dimexpr\ht\originalplanpage+\dp\originalplanpage\relax}
+\ifdefined\pdfpagewidth
+  \setlength{\pdfpagewidth}{\paperwidth}\setlength{\pdfpageheight}{\paperheight}
+\else\ifdefined\pagewidth
+  \setlength{\pagewidth}{\paperwidth}\setlength{\pageheight}{\paperheight}
+\fi\fi
+\let\OriginalPlanGraphic\includegraphics
+\renewcommand{\includegraphics}[2][]{\textcolor{black}{\OriginalPlanGraphic[#1]{#2}}}
+\includepdf[pages=-,fitpaper=true,noautoscale=true,pagecommand={\thispagestyle{empty}},
+  pagecommand*={\thispagestyle{empty}\phantomsection\label{plan:issued}%
+  \addcontentsline{toc}{chapter}{Study plan, 28 October 2026}}]
+  {frontmatter/study-plan-2026-10-28.pdf}
+\endgroup

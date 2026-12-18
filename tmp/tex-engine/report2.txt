@@ -1,0 +1,24 @@
+ReportDate: 2026-11-24 17:36:22
+CurrentVersion: 26.2
+SetupDate: 2026-03-22 07:24:00
+SetupVersion: 2.9
+Configuration: Regular
+GitInfo: add6066 / 2026-02-21 14:51:11
+OS: Windows 10.0.26300
+SharedSetup: no
+LinkTargetDirectory: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64
+PathOkay: yes
+LastUpdateCheck: not yet
+LastUpdate: not yet
+LastUpdateDb: not yet
+SystemAdmin: yes
+RootPrivileges: no
+AdminMode: no
+Root0: D:\downloads\Motivic Seminar\tmp\tex-engine\config
+Root1: D:\downloads\Motivic Seminar\tmp\tex-engine\data
+Root2: C:\Users\atraj\AppData\Local\MiKTeX
+Root3: C:\Users\atraj\AppData\Roaming\MiKTeX
+Root4: C:\Users\atraj\AppData\Local\Programs\MiKTeX
+UserInstall: C:\Users\atraj\AppData\Local\Programs\MiKTeX
+UserConfig: D:\downloads\Motivic Seminar\tmp\tex-engine\config
+UserData: D:\downloads\Motivic Seminar\tmp\tex-engine\data

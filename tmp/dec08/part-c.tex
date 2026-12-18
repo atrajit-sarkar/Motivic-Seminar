@@ -1,0 +1,68 @@
+\subsection*{When is a functor an equivalence?}
+For \(F:\mathcal C\to\mathcal D\), fix two objects \(X,Y\) and consider
+\[
+   \operatorname{Hom}_{\mathcal C}(X,Y)
+     \longrightarrow \operatorname{Hom}_{\mathcal D}(F(X),F(Y)),
+   \qquad f\longmapsto F(f).
+\]
+The functor is \emph{faithful} if this map is injective for every pair,
+\emph{full} if it is surjective for every pair, and \emph{fully faithful}
+if it is bijective for every pair. It is \emph{essentially surjective}
+if each object of \(\mathcal D\) is isomorphic to some \(F(X)\), and
+\emph{essentially injective on objects} if \(F(X)\cong F(Y)\) implies
+\(X\cong Y\).
+
+A fully faithful functor is essentially injective on objects. Indeed,
+given an isomorphism \(u:F(X)\to F(Y)\), fullness lifts \(u\) and
+\(u^{-1}\) to arrows \(a:X\to Y\) and \(b:Y\to X\). Then
+\[
+   F(ba)=u^{-1}u=F(\mathrm{id}_X),\qquad
+   F(ab)=uu^{-1}=F(\mathrm{id}_Y).
+\]
+Faithfulness gives \(ba=\mathrm{id}_X\) and \(ab=\mathrm{id}_Y\).
+
+An \emph{equivalence of categories} is a functor \(F\) admitting a
+quasi-inverse \(G\), with natural isomorphisms
+\(GF\cong\mathrm{Id}_{\mathcal C}\) and \(FG\cong\mathrm{Id}_{\mathcal D}\).
+The criterion used in the seminar is that \(F\) is fully faithful and
+essentially surjective (\CatPage{6}{Stacks Project, Lemma~2.19, p.~6}).
+The matrix functor satisfies both conditions. A linear map \(k^m\to k^n\)
+has a unique matrix in the standard bases, and any finite-dimensional
+space \(V\) has a basis giving an isomorphism \(k^{\dim V}\cong V\).
+
+\section{Representable functors and the Yoneda lemma}
+Fix \(X\) in a locally small category \(\mathcal C\). The covariant
+functor \(H_X=\operatorname{Hom}_{\mathcal C}(X,-)\) sends
+\(f:T\to T'\) to postcomposition, \(g\mapsto f\circ g\).
+For any \(K:\mathcal C\to\mathbf{Set}\), the Yoneda bijection is
+\[
+  \operatorname{Nat}(H_X,K)\ \xrightarrow{\ \sim\ }\ K(X),
+  \qquad \eta\longmapsto \eta_X(\mathrm{id}_X).
+\]
+Indeed, naturality along \(g:X\to T\) forces
+\(\eta_T(g)=K(g)(\eta_X(\mathrm{id}_X))\). Conversely, each \(a\in K(X)\)
+defines a natural transformation by \(g\mapsto K(g)(a)\).
+Setting \(K=H_Y\) identifies \(\operatorname{Nat}(H_X,H_Y)\) with
+\(\operatorname{Hom}_{\mathcal C}(Y,X)\). The reversal comes from
+precomposition. Thus \(X\mapsto H_X\) gives a fully faithful embedding
+of \(\mathcal C^{\mathrm{op}}\) into the category of covariant
+set-valued functors on \(\mathcal C\). In particular, a natural
+isomorphism \(H_X\cong H_Y\) gives an isomorphism \(X\cong Y\).
+
+\paragraph{Which object represents the power set?}
+For a set \(T\), write \(\mathcal P(T)\) for its set of subsets. A
+function \(f:S\to T\) takes a subset \(B\subseteq T\) back to
+\(f^{-1}(B)\subseteq S\). This makes \(\mathcal P\) a functor
+\(\mathbf{Set}^{\mathrm{op}}\to\mathbf{Set}\). The bijection
+\[
+   \mathcal P(T)\ \xrightarrow{\ \sim\ }\
+   \operatorname{Hom}_{\mathbf{Set}}(T,\{0,1\}),\qquad
+   B\longmapsto\chi_B
+\]
+sends a subset to its characteristic function. Its inverse sends
+\(h\) to \(h^{-1}(\{1\})\). The identity
+\(\chi_{f^{-1}(B)}=\chi_B\circ f\) shows that these bijections are
+natural in \(T\). Thus the two-element set represents the power-set
+functor. Any other representing set is isomorphic to it by the
+contravariant form of the Yoneda lemma
+(\CatPage{7}{Stacks Project, Lemma~3.5 and Definition~3.6, p.~7}).

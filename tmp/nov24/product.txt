@@ -1,0 +1,29 @@
+For two singular loops \(a,b\), the parameter square maps to \(X\times Y\)
+by \((s,t)\mapsto(a(s),b(t))\). A diagonal divides the oriented square
+into two singular triangles. Their diagonal edges occur with opposite
+signs. The remaining opposite sides have equal images under the product
+map and cancel in pairs. The sum is a \(2\)-cycle representing
+\([a]\times[b]\).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,font=\small]
+ \coordinate (O) at (0,0); \coordinate (P) at (2.85,0);
+ \coordinate (S) at (.67,1.35); \coordinate (Q) at (3.52,1.35);
+ \fill[Teal!12] (O)--(P)--(Q)--cycle;
+ \fill[Copper!14] (O)--(Q)--(S)--cycle;
+ \draw[Ink,line width=.65pt] (O)--(P)--(Q)--(S)--cycle;
+ \draw[Muted,thin] (O)--(Q);
+ \draw[Teal,line width=.8pt,->] (.92,0)--(1.69,0);
+ \draw[Teal,line width=.8pt,->] (1.59,1.35)--(2.36,1.35);
+ \draw[Copper,line width=.8pt,->] (.19,.383)--(.44,.887);
+ \draw[Copper,line width=.8pt,->] (3.04,.383)--(3.29,.887);
+ \node[below] at (1.40,0) {$a$};
+ \node[above] at (2.07,1.35) {$a$};
+ \node[left] at (.23,.67) {$b$};
+ \node[right] at (3.32,.67) {$b$};
+ \node at (2.25,.37) {$\sigma_1$}; \node at (1.30,.99) {$\sigma_2$};
+\end{tikzpicture}
+\caption{The product of two loops as a sum of two triangles. Arrows label matching parameter directions on opposite sides. The boundary orientations of each matched pair are opposite.}
+\label{fig:nov24-product}
+\end{figure}

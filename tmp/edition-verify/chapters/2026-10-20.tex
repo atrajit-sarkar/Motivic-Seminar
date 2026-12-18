@@ -1,0 +1,344 @@
+\session{meeting:2026-10-20}{20 October 2026}
+  {Cohomology and periods}{Yunyang Luo}
+  {Why does integrating a differential form around a loop sometimes produce a distinguished number? The punctured plane gives a first period, and Fermat hypersurfaces show what changes in higher dimensions.}
+
+% Meeting of 20 October 2026. Handwritten source: Note20261020.pdf, pp. 1--12.
+\section{Loops and the shape of a space}
+Remove one point from a line and two connected components remain. Remove one
+point from a plane and paths can still pass around it. A homeomorphism
+between $\mathbb R$ and $\mathbb R^2$ would give a homeomorphism of the
+corresponding punctured spaces, so the line and the plane are topologically
+distinct. A different question starts the seminar: how can we record the
+ways a path goes around a hole?
+
+\subsection{Based loops and homotopy}
+Fix $p\in X$. A \emph{based loop} is a continuous map
+$\alpha\colon [0,1]\to X$ with $\alpha(0)=\alpha(1)=p$. Equivalently it
+is a map $(S^1,1)\to(X,p)$, by identifying the endpoints of the interval.
+Two loops are equivalent if there is a continuous family $H(s,t)$ between
+them with $H(0,t)=H(1,t)=p$ for every $t$. The equivalence classes form
+the \emph{fundamental group} $\pi_1(X,p)$. To multiply $[\alpha]$ and
+$[\beta]$, follow $\alpha$ during the first half of the interval and
+$\beta$ during the second. The constant loop represents the identity.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.92cm,y=.92cm,line cap=round,line join=round,font=\small]
+  \begin{scope}
+    \path[fill=Teal!6,draw=Teal!38] (-2.12,-.91)--(1.7,-.91)--(2.18,.94)--(-1.64,.94)--cycle;
+    \draw[->,Muted!65] (-1.7,0)--(1.83,0);
+    \draw[->,Muted!65] (-.23,-.79)--(.14,.8);
+    \filldraw[fill=white,draw=Ink,thick] (0,0) circle (.075);
+    \draw[Teal,very thick] (1.12,0) .. controls (1.0,.7) and (-1.4,.7) .. (-1.43,.02)
+      .. controls (-1.53,-.64) and (.97,-.69) .. (1.12,0);
+    \draw[Teal,very thick,->] (-.76,.475)--(-.91,.44);
+    \draw[Copper,very thick] (1.12,0) .. controls (1.00,.52) and (1.79,.52) .. (1.74,.18)
+      .. controls (1.74,-.03) and (1.42,-.10) .. (1.12,0);
+    \fill[Ink] (1.12,0) circle (.055) node[below right] {$p$};
+    \node[below] at (0,-1.02) {$\mathbb R^2\setminus\{0\}$};
+  \end{scope}
+  \begin{scope}[xshift=4.1cm]
+    \foreach \shift/\endang in {0/425,1.65/278,3.3/158}{
+      \begin{scope}[xshift=\shift cm]
+        \draw[Muted!45,thin,densely dotted] (0,0) circle (.52);
+        \draw[Teal,very thick] (75:.52) arc[start angle=75,end angle=\endang,radius=.52];
+        \draw[Copper,thick] (\endang:.46) arc[start angle=\endang,end angle=75,radius=.46];
+        \fill[Ink] (75:.49) circle (.047);
+      \end{scope}}
+    \draw[->,Muted] (.66,0)--(.99,0);
+    \draw[->,Muted] (2.31,0)--(2.64,0);
+    \draw[->,Muted] (3.99,0)--(4.28,0);
+    \fill[Ink] (4.55,0) circle (.055) node[below] {$p$};
+    \node[below] at (2.05,-1.02) {$\alpha * \alpha^{-1}\simeq c_p$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The teal loop on the left winds around the missing point. The copper loop can contract at $p$. On the right, the outward and return paths are drawn slightly apart. Shortening the portion traversed contracts a loop followed by its reverse.}
+\end{figure}
+
+The punctured plane retracts onto its unit circle, whose fundamental group
+is $\mathbb Z$. The isomorphism sends a loop to its winding number.
+For instance, the loop $s\mapsto e^{2\pi i s}$ has winding number $1$.
+In contrast, every loop in $S^2$ contracts, so $\pi_1(S^2)=0$.
+For the group law, inverse paths and the covering-space computation of
+$\pi_1(S^1)$, see \cite[\S1.1]{hatcher}.
+
+\subsection{Homotopy equivalence}
+A homotopy from $f$ to $g$, for maps $X\to Y$, is a continuous map
+$H\colon X\times[0,1]\to Y$ with $H(x,0)=f(x)$ and $H(x,1)=g(x)$.
+The spaces are \emph{homotopy equivalent} if maps $f\colon X\to Y$ and
+$g\colon Y\to X$ satisfy $gf\simeq\mathrm{id}_X$ and
+$fg\simeq\mathrm{id}_Y$. For example, on the punctured plane the formula
+\[
+  H(x,t)=\left(1-t+\frac{t}{\|x\|}\right)x
+\]
+moves each point radially to the unit circle and fixes the circle
+throughout. The same homotopy works on the closed unit disk with its
+center removed. Both spaces therefore have the homotopy type of $S^1$.
+
+\emph{Seminar exercise.} Prove that homotopy equivalence is an equivalence
+relation. For transitivity, if $f'$ is a homotopy inverse to $f$ and
+$g'$ to $g$, use $f'g'$ as the inverse to $gf$. The requisite homotopies
+come from composing the given ones on either side.
+
+Every based map induces homomorphisms on all homotopy groups by
+postcomposition. Whitehead's theorem supplies a converse for a
+\emph{single map}: a map between connected CW complexes that induces
+isomorphisms on every $\pi_n$, $n\geq 1$, is a homotopy equivalence.
+For disconnected complexes one also requires a bijection on path
+components and the corresponding isomorphisms on each component.
+See \cite[Chapter~0 and \S4.1, Theorem~4.5]{hatcher}.
+
+\section{What the Betti numbers count}
+In degree $k$, integral singular homology is the abelian group
+\[
+   H_k(X;\mathbb Z)=
+   \frac{\ker(\partial\colon C_k(X)\to C_{k-1}(X))}
+        {\operatorname{im}(\partial\colon C_{k+1}(X)\to C_k(X))}.
+\]
+Here $C_k(X)$ is generated freely by continuous maps $\Delta^k\to X$.
+A cycle has zero boundary, and two cycles define the same class when
+their difference is a boundary. If $H_k(X;\mathbb Z)$ is finitely
+generated, as for a finite CW complex, its decomposition has the form
+$\mathbb Z^{b_k}\oplus T_k$, where $T_k$ is finite. The \emph{Betti
+number} $b_k=\dim_{\mathbb Q}H_k(X;\mathbb Q)$ counts the free generators.
+In degree zero it counts path components. See \cite[\S\S2.1--2.2]{hatcher}.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\hline
+Space & Nonzero Betti numbers & Reason\\ \hline
+$\mathbb R^m$ or a point & $b_0=1$ & $H(x,t)=(1-t)x$ contracts $\mathbb R^m$\\
+$S^m$, $m\geq1$ & $b_0=b_m=1$ & One $0$-cell and one $m$-cell\\
+$T^2=S^1\times S^1$ & $(1,2,1)$ & Two independent circle directions\\
+$T^3,\ T^4$ & $(1,3,3,1),\ (1,4,6,4,1)$ & $b_k(T^m)=\binom{m}{k}$\\
+Cylinder or M\"obius band & $(1,1)$ & Retraction to the central circle\\ \hline
+\end{tabular}
+\end{center}
+The torus $T^2$ has genus one. Its two independent degree-one classes
+follow a meridian and a longitude. More generally the product cell
+structure on $T^m$ has one $k$-cell for every choice of $k$ circle factors
+and zero cellular differentials. This explains the binomial coefficients.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,line cap=round,line join=round]
+  \begin{scope}[xshift=-3.35cm]
+    \path[shade,left color=Teal!66,right color=Teal!17,middle color=Teal!9]
+     (-1.05,-.54) arc[start angle=180,end angle=360,x radius=1.05,y radius=.31]
+     --(1.05,.59) arc[start angle=0,end angle=-180,x radius=1.05,y radius=.31] --cycle;
+    \path[shade,top color=Teal!59,bottom color=Teal!6,draw=Teal!78!Ink,thick]
+     (0,.59) ellipse (1.05 and .31);
+    \draw[Teal!78!Ink,thick] (-1.05,.59)--(-1.05,-.54)
+     arc[start angle=180,end angle=360,x radius=1.05,y radius=.31] --(1.05,.59);
+    \draw[Teal!50!Ink,dashed] (-1.05,-.54) arc[start angle=180,end angle=0,x radius=1.05,y radius=.31];
+    \draw[Copper,very thick] (-1.05,.01) arc[start angle=180,end angle=360,x radius=1.05,y radius=.31];
+    \draw[Copper,dashed] (-1.05,.01) arc[start angle=180,end angle=0,x radius=1.05,y radius=.31];
+    \node at (0,-1.22) {Cylinder};
+  \end{scope}
+  \draw[->,Muted] (-1.99,.04)--(-1.22,.04);
+  \draw[Copper,very thick] (0,.04) ellipse (.90 and .31);
+  \node at (0,-1.22) {Core $S^1$};
+  \draw[<-,Muted] (1.15,.04)--(1.91,.04);
+  \begin{scope}[xshift=3.65cm]
+    % Orthographic projection of the standard half-twisted ribbon.
+    \def\bandpoint#1#2{({(1.12+(#2)*cos((#1)/2))*cos((#1)+40)},
+      {.43*(1.12+(#2)*cos((#1)/2))*sin((#1)+40)+.90*(#2)*sin((#1)/2)})}
+    \foreach \a in {-40,-35,...,315}{
+      \pgfmathsetmacro{\b}{\a+5}
+      \pgfmathtruncatemacro{\tone}{44+33*cos(\a-25)}
+      \path[fill=Teal!\tone,draw=Teal!\tone,line width=.25pt]
+        \bandpoint{\a}{-.35}--\bandpoint{\a}{.35}--
+        \bandpoint{\b}{.35}--\bandpoint{\b}{-.35}--cycle;
+      \draw[Teal!80!Ink,line width=.65pt] \bandpoint{\a}{.35}--\bandpoint{\b}{.35};
+      \draw[Teal!80!Ink,line width=.65pt] \bandpoint{\a}{-.35}--\bandpoint{\b}{-.35};
+      \draw[Copper,line width=1.05pt] \bandpoint{\a}{0}--\bandpoint{\b}{0};
+      \pgfmathtruncatemacro{\ribremainder}{mod(\a+40,30)}
+      \ifnum\ribremainder=0
+        \draw[Teal!65!Ink,opacity=.43,line width=.28pt] \bandpoint{\a}{-.35}--\bandpoint{\a}{.35};
+      \fi}
+    \node at (0,-1.22) {M\"obius band};
+  \end{scope}
+\end{tikzpicture}
+\caption{Both surfaces retract onto their core by shrinking the transverse interval. Carrying a transverse segment once around the M\"obius band reverses its ends. This twist changes orientability while preserving the homotopy type.}
+\end{figure}
+
+\section{Projective hypersurfaces}
+Complex projective space $\mathbb P^m(\mathbb C)$ has one cell in each
+even real dimension $0,2,\ldots,2m$. Thus its even Betti numbers through
+$2m$ are all one and its odd Betti numbers vanish. In particular,
+$\mathbb P^1(\mathbb C)=\mathbb C\cup\{\infty\}\cong S^2$.
+See \cite[Chapter~0, the CW structure of complex projective space, and \S2.2]{hatcher}.
+
+Let $X=V(F)\subset\mathbb P^{n+1}(\mathbb C)$ be a \emph{smooth} hypersurface
+defined by a homogeneous polynomial of degree $d$. Its complex dimension
+is $n$, and its real dimension is $2n$. By the weak Lefschetz theorem
+and Poincar\'e duality, its Betti numbers in degrees other than $n$ agree
+with those of $\mathbb P^n$. In degree $n$, the part additional to
+the ambient projective classes is called \emph{primitive}. Its dimension
+is
+\[
+ P_{n,d}=\frac{(d-1)^{n+2}+(-1)^n(d-1)}{d},
+ \qquad
+ b_n(X)=P_{n,d}+
+ \begin{cases}1 & n\ \text{even},\\0 & n\ \text{odd}.\end{cases}
+\]
+For instance, a smooth quartic surface in $\mathbb P^3$ has $21$ primitive
+classes in degree two, and the hyperplane class supplies the twenty-second.
+For the Fermat equation $F=x_0^d+\cdots+x_{n+1}^d$ the resulting primitive
+dimensions are as follows.
+
+\begin{center}
+\begin{tabular}{@{}c|rrrrr@{}}
+$d\ \backslash\ n$ & 2 & 3 & 4 & 5 & 6\\ \hline
+2 & 1 & 0 & 1 & 0 & 1\\
+3 & 6 & 10 & 22 & 42 & 86\\
+4 & 21 & 60 & 183 & 546 & 1{,}641\\
+5 & 52 & 204 & 820 & 3{,}276 & 13{,}108
+\end{tabular}
+\end{center}
+The recurrence suggested in the manuscript follows directly from the
+formula: $P_{n+1,d}=(d-1)P_{n,d}+(-1)^{n+1}(d-1)$. For $d=3$ this
+gives $10=2\cdot6-2$, then $22=2\cdot10+2$.
+
+\subsection{The Hodge pieces of a quartic}
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,font=\small]
+\foreach \level/\w/\front/\labeltext/\tooltext in {
+  0/2.70/15/Topological manifold/{Singular chains and cochains},
+  1/2.37/23/Smooth manifold/{Smooth forms and the exterior derivative},
+  2/2.04/31/Complex manifold/{Forms of type $(p{,}q)$ and $\bar\partial$},
+  3/1.71/39/Smooth variety over $\mathbb Q$/{Algebraic de Rham cohomology}}{
+  \begin{scope}[yshift=\level cm]
+  \path[draw=Teal!65,fill=Teal!\front] (-\w,0) rectangle (\w,.70);
+  \path[draw=Teal!65,fill=Teal!43] (\w,0)--(\w+.28,.21)--(\w+.28,.91)--(\w,.70)--cycle;
+  \path[draw=Teal!65,fill=Teal!8] (-\w,.70)--(\w,.70)--(\w+.28,.91)--(-\w+.28,.91)--cycle;
+  \node[font=\sffamily\small] at (0,.35) {\labeltext};
+  \draw[Muted!55,densely dotted] (\w+.35,.40)--(3.36,.40);
+  \node[anchor=west] at (3.40,.40) {\tooltext};
+  \end{scope}}
+\end{tikzpicture}
+\caption{The four levels in the seminar sketch. Starting at the top, take complex points, keep their complex-analytic charts, and then forget successively to smooth and topological structures. Singular cohomology applies to arbitrary topological spaces as well.}
+\end{figure}
+A topological space has singular cohomology. A smooth real manifold also
+has differential forms and de Rham cohomology. On a complex manifold
+forms have bidegrees $(p,q)$, and $d=\partial+\bar\partial$.
+For a compact K\"ahler manifold, in particular a smooth complex projective
+variety, these structures give the Hodge decomposition
+\[
+ H^n(X;\mathbb C)=\bigoplus_{p+q=n}H^{p,q}(X),\qquad
+ H^{p,q}(X)\cong H^q(X,\Omega_X^p),\qquad
+ \overline{H^{p,q}(X)}=H^{q,p}(X).
+\]
+Here $H^q(X,\Omega_X^p)$ is computed by the Dolbeault complex of smooth
+$(p,\bullet)$-forms and $\bar\partial$. The primitive part inherits this
+decomposition.
+
+\begin{center}
+\begin{tabular}{@{}crl@{}}
+\hline
+$n$ & $P_{n,4}$ & Primitive Hodge numbers from $(n,0)$ to $(0,n)$\\ \hline
+2 & 21 & $(1,19,1)$\\
+3 & 60 & $(0,30,30,0)$\\
+4 & 183 & $(0,21,141,21,0)$\\
+5 & 546 & $(0,7,266,266,7,0)$\\
+6 & 1{,}641 & $(0,1,266,1{,}107,266,1,0)$\\ \hline
+\end{tabular}
+\end{center}
+For a way to reproduce every row, use the Griffiths residue description
+\cite{griffiths}. For a degree-$d$ Fermat hypersurface the Jacobian ring
+is $\mathbb C[x_0,\ldots,x_{n+1}]/(x_0^{d-1},\ldots,x_{n+1}^{d-1})$.
+Its degree $(q+1)d-(n+2)$ piece computes the primitive $(n-q,q)$
+dimension. For $n=2$ and $d=4$ the required degrees are $0,4,8$.
+The degree-four piece has $\binom{7}{3}-4\binom{4}{3}=19$ monomials:
+the subtractions remove those divisible by some $x_j^3$.
+
+\section{From cohomology to a period}
+Suppose $X$ is a smooth variety over $\mathbb Q$. Its algebraic de Rham
+cohomology uses algebraic differential forms and has a rational structure.
+After extension to $\mathbb C$, Grothendieck's comparison theorem
+identifies it with singular cohomology of the complex points:
+\[
+ H^k_{\mathrm{dR}}(X/\mathbb Q)\otimes_{\mathbb Q}\mathbb C
+ \;\xrightarrow{\ \sim\ }\;
+ H^k_{\mathrm{sing}}(X(\mathbb C);\mathbb Q)\otimes_{\mathbb Q}\mathbb C.
+\]
+The comparison sends a class represented by a closed form $\omega$ to
+the functional $[\gamma]\mapsto\int_\gamma\omega$. Its entries in rational
+de Rham and Betti bases are \emph{periods}. Smooth affine varieties allow a
+computation with the complex of global algebraic forms. In the general
+smooth case one uses the hypercohomology of the algebraic de Rham
+complex; see \cite{grothendieck}.
+
+\subsection{The punctured line}
+For $X=\mathbb G_m=\operatorname{Spec}\mathbb Q[z,z^{-1}]$, the complex
+points form the punctured plane from the start of the seminar. Its
+positive unit circle $\delta(t)=e^{2\pi i t}$ generates $H_1$.
+Let $\delta^\vee$ be the dual Betti cohomology class. The de Rham group
+$H^1_{\mathrm{dR}}(X/\mathbb Q)$ is generated by $[dz/z]$; among
+the monomials $z^j\,dz$, precisely $z^{-1}dz$ has no Laurent polynomial
+primitive. Direct substitution gives
+\[
+    \int_{\delta}\frac{dz}{z}
+       =\int_0^1\frac{2\pi i e^{2\pi i t}}{e^{2\pi i t}}\,dt
+       =2\pi i,\qquad [dz/z]\longmapsto 2\pi i\,\delta^\vee .
+\]
+Thus the degree-one period matrix with these choices is the one-entry
+matrix $(2\pi i)$.
+
+\subsection{Fermat surfaces and algebraic cycles}
+The last page considers the surface $X_d\colon
+x_0^d+x_1^d+x_2^d+x_3^d=0$ and asks which number fields enter its
+period calculations. A concrete family of curves on it illustrates the
+appearance of roots of unity. Set $\zeta_m=e^{2\pi i/m}$. Whenever
+$a^d=b^d=-1$, the equations $x_0=a x_1$, $x_2=b x_3$ cut out a line
+on $X_d$. Both $a$ and $b$ lie in $\mathbb Q(\zeta_{2d})$. For the
+quartic the natural generator in this construction is $\zeta_8$.
+
+Two ingredients are needed to specify a normalized algebraic-cycle
+period: the de Rham class and the algebraic cycle. For a curve $C$ on a
+surface and a degree-two de Rham class $\omega$ the usual normalization
+is $(2\pi i)^{-1}\int_{[C]}\omega$; the exponent is the complex dimension
+of the cycle. Arbitrary surface periods need not lie in a number field.
+For a precise arithmetic example, let $L_d$ be the smallest field over
+which the Galois action on the geometric Picard group of $X_d$ becomes
+trivial. This records where its divisor \emph{classes} are defined.
+The following entries illustrate the cyclotomic and radical extensions
+that occur in the handwritten list \cite[\S6]{gvirtz}.
+
+\begin{center}
+\begin{tabular}{@{}cl@{}}
+\hline
+Degree $d$ & Field $L_d$ for these degrees\\ \hline
+$3,4,5,7,11,13$ & $\mathbb Q(\zeta_{2d})$\\
+$6$ & $\mathbb Q(\zeta_{12},\sqrt[3]{2})$\\
+$8$ & $\mathbb Q(\zeta_{16},\sqrt[4]{2})$\\
+$9$ & $\mathbb Q(\zeta_{18},\sqrt[3]{3})$\\
+$10$ & $\mathbb Q(\zeta_{20},\sqrt[5]{2})$\\
+$12$ & $\mathbb Q(\zeta_{24},\sqrt[6]{2},\sqrt[4]{3},u,v)$\\
+$14$ & $\mathbb Q(\zeta_{28},\sqrt[7]{2})$\\ \hline
+\end{tabular}
+\end{center}
+In degree $2$ the displayed lines can already be written over
+$\mathbb Q(i)$. In degree $12$ the handwritten entry runs off the page.
+For that row we use the defining equations in the authors' computation
+accompanying \cite[\S6, Remark~6.6]{gvirtz}. Writing $e=\zeta_{12}$,
+take $u^4=12e^3-9e^2-6e+9$ and $v^3=e^3+1$. The requisite roots
+of unity are already in the base field, so the choices of $u,v$ give
+the same extension.
+
+\subsection{Multiple zeta values}
+The last example brings us back to the seminar's motivating objects.
+Convergent multiple zeta values are periods. For a first case, expand
+$1/(1-xy)$ into its geometric series and integrate term by term:
+\[
+  \int_0^1\!\int_0^1\frac{dx\,dy}{1-xy}
+   =\sum_{m=0}^{\infty}
+      \left(\int_0^1 x^m\,dx\right)
+      \left(\int_0^1 y^m\,dy\right)
+   =\sum_{m=0}^{\infty}\frac{1}{(m+1)^2}=\zeta(2).
+\]
+Monotone convergence justifies the exchange. The domain and the
+integrand are both defined over $\mathbb Q$. Iterated integrals of
+$dt/t$ and $dt/(1-t)$ on ordered simplices give the corresponding
+representations in higher depth \cite[\S1.1]{kontsevichzagier}.

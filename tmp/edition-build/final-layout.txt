@@ -1,0 +1,32 @@
+Plan page 1 matches text: True
+Plan page 1 mean pixel delta (0-255): 0.007839135654261704
+Plan page 2 matches text: True
+Plan page 2 mean pixel delta (0-255): 0.0013485394157663065
+Bookmarks: [(1, 'Motivic MZV Seminar', 1), (1, 'Study plan, 28 October 2026', 2), (1, 'Guide to the meetings', 4), (1, '20 October 2026 — Cohomology and periods', 5), (1, '27 October 2026 — Singular homology and the prism operator', 10), (1, '10 November 2026 — Relative homology and excision', 14), (1, '24 November 2026 — From the torus to the hairy ball theorem', 18), (1, 'References', 27)]
+ 1 46 words; 0 links; 781
+ 2 261 words; 0 links; 507
+ 3 108 words; 0 links; 255
+ 4 210 words; 10 links; 545
+ 5 437 words; 1 links; 779
+ 6 466 words; 3 links; 777
+ 7 383 words; 0 links; 766
+ 8 549 words; 3 links; 781
+ 9 189 words; 2 links; 309
+10 385 words; 0 links; 761
+11 449 words; 1 links; 763
+12 376 words; 0 links; 727
+13 250 words; 2 links; 328
+14 465 words; 1 links; 725
+15 486 words; 1 links; 781
+16 393 words; 0 links; 781
+17 251 words; 2 links; 379
+18 397 words; 0 links; 781
+19 402 words; 5 links; 724
+20 479 words; 4 links; 779
+21 356 words; 2 links; 732
+22 441 words; 4 links; 756
+23 400 words; 3 links; 764
+24 463 words; 5 links; 773
+25 328 words; 4 links; 734
+26 308 words; 4 links; 548
+27 193 words; 12 links; 537

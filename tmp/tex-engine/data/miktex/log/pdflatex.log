@@ -1,0 +1,2766 @@
+2026-11-24 17:41:11,685+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,689+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,689+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,689+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,689+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,689+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,690+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,690+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,690+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,691+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,691+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,691+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,691+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,691+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,692+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,692+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,693+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,694+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,695+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,695+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,695+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,695+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,695+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,735+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,736+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,738+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,739+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,748+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,748+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,748+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,748+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,748+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,749+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,750+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,750+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,750+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,750+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,750+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,752+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:41:11,753+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:41:44,815+0900 INFO  pdflatex - this process (10452) finishes with exit code 0
+2026-11-24 17:41:44,817+0900 ERROR pdflatex - major issue: So far, you have not checked for MiKTeX updates.
+2026-11-24 17:48:01,958+0900 INFO  pdflatex - this process (8716) started by pwsh in directory D:\downloads\Motivic Seminar\Seminar-Notes with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdflatex.exe --disable-installer -interaction=nonstopmode -halt-on-error -output-directory=../tmp/root-test ../tmp/root-test/plan-proof.tex
+2026-11-24 17:48:01,958+0900 INFO  pdflatex - running on Windows 10.0.26300
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,958+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,960+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,961+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,962+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,963+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,963+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,963+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,963+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:01,963+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,964+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,965+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:01,965+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:01,965+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:01,965+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\MPM
+2026-11-24 17:48:01,965+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:01,970+0900 INFO  pdflatex - running One MiKTeX Utility to refresh the file name database
+2026-11-24 17:48:02,021+0900 INFO  pdflatex.core - start process: miktex --disable-installer --quiet fndb refresh
+2026-11-24 17:48:02,025+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:02,025+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:02,025+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:02,025+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:02,026+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:13,904+0900 INFO  pdflatex - running One MiKTeX Utility to create font map files
+2026-11-24 17:48:13,904+0900 INFO  pdflatex.core - start process: miktex --disable-installer --quiet fontmaps configure
+2026-11-24 17:48:13,911+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:13,911+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:13,912+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:13,913+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,084+0900 INFO  pdflatex - this is MiKTeX-PDFTEX 4.26.0 (1.40.29) (MiKTeX 26.2)
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,108+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,109+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,110+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,110+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,110+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,110+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,110+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,110+0900 INFO  pdflatex - allowing known shell commands
+2026-11-24 17:48:15,111+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,112+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,113+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,113+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,113+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,113+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,113+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,114+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,114+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,114+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,114+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,114+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,126+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,127+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,128+0900 INFO  pdflatex - setting output directory: D:\downloads\Motivic Seminar\tmp\root-test
+2026-11-24 17:48:15,128+0900 INFO  pdflatex - setting aux directory: D:\downloads\Motivic Seminar\tmp\root-test
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,148+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,149+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,150+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,356+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,357+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,358+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,363+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,364+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,365+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,366+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,367+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,374+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,374+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,375+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,376+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,376+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,376+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,376+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,376+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,380+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,381+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,386+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,386+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,386+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,386+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,386+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,387+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,388+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,388+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,388+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,388+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,388+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,550+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,551+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,560+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,560+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,560+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,560+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,561+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,562+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,564+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,565+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,566+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,571+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,572+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,573+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,594+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,594+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,594+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,594+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,594+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,595+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,596+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,596+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,596+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,596+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,596+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,598+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,599+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,606+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,607+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,608+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,609+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,609+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,609+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,610+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,611+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,618+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,619+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,621+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,621+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,621+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,621+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,621+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,622+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,623+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,623+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,623+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,623+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,632+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,632+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,632+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,632+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,632+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,633+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,634+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,634+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,634+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,634+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,634+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,639+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,639+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,639+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,639+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,639+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,640+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,641+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,641+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,641+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,641+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,641+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,647+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,647+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,647+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,647+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,647+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,648+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,649+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,649+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,649+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,649+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,649+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,654+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,655+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,660+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,661+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,668+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,668+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,668+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,668+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,668+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,669+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,670+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,670+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,670+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,670+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,670+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,683+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,683+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,683+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,684+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,685+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,685+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,685+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,685+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,685+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,686+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,686+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,686+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,686+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,686+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,700+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,700+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,700+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,700+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,701+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,702+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,702+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,702+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,702+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,702+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,703+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,703+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,703+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,703+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,703+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,708+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,708+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,708+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,708+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,708+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,709+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,710+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,710+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,710+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,710+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,710+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,714+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,715+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,721+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,721+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,721+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,721+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,721+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,722+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,723+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,723+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,723+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,723+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,723+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,725+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,726+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,727+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,733+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,733+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,733+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,733+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,733+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,734+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,735+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,735+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,735+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,735+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,735+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,737+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,738+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,747+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,748+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,752+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,753+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,758+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,759+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,764+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,764+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,764+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,765+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,766+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,766+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,766+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,766+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,766+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,772+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,773+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,779+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,780+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,781+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,781+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,781+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,785+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,785+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,785+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,785+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,786+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,787+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,787+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,787+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,787+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,787+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,794+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,794+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,794+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,794+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,794+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,795+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,796+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,796+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,796+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,796+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,796+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,800+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,800+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,800+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,800+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,800+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,801+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,802+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,802+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,802+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,802+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,802+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,810+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,811+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,820+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,820+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,821+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,822+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,827+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,828+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,835+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,835+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,835+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,835+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,835+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,836+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,837+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,843+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,844+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,852+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,853+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,857+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,858+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,859+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,870+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,871+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,872+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,881+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,882+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,884+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,885+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,888+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,889+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,890+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,894+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,894+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,894+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,894+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,894+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,895+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,896+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,896+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,896+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,896+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,896+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,903+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,904+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,905+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,914+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,915+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,917+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,918+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,922+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,922+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,922+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,922+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,922+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,923+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,924+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,924+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,924+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,924+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,924+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,928+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,928+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,928+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,928+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,928+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,929+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,930+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,930+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,930+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,930+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,930+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,958+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,959+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,960+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,964+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,964+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,965+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,966+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,972+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,972+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,972+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,973+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,974+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,982+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,983+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,990+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,990+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,990+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,990+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,990+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:15,991+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:15,992+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:15,992+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:15,992+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:15,992+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,015+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,015+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,015+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,015+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,015+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,016+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,017+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,017+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,018+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,019+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,020+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,020+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,020+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,020+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,020+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,027+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,028+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,034+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,035+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,036+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,040+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,040+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,040+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,040+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,040+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,041+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,042+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,042+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,042+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,042+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,042+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,047+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,047+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,047+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,047+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,047+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,048+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,049+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,049+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,049+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,069+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,070+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,071+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,072+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,079+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,080+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,083+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,084+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,087+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,087+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,087+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,087+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,087+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,088+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,089+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,089+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,089+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,092+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,093+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,095+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,095+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,095+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,095+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,095+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,096+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,097+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,097+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,097+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,097+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,097+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,104+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,104+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,104+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,104+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,104+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,105+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,105+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,105+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,105+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,105+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,106+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,113+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,114+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,116+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,117+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,118+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,122+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,123+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,127+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,127+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,127+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,127+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,127+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,128+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,129+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,129+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,133+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,134+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,139+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,140+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,146+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,147+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,154+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,154+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,154+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,154+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,154+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,155+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,156+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,156+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,156+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,160+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,161+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,165+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,166+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,170+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,170+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,170+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,170+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,171+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,172+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,176+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,176+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,176+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,176+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,176+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,177+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,178+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,178+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,178+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,178+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,178+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,181+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,181+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,182+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,183+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,183+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,183+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,183+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,183+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,223+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,223+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,223+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,224+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,225+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,228+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,228+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,228+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,228+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,228+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,229+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,230+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,230+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,230+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,233+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,234+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,237+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,238+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,240+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,240+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,240+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,240+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,240+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,241+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,242+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,256+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,256+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,256+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,257+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,258+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,258+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,258+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,258+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,258+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,261+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,261+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,261+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,261+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,261+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,262+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,263+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,263+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,263+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,263+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,263+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,272+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,272+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,272+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,272+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,272+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,273+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,274+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,274+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,274+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,274+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,274+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,284+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,284+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,284+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,284+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,284+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,285+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,286+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,286+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,286+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,286+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,302+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,303+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,303+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,303+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,303+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,303+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,304+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,304+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,304+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,304+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,304+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,320+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,321+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,322+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,338+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Access is denied.
+
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Function: RegOpenKeyExW
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Result: 5
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Data: Software\MiKTeX.org\MiKTeX\2.9\Core
+2026-11-24 17:48:16,339+0900 ERROR pdflatex.core - Source: Libraries\MiKTeX\Core\win\winRegistry.cpp:83
+2026-11-24 17:48:16,369+0900 INFO  pdflatex - this process (8716) finishes with exit code 0
+2026-11-24 17:48:16,370+0900 ERROR pdflatex - major issue: So far, you have not checked for MiKTeX updates.

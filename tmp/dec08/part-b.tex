@@ -1,0 +1,97 @@
+% Manuscript pp. 4--6: pullbacks, cancellation, groupoids and matrices.
+\subsection{Pullbacks}
+For two arrows \(A\xrightarrow{f}B\xleftarrow{g}C\), a cone from \(T\) is
+specified by two maps \(u:T\to A\) and \(v:T\to C\) satisfying \(fu=gv\).
+Their common composite supplies the third leg of the cone. The limit of this
+diagram is the \emph{pullback} \(P=A\times_B C\), with projections \(p\) and \(q\).
+The square below commutes, and each compatible pair \(u,v\) determines a
+unique arrow \(h:T\to P\) with \(ph=u\) and \(qh=v\).
+\[
+\begin{tikzpicture}[>=Stealth,baseline=(P.base),font=\small]
+ \node (T) at (-1.65,1.05) {\(T\)};
+ \node (P) at (0,0) {\(A\times_B C\)};
+ \node (A) at (2.30,0) {\(A\)};
+ \node (C) at (0,-1.20) {\(C\)};
+ \node (B) at (2.30,-1.20) {\(B\)};
+ \draw[->] (P)--node[above]{\(p\)} (A);
+ \draw[->] (P)--node[right]{\(q\)} (C);
+ \draw[->] (A)--node[right]{\(f\)} (B);
+ \draw[->] (C)--node[below]{\(g\)} (B);
+ \draw[->] (T) to[bend left=13] node[above]{\(u\)} (A);
+ \draw[->] (T) to[bend right=17] node[left]{\(v\)} (C);
+ \draw[->,dashed,Teal] (T)--node[above right,inner sep=1pt]{\(h\)} (P);
+\end{tikzpicture}
+\]
+For ring homomorphisms \(g:R_1\to S\) and \(f:R_2\to S\), the pullback is
+the subring
+\[
+ R_1\times_S R_2=\{(r_1,r_2)\in R_1\times R_2\mid g(r_1)=f(r_2)\}
+\]
+with coordinatewise operations. Given compatible homomorphisms
+\(u:T\to R_1\) and \(v:T\to R_2\), the required map is
+\(t\mapsto(u(t),v(t))\). Its two coordinates determine it uniquely.
+See \href{https://emilyriehl.github.io/files/context.pdf\#page=107}
+{Riehl, \S3.1, p.~87} for the universal square.
+
+\section{Monomorphisms and epimorphisms}
+Fix a morphism \(f:A\to B\). Two cancellation rules distinguish how \(f\)
+acts on arrows into \(A\) and out of \(B\).
+\begin{itemize}
+ \item \(f\) is a \emph{monomorphism} if, for every object \(T\) and pair
+ \(u,v:T\to A\), the equality \(fu=fv\) implies \(u=v\).
+ \item \(f\) is an \emph{epimorphism} if, for every object \(T\) and pair
+ \(u,v:B\to T\), the equality \(uf=vf\) implies \(u=v\).
+\end{itemize}
+For the categorical definitions see
+\href{https://emilyriehl.github.io/files/context.pdf\#page=32}
+{Riehl, Definition~1.2.7, p.~12}.
+
+\paragraph{In abelian groups.}
+A homomorphism \(f:A\to B\) is monic exactly when it is injective and epic
+exactly when it is surjective. Injectivity lets one cancel \(f\) in \(fu=fv\)
+by evaluating at each element of \(T\). Conversely, take \(a\in\ker f\).
+The map \(\mathbb Z\to A,\ n\mapsto na\), and the zero map have the same
+composite with \(f\). If \(f\) is monic these maps agree at \(1\), so \(a=0\).
+
+For the second assertion, \(uf=vf\) says exactly that \(u\) and \(v\) agree
+on \(f(A)\). If \(f\) is surjective this is all of \(B\). Conversely, the
+quotient map \(B\to B/f(A)\) and the zero map agree on \(f(A)\). If \(f\)
+is epic, the quotient map must vanish, so \(B=f(A)\).
+
+\section{The fundamental groupoid}
+A \emph{groupoid} is a category in which every arrow \(a:x\to y\) has
+an inverse \(a^{-1}:y\to x\) with
+\(a^{-1}a=\mathrm{id}_x\) and \(aa^{-1}=\mathrm{id}_y\).
+In particular, the endomorphisms of any one object form a group under
+composition.
+
+For a topological space \(X\), the objects of the \emph{fundamental groupoid}
+\(\Pi_1(X)\) are the points of \(X\). A morphism \(x\to y\) is the class of a
+path \(\gamma:[0,1]\to X\) from \(x\) to \(y\) under homotopies that keep
+both endpoints fixed. To compose \([\alpha]:x\to y\) with
+\([\beta]:y\to z\), follow \(\alpha\) and then \(\beta\). The identity at
+\(x\) is the class of its constant path. Reversing a path,
+\(\bar\alpha(t)=\alpha(1-t)\), gives the inverse: the outward and return
+segments contract together. Reparametrizing a path preserves its class, which
+makes the composition associative. At a chosen point \(x\) this recovers the
+based fundamental group,
+\[
+ \operatorname{Aut}_{\Pi_1(X)}(x)=\pi_1(X,x).
+\]
+The arrows between distinct points also carry information: a path class
+\(a:x\to y\) identifies the two vertex groups by
+\(\ell\mapsto a\circ\ell\circ a^{-1}\).
+See \HatcherPage{26}{Hatcher, Proposition~1.3, p.~26} and its
+\HatcherPage{27}{proof by path homotopies, p.~27}.
+
+\section{Matrices and finite-dimensional vector spaces}
+Fix a field \(k\). In the category \(\mathbf{Mat}_k\), the objects are
+the nonnegative integers and a morphism \(M:m\to n\) is an \(n\times m\)
+matrix over \(k\). The columns of \(M\) are the images of the \(m\) standard
+basis vectors under the map \(k^m\to k^n\). This gives the functor
+\[
+ E:\mathbf{Mat}_k\longrightarrow\mathbf{Vect}^{\mathrm{fd}}_k,
+ \qquad n\longmapsto k^n,\qquad M\longmapsto (v\mapsto Mv).
+\]
+The identity matrix acts as the identity map, and \(N(Mv)=(NM)v\) gives
+the composition rule. The object \(0\) corresponds to the zero vector space.

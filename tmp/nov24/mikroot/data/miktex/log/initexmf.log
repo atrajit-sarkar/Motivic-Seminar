@@ -1,0 +1,36 @@
+2026-03-22 07:24:40,117-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:40,118-0700 INFO  initexmf - this process (13816) started by basic-miktex-25.12-x64 in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: initexmf --default-paper-size=A4 --disable-installer --verbose
+2026-03-22 07:24:40,118-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:40,230-0700 INFO  initexmf - this process (13816) finishes with exit code 0
+2026-03-22 07:24:40,510-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:40,510-0700 INFO  initexmf - this process (13956) started by basic-miktex-25.12-x64 in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: initexmf --set-config-value=[MPM]AutoInstall=2 --disable-installer --verbose
+2026-03-22 07:24:40,548-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:40,548-0700 INFO  initexmf - Setting config value: [MPM]AutoInstall=2
+2026-03-22 07:24:40,641-0700 INFO  initexmf - this process (13956) finishes with exit code 0
+2026-03-22 07:24:46,663-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:46,664-0700 INFO  initexmf - this process (13376) started by basic-miktex-25.12-x64 in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: initexmf --modify-path --disable-installer --verbose
+2026-03-22 07:24:46,664-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:46,666-0700 ERROR initexmf.core - Setting new user PATH:
+2026-03-22 07:24:46,666-0700 ERROR initexmf.core - %USERPROFILE%\AppData\Local\Microsoft\WindowsApps;C:\Users\atraj\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\
+2026-03-22 07:24:46,809-0700 INFO  initexmf - this process (13376) finishes with exit code 0
+2026-03-22 07:24:47,054-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:47,054-0700 INFO  initexmf - this process (2496) started by basic-miktex-25.12-x64 in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: initexmf --report --disable-installer --verbose
+2026-03-22 07:24:47,054-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:47,058-0700 ERROR initexmf.core - Something is wrong with the PATH:
+2026-03-22 07:24:47,058-0700 ERROR initexmf.core - C:\Users\atraj\.codex\tmp\arg0\codex-arg0IJgnoO;C:\Users\atraj\AppData\Local\Programs\Microsoft VS Code;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\atraj\AppData\Local\Microsoft\WindowsApps;C:\Users\atraj\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\atraj\.vscode\extensions\openai.chatgpt-26.318.11754-win32-x64\bin\windows-x86_64
+2026-03-22 07:24:47,064-0700 ERROR initexmf.core - Something is wrong with the PATH:
+2026-03-22 07:24:47,064-0700 ERROR initexmf.core - C:\Users\atraj\.codex\tmp\arg0\codex-arg0IJgnoO;C:\Users\atraj\AppData\Local\Programs\Microsoft VS Code;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\atraj\AppData\Local\Microsoft\WindowsApps;C:\Users\atraj\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\atraj\.vscode\extensions\openai.chatgpt-26.318.11754-win32-x64\bin\windows-x86_64
+2026-03-22 07:24:47,137-0700 INFO  initexmf - this process (2496) finishes with exit code 0
+2026-03-22 07:24:47,985-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:47,985-0700 INFO  initexmf - this process (9644) started by powershell in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --default-paper-size=letter
+2026-03-22 07:24:47,985-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:48,154-0700 INFO  initexmf - this process (9644) finishes with exit code 0
+2026-03-22 07:24:48,401-0700 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 25.12)
+2026-03-22 07:24:48,402-0700 INFO  initexmf - this process (3508) started by powershell in directory D:\Japan.Go\MZV-RoadMap\HI-thoughts with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --set-config-value [MPM]AutoInstall=1
+2026-03-22 07:24:48,402-0700 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-03-22 07:24:48,402-0700 INFO  initexmf - Setting config value: [MPM]AutoInstall=1
+2026-03-22 07:24:48,466-0700 INFO  initexmf - this process (3508) finishes with exit code 0
+2026-11-20 15:24:08,833+0900 INFO  initexmf - this is MiKTeX Configuration Utility 5.5 (MiKTeX 26.2)
+2026-11-20 15:24:08,834+0900 INFO  initexmf - this process (15480) started by bash in directory d:\downloads\papers\Goncharov_galois_sym\prop-2.2 with command line: C:\Users\atraj\AppData\Local\Programs\MiKTeX\miktex\bin\x64\initexmf.exe --version
+2026-11-20 15:24:08,834+0900 INFO  initexmf - Operating on the private (per-user) MiKTeX setup
+2026-11-20 15:24:08,888+0900 INFO  initexmf - this process (15480) finishes with exit code 0

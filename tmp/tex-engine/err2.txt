@@ -1,0 +1,6 @@
+
+Sorry, but "MiKTeX Configuration Utility" did not succeed.
+
+The log file hopefully contains the information to get MiKTeX going again:
+
+  D:\downloads\Motivic Seminar\tmp\tex-engine\data\miktex\log\initexmf.log
