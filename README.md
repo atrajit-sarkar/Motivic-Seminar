@@ -4,5 +4,5 @@ The seminar is led and lectured by [Lucas](https://lucas-martelotte.github.io/),
 
 Notes are being updated time to time. So keep an eye to this website.
 
-See the note [here](./Seminar-Notes/motivic-seminar.pdf)
-for the tex file check [here](./Seminar-Notes/motivic-seminar.tex)
+See the note [here](./Seminar-Notes/motivic-seminar.pdf).
+For the source files check [here](./Seminar-Notes/).
